@@ -1,6 +1,14 @@
-# Learning grasp selection from placement outcomes
+# ReviseWAM
 
-This project asks whether placement experience can improve a robot's grasp choice **before pickup**. A Franka Panda can lift the same tab with several grasps. When the tab reaches a tight fixture, the fingers can catch a guide and prevent it from seating. The model learns which held configurations matter from placement trials, then revisits archived tabletop pickups to forecast the hold produced by each candidate grasp. It selects among three commands. Sensor-guided GRASP, CARRY and PLACE routines execute the selected branch in Isaac Sim.
+**Learning What to Predict When Familiar Skills Meet New Constraints**
+
+A Franka Panda brings the same GRASP, CARRY, and PLACE routines from an open tabletop to a tight rack. On the tabletop, all 180 recorded pickups lifted the tab and carried it to its destination. At the rack, two grasps that both deliver the tab can have different outcomes. One lets the tab seat flush, while the other leaves a finger in the way of a guide. Transport success alone gave the robot little reason to predict that difference.
+
+ReviseWAM is a world-action model that uses placement experience to revise what it forecasts **before pickup**. It learns from two separate collections of experience in Isaac Sim.
+
+1. **Learn what matters at placement.** The placement dataset starts with a tab already held in the gripper. From wrist RGB, finger encoders, a view of the requested nest, and seating outcomes, the model learns a compact representation of the hold that helps predict whether the tab will seat.
+2. **Revisit earlier pickups.** The tabletop recordings contain no rack, but each includes a wrist view after transport. Applying the learned grip reader to those old observations gives the model a new training target. For each candidate grasp, it learns to forecast the placement-relevant hold from the sensors and command available before pickup.
+3. **Choose a grasp for the destination.** Given the current pickup and nest views, joint encoders, and a commanded destination, the model ranks three candidate grasps by predicted lift, arrival, and seating success. The same sensor-guided motor routines execute the chosen grasp. The revision changes the prediction used to make that choice.
 
 ## Getting started
 
@@ -17,7 +25,7 @@ A Franka Panda with a two-finger gripper faces a 5 cm orange cube, an 11 cm blue
 ## Run the scene
 
 ```bash
-cd /media/rae/Fuwei/TheOneWAM
+# From the root of your ReviseWAM checkout
 ./run_scene.sh          # headless capture and checks
 ./run_scene.sh --gui    # capture, then keep the Isaac viewport open
 ```
