@@ -1,0 +1,62 @@
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.protocol initial
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke f6d436529a350a4a7ada
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 6480651ed51c62b79bd1
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.smoke
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.protocol initial
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke f6d436529a350a4a7ada
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 6480651ed51c62b79bd1
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 945ec5475d6ea17217f5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 64bbe9d5f9a0ade2c513
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.smoke
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.protocol initial
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke f6d436529a350a4a7ada
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 6480651ed51c62b79bd1
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 945ec5475d6ea17217f5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification/smoke 64bbe9d5f9a0ade2c513
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.smoke
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification 1785d8ebc990c2607b11
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/qualification d5f3e93e00a2f9fbdb9b
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review qualification arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review qualification publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review qualification terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review qualification publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.physical qualification
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.protocol confirmation
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/confirmation 640c546abf054668fa8d
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/confirmation 6906c4bd6b7566a9d538
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/confirmation 6b9e2859aeb53a21de2b
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/confirmation daa378f639d521e2d61a
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review confirmation arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review confirmation publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review confirmation terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review confirmation publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.physical confirmation
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.fit confirmation-baseline
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.protocol practice
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 1524ed138125e482f0dd
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/development 8d0bd75e0f15e2f9a021
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/development 05df00165be2e23ab806
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 552cea8ca4b62837e02f
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/development c799c870617445577e01
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/development 70e1ae6802acf77b2770
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 00150aa3fd6353626ca0
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review development arrivals
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 4cb1dbce8a6621507ed5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 52d2d3a3912a5e43325f
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 533c9dd86df645917c14
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review development publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review development terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review development publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.physical development
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train ff03003cb6d1665e5e73
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.fit fit
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.report
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.guide_reversal.collector /media/rae/Fuwei/TheOneWAM/outputs/guide-reversal-v1/practice/train 6b4d4b301c0fa2ef25e7
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.prepickup --help
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review train arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review train publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review train terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.review train publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.physical train
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.report
+/home/rae/miniconda3/envs/lab/bin/python -m training.guide_reversal.report

@@ -1,0 +1,8 @@
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.diagnose
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.diagnose
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.protocol smoke
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair.collect smoke 0045a3ac914771b2fdf3
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.smoke stage
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.smoke publish
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.smoke verify
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair.report

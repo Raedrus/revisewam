@@ -1,0 +1,84 @@
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.protocol smoke
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect smoke 485312752748cb01b252
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.smoke stage
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.smoke publish
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.smoke verify
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.protocol expanded
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train a93c5f87e405a6b14c76
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train 7c6f23b3c6fefc8afef7
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train a3362a88c99be726d1b9
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train b8893ba844af798df7ee
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train 3a4e269693896f1d7859
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train e9623744fd8a94bd66ce
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train d5c622934c29defef2cf
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect deep_train 8134e177600dce32408f
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect dev_deep 4ff420e028cc1275b696
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect dev_deep a5427033544b2cd51603
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect dev_deep 35c87b79bcda5edd65aa
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.collect dev_deep 05a24f2738bb6759d9df
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review deep_train arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review dev_deep arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review deep_train publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review deep_train terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review dev_deep publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review dev_deep terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review deep_train publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review deep_train join
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review dev_deep publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.review dev_deep join
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.fit_downstream
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.fit_adapter
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.pickup capture
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 0
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 1
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 2
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 3
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 4
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 6
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 7
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 8
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 9
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 10
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 11
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 12
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 13
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 14
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 15
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 16
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 17
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 18
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 19
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 20
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 21
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 22
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup capture --scene 23
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.pickup decide
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.pickup execute
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 0
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 1
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 2
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 3
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 4
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 6
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 7
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 8
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 9
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 10
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 11
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 12
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 13
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 14
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 15
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 16
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 17
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 18
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 19
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 20
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 21
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 22
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.breakaway_hold_repair_v3.pickup execute --scene 23
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.pickup_review stage
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.pickup_review score
+/home/rae/miniconda3/envs/lab/bin/python -m training.breakaway_hold_repair_v3.report

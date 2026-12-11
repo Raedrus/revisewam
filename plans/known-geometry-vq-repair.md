@@ -1,0 +1,55 @@
+# Sol implementation handoff — can the seating scorer learn the known guide reversal?
+
+Work in `/media/rae/Fuwei/TheOneWAM`. Run the experiment through its applicable stopping point and report the result in this chat. Use `/home/rae/miniconda3/envs/lab/bin/python`, the existing Isaac environment, at most two Isaac processes, and one BLAS/OpenMP thread per process.
+
+## Why this experiment
+
+* On sealed Fixture C, the original method chose −12 mm in all six scenes at every seed. The executed +12 mm grasp seated in all six. Replacing forecast grip with observed grip still gave seating AUROC 0.481–0.545. Substituting familiar Fixture A nest images could reverse scores while holding the wrist evidence fixed. The failure is downstream as well as potentially upstream. These observations do not identify V or Q individually as the cause.
+* On right-side Fixture A with lip +32 mm, the two-end guide redistribution at inner/outer magnitudes 24/35 mm gave a strict reversal in 3/4 independent confirmation resets and 8/8 practice training resets. All three original checkpoints scored zero strict model reversals on confirmation.
+* At 25/34 mm, −12 seated in both arrangements in all four development resets. The previous study correctly stopped. Its locked 27/32 check stays unopened. The present question is **same geometry, fresh reset**. The previous study asked about new geometry. Record the distinction on the first page of the report.
+
+Start from `outputs/guide-reversal-v1/results/REPORT.md`, `plans/fixture-guide-reversal.md`, `training/guide_reversal/`, and the per-seed bundles in `outputs/wm-full-v1/`. Use a fresh output root `outputs/known-geometry-vq-v1/`. Preserve original data, code hashes, reports and stop decisions. Prefer a small new experiment driver that calls the existing helpers with explicit input and output paths. In particular, the previous fit/select and stage loaders use a v1 output constant, and v1's geometry-disjoint gate would reject this study by design. Leave that v1 protocol intact.
+
+## 1. Freeze the job list before fitting or collecting
+
+1. Fix the fixture, side, finish, lip, guide dimensions, motor skills, cameras and preprocessing to the passed 24/35 mm right-side qualification at lip +32 mm. Guide magnitudes below are ordered (negative end, positive end). The negative-end coordinate is signed negative in the scene. **OI = (35,24)** has expected −12 winner. **IO = (24,35)** has expected +12 winner. Use prepared holds −12 and +12 in the observed-grip stages.
+2. Reuse the original **96** Pool B train placements and **48** original development placements from its published groups.json. For the new training examples select exactly the **64** trials with magnitude_set_mm = [24,35] from the existing 128 practice/train placements: 8 reset blocks × 4 settings × 2 holds. Assert the exact IDs, label counts and complete blocks before fitting. Retrieve the other 64 only as documented prior evidence; they are outside this fit. Qualification, confirmation, old development, legacy locked A, B and C supply zero optimizer samples.
+3. Generate new reset manifests with separate seeded generators. Development seed **471801**, four blocks, 16 placements. Locked seed **471802**, eight blocks, 32 placements. In each block cross OI/IO with both holds and reuse the same jitter in all four trials. Draw within the prior rack bounds (±1 mm x, ±1.5 mm y, ±2.5° yaw). Check session, trial, hold-group and reset-jitter disjointness against prior data and each other. Here geometry equality is intentional. Randomize branch order, record hashes and an opaque session ID per block. Seal the thresholds below, model hashes, expected winner directions and the conditional pre-pickup grid. No new hyperparameter sweep.
+4. Use the existing guide adapter, six startup physics ticks, 30 startup renders, eight reset renders, four real encoder-history ticks, calibrated 128 × 128 nest input and hand-focused wrist crop. Retain all attempts and link any interrupted acquisition to its retry. Reuse the existing anonymous arrival comparability review, including the 3 mm within-recipe RGB hold tolerance; complete it before the separately shuffled terminal review. Score after withdrawal and 45 settle ticks from far-end and workspace RGB. Give ambiguous outcomes the unknown label. Coordinates, offset recipe and IDs may define jobs, matching and evaluation; keep them out of learned features. No simulator pose/contact labels. No access to locked outcomes for checkpoint selection.
+
+## 2. Establish that the new development resets can answer the question
+
+Collect and blind-label the 16 development placements. A physical pass for one block requires arrivals and comparable holds, OI=(seated,missed) and IO=(missed,seated) in (−12,+12) order. Report counts over **all four scheduled blocks**. If fewer than three pass, finish with the outcome table and mark the endpoint physically unsupported. Keep the sealed test unused. Do not redraw resets.
+
+## 3. Fit the smallest repair and its controls
+
+Use seeds 0, 1 and 2, each initialized from its own original bundle. Freeze E, F, R and G throughout. Only V (nest RGB encoder) and Q (seating head) can update. Keep the existing four-dimensional grip code, 32-dimensional fixture code and Q(c,v) wiring. Hash frozen tensors before and after. No pixel masks, numeric hold estimates, geometry tags, terminal images or future observations as predictors.
+
+| Arm | Trainable inputs and data |
+|---|---|
+| Original | Unmodified original checkpoint, evaluated directly |
+| V/Q repair | Warm-start V/Q with frozen R. Eight readable original-train and eight readable new-train placements per update. |
+| Original-data-only control | Same warm start and update budget, 16 original-train draws. |
+| Nest-only control | Same V/Q initialization and 8+8 sampler as the repair, force c=0 for every training and evaluation sample. |
+
+Use the original guide-reversal warm-start recipe in fit.py: BCE, AdamW, learning rate 0.0003, weight decay 0.0001, 300 updates, seeds paired across arms, one application of nest augmentation, evaluation at steps 0,50,…,300. Select by the most **joint physical-and-model reversal blocks** on fresh development, then lowest average of original/new development Brier scores (equal weight to sets), then earliest step. Keep all seeds. Print per-seed original Pool B development performance before and after. Verify the same preprocessing and split IDs across all arms.
+
+**Primary metric:** use model_eval.score and ranking.reversal_score after checking direction and tie handling with a toy example. Per reset, hold the two observed R codes fixed, rank −12 against +12 on a common OI nest image, and reuse those two codes on a common IO nest image. Use both nest captures per setting as in the existing scorer. Repeat with wrists sourced from the other setting. Require the physically correct ordering on both settings and both wrist sources (strict probability margin >1e−7). Count one result per independent reset. Record all four margins, unknowns, and both physical and model-only counts. Nest-only must tie exactly under a common nest. Configuration IDs and preparation offsets are evaluation bookkeeping.
+
+Advance to the locked resets if at least two repair seeds achieve at least **3/4 joint reversals** on development. Otherwise report whether the original and repair codes distinguish the two holds and whether changing only the nest affects Q’s ranking; end the run. A spatial-head redesign would be a separate experiment. Do not reinterpret branch-level AUROC as a passing reversal.
+
+## 4. Score eight fresh locked reset blocks once
+
+Seal all weights, preprocessing, selection and inference code first. Collect the 32 locked attempts using the precommitted manifests. For an observed-hold test, arrival sensors are legitimate inputs; issue and hash each model’s predictions from them before unblinding the scoring labels. Keep the fit process isolated from test data. Independently publish the shuffled RGB reviews and verify the hashes when joining scores to labels.
+
+Report (a) strict physical reversals out of 8, (b) joint reversals out of 8 per seed/arm, and (c) model reversals conditional on physically eligible blocks. Report per-branch scoring and original Pool B retention alongside these counts. If physical reversals are below 6/8, mark this locked check inconclusive for the proposed criterion. Otherwise the repaired head passes if at least two repair seeds reach 6/8 joint reversals. Report gains over the unchanged checkpoint and original-data-only control for each paired seed; a threshold pass alone does not credit the new data. Never pool seeds as new physical trials. Finalize a failure without collecting replacement test resets.
+
+## 5. If the observed-grip repair passes, test the frozen G
+
+Use a new manifest (seed **471803**), the same right-side 24/35 redistribution and +32 mm lip. Cross two guide settings × free/close/far pickup × two new breakaway reset blocks = **12 scenes**. Run all three commands (−12,+12,+32) = **36 branches**. Use the previously qualified upstream pickup jitter and stop setup, matched across settings/conditions and all commands within a reset. Verify that every method sees the identical pre-pickup observation for a scene. Hash and seal all choices before executing any branch; score only from the archived seals. Blind-score post-withdrawal RGB. Never substitute observed wrist frames into the pre-pickup policy.
+
+For each seed compare the repaired V/Q with the original G against the unchanged original policy, all three constants, and the post-outcome best executed branch. Report selected first-pass seats over all 12 scenes, scenes with no successful branch, per-command outcomes, and paired gains/losses. On those same branches, compute the observed-arrival, observed-lift and pre-pickup diagnostics. For isolating G, compare observed vs forecast c with **the same nest code, same candidate set and same score weighting**. Publish seat-only and transport-weighted rankings separately. +32 mm is part of this action test, although the primary reversal used two prepared holds. Identify its effects separately. Attribute a loss to forecasting only where replacing forecast c with observed c restores a successful choice. If both versions fail, the downstream transfer from prepared holds to actual breakaway arrivals remains open.
+
+## 6. Deliver and report in this chat
+
+Run the protocol tests and add focused checks for new manifest counts, direction signs, split membership, frozen weights, nest-only ties and single-use scoring seals. Save commands, input/source hashes, old/new split IDs, blind review receipts, checkpoint selections, and per-block/model scores in the new root. Write `results/REPORT.md` starting with the last stage reached, physical support, comparison against original seeds, and whether the finding is confined to this known geometry. If a gate fails, the complete negative result is the deliverable. Leave the original sealed B/C outcomes as historical evidence. Do not claim transfer to a new geometry from this experiment.

@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-05T21:30:30+0800",
+  "papers": [
+    {
+      "zotero_key": "MSWN3XVN",
+      "status": "reading",
+      "date_added_to_reading": "2026-12-05T20:54:12+0800",
+      "last_synced": "2026-12-05T20:54:12+0800",
+      "last_viewed": "",
+      "html_path": "papers/MSWN3XVN.html",
+      "edits_path": "papers/MSWN3XVN.edits.json",
+      "summary_path": "papers/MSWN3XVN.summary.json",
+      "metadata": {
+        "title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Nicklas",
+            "lastName": "Hansen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Hao",
+            "lastName": "Su"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Xiaolong",
+            "lastName": "Wang"
+          }
+        ],
+        "itemType": "conferencePaper",
+        "date": "2024",
+        "venue": "International Conference on Learning Representations",
+        "DOI": "",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html",
+        "abstractNote": "",
+        "keywords": [],
+        "extra": "arXiv: 2310.16828",
+        "publicationYear": "2024"
+      },
+      "collections": [
+        {
+          "key": "MFWSIGKI",
+          "name": "TheOneWAM",
+          "parent": false
+        }
+      ],
+      "selected_collection_key": "MFWSIGKI",
+      "tags": [],
+      "pdf_attachment_key": "UPC4HZM4",
+      "annotation_count": 0,
+      "annotation_summary": {},
+      "read_dates": [
+        {
+          "date": "2026-12-05",
+          "source": "dateAdded",
+          "count": 0
+        }
+      ],
+      "reading_time_minutes": 0,
+      "reading_by_day": [],
+      "has_pdf": true,
+      "has_annotations": false,
+      "user_edits_version": 0,
+      "notes": "",
+      "research_context_id": "theonewam",
+      "research_context_selected": true,
+      "research_context_version": "2026-12-05T20:52:35+0800",
+      "relevance_generated_at": null,
+      "obsidian_path": "Papers/TheOneWAM/TD-MPC2－ Scalable, Robust World Models for Continuous Control.md"
+    },
+    {
+      "zotero_key": "29ZM2ZCJ",
+      "status": "reading",
+      "date_added_to_reading": "2026-12-05T21:25:59+0800",
+      "last_synced": "2026-12-05T21:25:59+0800",
+      "last_viewed": "",
+      "html_path": "papers/29ZM2ZCJ.html",
+      "edits_path": "papers/29ZM2ZCJ.edits.json",
+      "summary_path": "papers/29ZM2ZCJ.summary.json",
+      "metadata": {
+        "title": "Pick2Place: Task-aware 6DoF Grasp Estimation via Object-Centric Perspective Affordance",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Zhanpeng",
+            "lastName": "He"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nikhil",
+            "lastName": "Chavan-Dafle"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jinwook",
+            "lastName": "Huh"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Shuran",
+            "lastName": "Song"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Volkan",
+            "lastName": "Isler"
+          }
+        ],
+        "itemType": "document",
+        "date": "2023-05-29",
+        "venue": "",
+        "DOI": "",
+        "url": "https://doi.org/10.1109/icra48891.2023.10160736",
+        "abstractNote": "",
+        "keywords": [],
+        "extra": "DOI: 10.1109/icra48891.2023.10160736",
+        "publicationYear": "2023"
+      },
+      "collections": [
+        {
+          "key": "MFWSIGKI",
+          "name": "TheOneWAM",
+          "parent": false
+        }
+      ],
+      "selected_collection_key": "MFWSIGKI",
+      "tags": [],
+      "pdf_attachment_key": "2NFEI9J4",
+      "annotation_count": 0,
+      "annotation_summary": {},
+      "read_dates": [
+        {
+          "date": "2026-12-05",
+          "source": "dateAdded",
+          "count": 0
+        }
+      ],
+      "reading_time_minutes": 0,
+      "reading_by_day": [],
+      "has_pdf": true,
+      "has_annotations": false,
+      "user_edits_version": 0,
+      "notes": "",
+      "research_context_id": "theonewam",
+      "research_context_selected": true,
+      "research_context_version": "2026-12-05T20:52:35+0800",
+      "relevance_generated_at": null,
+      "obsidian_path": "Papers/TheOneWAM/Pick2Place－ Task-aware 6DoF Grasp Estimation via Object-Centric Perspective Affordance.md"
+    },
+    {
+      "zotero_key": "A3HUQPUR",
+      "status": "reading",
+      "date_added_to_reading": "2026-12-05T21:26:05+0800",
+      "last_synced": "2026-12-05T21:26:05+0800",
+      "last_viewed": "",
+      "html_path": "papers/A3HUQPUR.html",
+      "edits_path": "papers/A3HUQPUR.edits.json",
+      "summary_path": "papers/A3HUQPUR.summary.json",
+      "metadata": {
+        "title": "Robotic Pick-and-Place With Uncertain Object Instance Segmentation and Shape Completion",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Marcus",
+            "lastName": "Gualtieri"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Robert",
+            "lastName": "Platt"
+          }
+        ],
+        "itemType": "document",
+        "date": "2021-04",
+        "venue": "",
+        "DOI": "",
+        "url": "https://doi.org/10.1109/lra.2021.3060669",
+        "abstractNote": "",
+        "keywords": [],
+        "extra": "DOI: 10.1109/lra.2021.3060669",
+        "publicationYear": "2021"
+      },
+      "collections": [
+        {
+          "key": "MFWSIGKI",
+          "name": "TheOneWAM",
+          "parent": false
+        }
+      ],
+      "selected_collection_key": "MFWSIGKI",
+      "tags": [],
+      "pdf_attachment_key": "CAH975ZF",
+      "annotation_count": 0,
+      "annotation_summary": {},
+      "read_dates": [
+        {
+          "date": "2026-12-05",
+          "source": "dateAdded",
+          "count": 0
+        }
+      ],
+      "reading_time_minutes": 0,
+      "reading_by_day": [],
+      "has_pdf": true,
+      "has_annotations": false,
+      "user_edits_version": 0,
+      "notes": "",
+      "research_context_id": "theonewam",
+      "research_context_selected": true,
+      "research_context_version": "2026-12-05T20:52:35+0800",
+      "relevance_generated_at": null,
+      "obsidian_path": "Papers/TheOneWAM/Robotic Pick-and-Place With Uncertain Object Instance Segmentation and Shape Completion.md"
+    },
+    {
+      "zotero_key": "IGAX5E8U",
+      "status": "reading",
+      "date_added_to_reading": "2026-12-05T21:26:11+0800",
+      "last_synced": "2026-12-05T21:26:11+0800",
+      "last_viewed": "",
+      "html_path": "papers/IGAX5E8U.html",
+      "edits_path": "papers/IGAX5E8U.edits.json",
+      "summary_path": "papers/IGAX5E8U.summary.json",
+      "metadata": {
+        "title": "Generative Skill Chaining: Long-Horizon Skill Planning with Diffusion Models",
+        "creators": [
+          {
+            "creatorType": "author",
+            "name": "Utkarsh A. Mishra"
+          },
+          {
+            "creatorType": "author",
+            "name": "Shangjie Xue"
+          },
+          {
+            "creatorType": "author",
+            "name": "Yongxin Chen"
+          },
+          {
+            "creatorType": "author",
+            "name": "Danfei Xu"
+          }
+        ],
+        "itemType": "conferencePaper",
+        "date": "2023",
+        "venue": "Proceedings of the 7th Conference on Robot Learning",
+        "DOI": "10.48550/arXiv.2401.03360",
+        "url": "https://proceedings.mlr.press/v229/mishra23a.html",
+        "abstractNote": "Long-horizon tasks, usually characterized by complex subtask dependencies, present a significant challenge in manipulation planning. Skill chaining is a practical approach to solving unseen tasks by combining learned skill priors. However, such methods are myopic if sequenced greedily and face scalability issues with search-based planning strategy. To address these challenges, we introduce Generative Skill Chaining~(GSC), a probabilistic framework that learns skill-centric diffusion models and composes their learned distributions to generate long-horizon plans during inference. GSC samples from all skill models in parallel to efficiently solve unseen tasks while enforcing geometric constraints. We evaluate the method on various long-horizon tasks and demonstrate its capability in reasoning about action dependencies, constraint handling, and generalization, along with its ability to replan in the face of perturbations. We show results in simulation and on real robot to validate the efficiency and scalability of GSC, highlighting its potential for advancing long-horizon task planning. More details are available at: https://generative-skill-chaining.github.io/",
+        "keywords": [],
+        "extra": "arXiv: 2401.03360",
+        "publicationYear": "2023"
+      },
+      "collections": [
+        {
+          "key": "MFWSIGKI",
+          "name": "TheOneWAM",
+          "parent": false
+        }
+      ],
+      "selected_collection_key": "MFWSIGKI",
+      "tags": [],
+      "pdf_attachment_key": "33RQD324",
+      "annotation_count": 0,
+      "annotation_summary": {},
+      "read_dates": [
+        {
+          "date": "2026-12-05",
+          "source": "dateAdded",
+          "count": 0
+        }
+      ],
+      "reading_time_minutes": 0,
+      "reading_by_day": [],
+      "has_pdf": true,
+      "has_annotations": false,
+      "user_edits_version": 0,
+      "notes": "",
+      "research_context_id": "theonewam",
+      "research_context_selected": true,
+      "research_context_version": "2026-12-05T20:52:35+0800",
+      "relevance_generated_at": null,
+      "obsidian_path": "Papers/TheOneWAM/Generative Skill Chaining－ Long-Horizon Skill Planning with Diffusion Models.md"
+    },
+    {
+      "zotero_key": "JJXT7I8W",
+      "status": "reading",
+      "date_added_to_reading": "2026-12-05T21:26:18+0800",
+      "last_synced": "2026-12-05T21:26:18+0800",
+      "last_viewed": "",
+      "html_path": "papers/JJXT7I8W.html",
+      "edits_path": "papers/JJXT7I8W.edits.json",
+      "summary_path": "papers/JJXT7I8W.summary.json",
+      "metadata": {
+        "title": "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning",
+        "creators": [
+          {
+            "creatorType": "author",
+            "name": "Gaoyue Zhou"
+          },
+          {
+            "creatorType": "author",
+            "name": "Hengkai Pan"
+          },
+          {
+            "creatorType": "author",
+            "name": "Yann LeCun"
+          },
+          {
+            "creatorType": "author",
+            "name": "Lerrel Pinto"
+          }
+        ],
+        "itemType": "conferencePaper",
+        "date": "2025",
+        "venue": "Proceedings of the 42nd International Conference on Machine Learning",
+        "DOI": "10.48550/arXiv.2411.04983",
+        "url": "https://proceedings.mlr.press/v267/zhou25t.html",
+        "abstractNote": "The ability to predict future outcomes given control actions is fundamental for physical reasoning. However, such predictive models, often called world models, remains challenging to learn and are typically developed for task-specific solutions with online policy learning. To unlock world models' true potential, we argue that they should 1) be trainable on offline, pre-collected trajectories, 2) support test-time behavior optimization, and 3) facilitate task-agnostic reasoning. To this end, we present DINO World Model (DINO-WM), a new method to model visual dynamics without reconstructing the visual world. DINO-WM leverages spatial patch features pre-trained with DINOv2, enabling it to learn from offline behavioral trajectories by predicting future patch features. This allows DINO-WM to achieve observational goals through action sequence optimization, facilitating task-agnostic planning by treating goal features as prediction targets. We demonstrate that DINO-WM achieves zero-shot behavioral solutions at test time on six environments without expert demonstrations, reward modeling, or pre-learned inverse models, outperforming prior state-of-the-art work across diverse task families such as arbitrarily configured mazes, push manipulation with varied object shapes, and multi-particle scenarios.",
+        "keywords": [],
+        "extra": "arXiv: 2411.04983",
+        "publicationYear": "2025"
+      },
+      "collections": [
+        {
+          "key": "MFWSIGKI",
+          "name": "TheOneWAM",
+          "parent": false
+        }
+      ],
+      "selected_collection_key": "MFWSIGKI",
+      "tags": [],
+      "pdf_attachment_key": "3KWMV8EZ",
+      "annotation_count": 0,
+      "annotation_summary": {},
+      "read_dates": [
+        {
+          "date": "2026-12-05",
+          "source": "dateAdded",
+          "count": 0
+        }
+      ],
+      "reading_time_minutes": 0,
+      "reading_by_day": [],
+      "has_pdf": true,
+      "has_annotations": false,
+      "user_edits_version": 0,
+      "notes": "",
+      "research_context_id": "theonewam",
+      "research_context_selected": true,
+      "research_context_version": "2026-12-05T20:52:35+0800",
+      "relevance_generated_at": null,
+      "obsidian_path": "Papers/TheOneWAM/DINO-WM－ World Models on Pre-trained Visual Features enable Zero-shot Planning.md"
+    }
+  ]
+}

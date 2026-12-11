@@ -1,0 +1,60 @@
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.protocol
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect development d4ede48453cdbac150b8
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect development 727a3877e2f60e9f3fac
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect development 960fb8b718066c40559c
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect development 21102fae1e96466b206b
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review development arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review development publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review development terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review development publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review development join
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.fit
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked b8d3bebc13ba9dd3af47
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked 590a09f91e058d8b5d94
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked 77ba5c91878b2ea93c58
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked f63b6b9f92b435a704a6
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked 65cd2949accbf196206c
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked d9fe777252021018507e
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked f45989cbf5054db9c5bc
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.collect locked 9e573af2ded6d081db29
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.locked predict
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review locked arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.report
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review locked publish-arrivals
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review locked terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review locked publish-terminal
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.review locked join
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.locked join
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup init
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup capture
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 1
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 0
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 2
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 3
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 4
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 6
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 7
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 8
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 9
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 10
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup capture --scene 11
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup decide
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup execute
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 0
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 1
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 2
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 3
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 4
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 5
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 6
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 7
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 8
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 9
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 10
+env PYTHONPATH=/media/rae/Fuwei/TheOneWAM OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/rae/miniconda3/envs/lab/bin/python -u -m training.known_geometry_vq.pickup execute --scene 11
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup review
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup_review stage
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.pickup_review score
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.report
+/home/rae/miniconda3/envs/lab/bin/python -m training.known_geometry_vq.report

@@ -1,0 +1,26 @@
+sim/assets/panda.usd
+Paper Notes
+outputs/rack-stop-three-grasp-check
+outputs/rack-stop-breakaway-v2
+outputs/mini-pilot-v1
+outputs/mini-pilot-v2
+outputs/fixture-a-adjustable-qualification-v1
+outputs/full-pool-collection-v1
+outputs/full-pool-collection-v2
+outputs/fixture-a-first-reset-qualification-v2
+outputs/pool-a-stop-startup-check-v1
+outputs/pool-a-v1-startup-fault
+outputs/pool-b-fixture-a-v1-startup-fault
+outputs/pool-a-v1
+outputs/pool-b-fixture-a-v1
+outputs/wm-full-v1
+outputs/sealed-transfer-v1
+outputs/guide-reversal-v1
+outputs/known-geometry-vq-v1
+outputs/breakaway-hold-repair-v1
+outputs/breakaway-hold-repair-v2
+outputs/breakaway-hold-repair-v3
+outputs/breakaway-hold-repair-v3-replay
+outputs/fixture-a-terminal-gt-audit
+outputs/fixture-b-zeroshot-v1
+outputs/fixture-c-milestone2-v1
