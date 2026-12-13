@@ -1,0 +1,30 @@
+{
+  "completed_branches": 21,
+  "completed_scenes": 7,
+  "interrupted_before_setup": [
+    7,
+    8
+  ],
+  "logs": {
+    "execute-07-1797095826299498339.log": "20aa4fabc22aa4522174a75aa494bb41baf5f3fb944d1d9f55397bd02c91d3a5",
+    "execute-08-1797095826299535131.log": "ae87a5db1e17637ee36c107b9e5b61c89b71ff7e09e37da9e8edcd82bb601faa"
+  },
+  "status": 143,
+  "unstarted": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ]
+}

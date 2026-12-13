@@ -1,0 +1,17 @@
+{
+  "anonymized": true,
+  "derived_fields_removed": true,
+  "exact": true,
+  "input": [
+    "start-workspace.png",
+    "start-wrist.png",
+    "q_start"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "source_sha256": "3f674c5fb2d2cb2455565af27b8379d0da2f1b942b7b4f9700d1e3f29dc47322",
+  "starts": 24
+}

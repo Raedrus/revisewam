@@ -1,0 +1,12 @@
+original 0 24 {'changes': 0, 'sham_changes': 0, 'agrees_with_seated_opposite': 8, 'own_agrees_with_seated_opposite': 8}
+original 1 24 {'changes': 0, 'sham_changes': 0, 'agrees_with_seated_opposite': 8, 'own_agrees_with_seated_opposite': 8}
+original 2 24 {'changes': 0, 'sham_changes': 0, 'agrees_with_seated_opposite': 8, 'own_agrees_with_seated_opposite': 8}
+rvq-v2 0 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+rvq-v2 1 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+rvq-v2 2 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+vq-v3-frozen-r 0 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+vq-v3-frozen-r 1 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+vq-v3-frozen-r 2 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+rvq-v3 0 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+rvq-v3 1 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+rvq-v3 2 24 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}

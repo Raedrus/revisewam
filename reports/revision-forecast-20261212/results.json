@@ -1,0 +1,31 @@
+{
+  "choice_seeds": [],
+  "contrast": true,
+  "counts": {
+    "all_arrived": 15,
+    "all_failed": 2,
+    "arrived": 45,
+    "blocks": 3,
+    "conditions_by_block": {
+      "0": 5,
+      "1": 5,
+      "2": 5
+    },
+    "executions": 45,
+    "failed": 31,
+    "lifted": 45,
+    "opportunities": 13,
+    "opportunity_rate": 0.8666666666666667,
+    "partial_seat": 0,
+    "scenes": 15,
+    "seated": 14
+  },
+  "forecast_seeds": [
+    "0",
+    "2"
+  ],
+  "max_error": 0.0,
+  "steps": 9286,
+  "transfer": true,
+  "useful": false
+}

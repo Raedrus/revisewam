@@ -1,0 +1,12 @@
+reset,winner,earlier,earlier_winner,agree
+2,12,6,12,True
+4,32,4,32,True
+6,32,2,32,True
+10,12,6,12,True
+11,32,2,32,True
+12,12,4,32,False
+13,32,2,32,True
+14,32,8,32,True
+17,12,6,12,True
+21,32,2,32,True
+24,32,6,12,False

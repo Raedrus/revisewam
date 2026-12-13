@@ -1,0 +1,243 @@
+{
+  "arrival": {
+    "failed": 6,
+    "recall": {
+      "code_0": {
+        "balanced": 0.5833333333333333,
+        "miss": 0.5,
+        "seat": 0.6666666666666666
+      },
+      "code_1": {
+        "balanced": 0.6666666666666666,
+        "miss": 0.6666666666666666,
+        "seat": 0.6666666666666666
+      },
+      "code_2": {
+        "balanced": 0.5833333333333333,
+        "miss": 0.5,
+        "seat": 0.6666666666666666
+      },
+      "finger": {
+        "balanced": 0.25,
+        "miss": 0.3333333333333333,
+        "seat": 0.16666666666666666
+      },
+      "wrist": {
+        "balanced": 0.5,
+        "miss": 0.3333333333333333,
+        "seat": 0.6666666666666666
+      }
+    },
+    "seated": 6
+  },
+  "broad": {
+    "counts": {
+      "-12": {
+        "failed": 12
+      },
+      "12": {
+        "failed": 8,
+        "seated": 4
+      },
+      "32": {
+        "failed": 6,
+        "seated": 6
+      }
+    },
+    "events": [
+      3,
+      6,
+      10
+    ],
+    "matching_signature": [
+      3,
+      6,
+      10
+    ],
+    "models": {
+      "aware": [
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        },
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        },
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        }
+      ],
+      "incumbent": [
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        },
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        },
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        }
+      ],
+      "measured": [
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        },
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        },
+        {
+          "event_picks32": 3,
+          "hits": 6,
+          "picks32": 12,
+          "total": 12
+        }
+      ]
+    },
+    "winners": {
+      "12": 3,
+      "12 32": 1,
+      "32": 5,
+      "none": 3
+    }
+  },
+  "counts": {
+    "all_arrived": 16,
+    "all_failed": 6,
+    "arrived": 48,
+    "blocks": 16,
+    "conditions_by_block": {
+      "0": 1,
+      "1": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1
+    },
+    "executions": 48,
+    "failed": 37,
+    "lifted": 48,
+    "opportunities": 10,
+    "opportunity_rate": 0.625,
+    "partial_seat": 0,
+    "scenes": 16,
+    "seated": 11
+  },
+  "local": {
+    "counts": {
+      "-12": {
+        "failed": 4
+      },
+      "12": {
+        "failed": 4
+      },
+      "32": {
+        "failed": 3,
+        "seated": 1
+      }
+    },
+    "events": [],
+    "matching_signature": [],
+    "models": {
+      "aware": [
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        },
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        },
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        }
+      ],
+      "incumbent": [
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        },
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        },
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        }
+      ],
+      "measured": [
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        },
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        },
+        {
+          "event_picks32": 0,
+          "hits": 1,
+          "picks32": 4,
+          "total": 4
+        }
+      ]
+    },
+    "winners": {
+      "32": 1,
+      "none": 3
+    }
+  },
+  "max_error": 0,
+  "place_commands": 12694,
+  "repeatable": true
+}

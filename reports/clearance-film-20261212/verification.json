@@ -1,0 +1,244 @@
+[
+  {
+    "block": 1,
+    "command": 12,
+    "delta_enc": {
+      "q_arrival_hist": 0.0,
+      "q_lift": 0.0,
+      "q_start": 0.0,
+      "tip_arrival": 0.0,
+      "tip_lift": 0.0,
+      "tip_start": 0.0
+    },
+    "delta_place": {
+      "q_place": 0.0,
+      "q_reset": 0.0,
+      "targets": 0.0,
+      "ticks": 0.0
+    },
+    "events": [
+      30,
+      303,
+      399,
+      569
+    ],
+    "frame_count": 540,
+    "layout": "long",
+    "markers": {
+      "clamped": 231,
+      "light_close": 147,
+      "obs": 273,
+      "stroke_end": 207
+    },
+    "new_status": "failed",
+    "old_status": "failed",
+    "original_stroke": {
+      "command_mm": 12,
+      "tab_rgb_mm": [
+        465.0705056543166,
+        -105.38076211641147,
+        6.433253757322496
+      ],
+      "tab_slide_mm": 8.17959657936329,
+      "tab_x_before_mm": 465.0334119796753,
+      "tab_x_end_mm": 456.93087577819824,
+      "tip_slide_mm": 24.782833097012567,
+      "trial_id": "738db2985b426d257f0e"
+    },
+    "pickup_samples_identical": true,
+    "place_identical": true,
+    "scene": "b5b9e1f39f66416362f7",
+    "source_events": [
+      30,
+      303,
+      399,
+      569
+    ],
+    "source_seal": "f1901585460fa9f0ba1dc8f0cd09caa331c583139675c3071d9f71d615b7d593",
+    "stroke": {
+      "command_mm": 12,
+      "tab_rgb_mm": [
+        465.0705056543166,
+        -105.38076211641147,
+        6.433253757322496
+      ],
+      "tab_slide_mm": 8.17959657936329,
+      "tab_x_before_mm": 465.0334119796753,
+      "tab_x_end_mm": 456.93087577819824,
+      "tip_slide_mm": 24.782833097012567,
+      "trial_id": "738db2985b426d257f0e"
+    },
+    "terminal_identical": true,
+    "trial": "738db2985b426d257f0e",
+    "source": "guide",
+    "poses_sha256": "4d21c1b548808cb1ae1e39f8b7790bc4794a2af3a4eba3f8481781ca3fe78fd5",
+    "original_receipt_sha256": "87a2df4079e687de729d0e5a32ac6e147e422423784844a35f727e8acd751b6f"
+  },
+  {
+    "block": 1,
+    "command": 12,
+    "delta_enc": {
+      "q_arrival_hist": 0.0,
+      "q_lift": 0.0,
+      "q_start": 0.0,
+      "tip_arrival": 0.0,
+      "tip_lift": 0.0,
+      "tip_start": 0.0
+    },
+    "delta_place": {
+      "q_place": 0.0,
+      "q_reset": 0.0,
+      "targets": 0.0,
+      "ticks": 0.0
+    },
+    "events": [
+      30,
+      289,
+      384,
+      682
+    ],
+    "frame_count": 653,
+    "layout": "short",
+    "markers": {
+      "clamped": 217,
+      "light_close": 147,
+      "obs": 259,
+      "stroke_end": 193
+    },
+    "new_status": "seated",
+    "old_status": "seated",
+    "original_stroke": {
+      "command_mm": 12,
+      "tab_rgb_mm": [
+        465.28738408601635,
+        -105.40989078168275,
+        6.4731472921424755
+      ],
+      "tab_slide_mm": 27.145253962308868,
+      "tab_x_before_mm": 465.0537669658661,
+      "tab_x_end_mm": 438.14024329185486,
+      "tip_slide_mm": 27.135749841747355,
+      "trial_id": "a62b85cb8c7dbfffbb6b"
+    },
+    "pickup_samples_identical": true,
+    "place_identical": true,
+    "scene": "3713c36da16e3567c55a",
+    "source_events": [
+      30,
+      289,
+      384,
+      682
+    ],
+    "source_seal": "f1901585460fa9f0ba1dc8f0cd09caa331c583139675c3071d9f71d615b7d593",
+    "stroke": {
+      "command_mm": 12,
+      "tab_rgb_mm": [
+        465.28738408601635,
+        -105.40989078168275,
+        6.4731472921424755
+      ],
+      "tab_slide_mm": 27.145253962308868,
+      "tab_x_before_mm": 465.0537669658661,
+      "tab_x_end_mm": 438.14024329185486,
+      "tip_slide_mm": 27.135749841747355,
+      "trial_id": "a62b85cb8c7dbfffbb6b"
+    },
+    "terminal_identical": true,
+    "trial": "a62b85cb8c7dbfffbb6b",
+    "source": "guide",
+    "poses_sha256": "6bc70121b80c9f4e12c6a0eb603d5cfa2a7ecccbe06ef6bd24206747c1205d21",
+    "original_receipt_sha256": "1eece6d83727640ddf10ed5914e3bf4dd89b00fb2a11a1b7360fa6da4f570620"
+  },
+  {
+    "block": 1,
+    "command": 12,
+    "delta_enc": {
+      "q_arrival_hist": 0.0,
+      "q_lift": 0.0,
+      "q_start": 0.0,
+      "tip_arrival": 0.0,
+      "tip_lift": 0.0,
+      "tip_start": 0.0
+    },
+    "delta_place": {
+      "q_place": 0.0,
+      "q_reset": 0.0,
+      "targets": 0.0,
+      "ticks": 0.0
+    },
+    "events": [
+      30,
+      294,
+      389,
+      554
+    ],
+    "frame_count": 525,
+    "layout": "chosen",
+    "markers": null,
+    "new_status": "failed",
+    "old_status": "failed",
+    "original_stroke": null,
+    "pickup_samples_identical": null,
+    "place_identical": true,
+    "scene": "64b57116a2a85784a086",
+    "source_events": [
+      30,
+      294,
+      389,
+      554
+    ],
+    "source_seal": "aecf04411a5fb27d04a97ecef7c2d368bd36b8697324dbedbd7f7585bd7e8b4d",
+    "stroke": null,
+    "terminal_identical": true,
+    "trial": "4fdded611dd261cfd533",
+    "source": "coverage",
+    "poses_sha256": "46ecf7409ccb3001730636c40a35dac32e653d03f9e5b5bd6e3238ab19233a96",
+    "original_receipt_sha256": "34877b154b8aa1b79a71c01820e6fdc96030882bc909b370c934e2eecdbc0912"
+  },
+  {
+    "block": 1,
+    "command": 32,
+    "delta_enc": {
+      "q_arrival_hist": 0.0,
+      "q_lift": 0.0,
+      "q_start": 0.0,
+      "tip_arrival": 0.0,
+      "tip_lift": 0.0,
+      "tip_start": 0.0
+    },
+    "delta_place": {
+      "q_place": 0.0,
+      "q_reset": 0.0,
+      "targets": 0.0,
+      "ticks": 0.0
+    },
+    "events": [
+      30,
+      287,
+      382,
+      676
+    ],
+    "frame_count": 647,
+    "layout": "alternative",
+    "markers": null,
+    "new_status": "seated",
+    "old_status": "seated",
+    "original_stroke": null,
+    "pickup_samples_identical": null,
+    "place_identical": true,
+    "scene": "64b57116a2a85784a086",
+    "source_events": [
+      30,
+      287,
+      382,
+      676
+    ],
+    "source_seal": "aecf04411a5fb27d04a97ecef7c2d368bd36b8697324dbedbd7f7585bd7e8b4d",
+    "stroke": null,
+    "terminal_identical": true,
+    "trial": "775bf5e44c220400d82d",
+    "source": "coverage",
+    "poses_sha256": "d68b50eb00a8f802a51d9a0864372e979a33e0f2cb7f9d451d40779e1fcb22dc",
+    "original_receipt_sha256": "c817a50e195bb8aa70e76391785dc39a6f295dff63d0d46cfe12ed1b6b6be04f"
+  }
+]

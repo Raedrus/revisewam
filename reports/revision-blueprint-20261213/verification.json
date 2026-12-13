@@ -1,0 +1,19 @@
+{
+  "complete_trials": 66,
+  "conditions": 11,
+  "model_seal": "c8c09a07f82fd883ea20a8ca848d982b7e48d25368e203e2cc4b80adb304ded1",
+  "prior_hash": "44acb9fea3a3f3387a46dbae386f0313a3ee4354cc715484f0fa17a5197875f1",
+  "ranking_seal": "6e47f6cd8aae62b59fab59de23d7b7285a8c5d3e1a1f24688ef806076c828c9e",
+  "repeats_hash": "6060ef741a9abfeec5038ebf84332fb768eb1bcbac069b03214eac352628bca5",
+  "reversals": 3,
+  "seeds": 3,
+  "stable": {
+    "12": 0,
+    "32": 2
+  },
+  "uniform_max_parameter_delta": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

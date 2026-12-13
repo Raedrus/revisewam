@@ -1,0 +1,239 @@
+{
+  "cross_role_overlap": 0,
+  "exact": true,
+  "global_proxy_mse": [
+    [
+      0.45315162562527306,
+      0.020029833704691854,
+      0.08283923334028657
+    ],
+    [
+      0.45584829778651853,
+      0.019729070469036148,
+      0.019695165509475514
+    ],
+    [
+      0.41433032192785463,
+      0.026048492831398,
+      0.028658902486356424
+    ]
+  ],
+  "max_static_error_m": 2.9419188640744665e-08,
+  "radius": 0.02148059784368298,
+  "roles": {
+    "archive": {
+      "pairs_sha": "d33a24fd6b60af464f32565f498d5fedccaa95e00e64daae8b62f3d8ae64aa94",
+      "starts": 72,
+      "trials": 72,
+      "trials_sha": "13d2d7b271e756803d8c76aac27cba45e01eb5daa5ecdc4facdce6ad548fa766",
+      "unique_pairs": 72
+    },
+    "calibration": {
+      "pairs_sha": "186e65eedc498aac93279f6a473c5536ccd73460aadd8e4e2f8987c44be38864",
+      "starts": 12,
+      "trials": 36,
+      "trials_sha": "9348aaa6a023e52b5add53cecdca987cbe0b05ac4782a07b461a8f56d26011c1",
+      "unique_pairs": 12
+    },
+    "evaluation": {
+      "pairs_sha": "8a081d09df5a60dc3006001162ac888de28d834e880daabf3af9bd2255f86961",
+      "starts": 56,
+      "trials": 504,
+      "trials_sha": "3dcb9f6076182c97ab9fef575eb327cc0cd4631eddc16a38a3b2e8a2c5efbc46",
+      "unique_pairs": 56
+    },
+    "practice": {
+      "pairs_sha": "f0b2cdadb9d86c54b32859887567c2e41a8c2840ec630aa91eea5cb1f65f5ed1",
+      "starts": 6,
+      "trials": 54,
+      "trials_sha": "77854c1c8442dc78861658bdccb3452d339c60c0db7367f3745b8ebc03c6311e",
+      "unique_pairs": 6
+    },
+    "qualification": {
+      "pairs_sha": "ab80bda308cc7c52a1350d1bd425a6a5b8141666fdc22901ea79bd8a46e0092c",
+      "starts": 36,
+      "trials": 324,
+      "trials_sha": "bfa16d8ae259891e97ce6b75c31333a1430c3ba4864721eb263422bc39470fac",
+      "unique_pairs": 36
+    },
+    "retired": {
+      "pairs_sha": "1577f5afc1f992dc29093c852820a8ccbf3e410cebec4e51134375a13cc2b78b",
+      "starts": 48,
+      "trials": 432,
+      "trials_sha": "1bc377bfbc87d518e4a3fc7eeddbc2949831c8c1eac910f360343c89fbd92112",
+      "unique_pairs": 48
+    }
+  },
+  "support": {
+    "IO_10": {
+      "accepted": 3,
+      "count": 8,
+      "interval": [
+        0.01846795393696431,
+        0.027189558220898767
+      ],
+      "sources": [
+        {
+          "matched_knn": 2,
+          "primary": 1,
+          "v3": 5
+        },
+        {
+          "matched_knn": 1,
+          "primary": 2,
+          "v3": 5
+        },
+        {
+          "matched_knn": 2,
+          "primary": 1,
+          "v3": 5
+        }
+      ]
+    },
+    "IO_16": {
+      "accepted": 7,
+      "count": 8,
+      "interval": [
+        0.014562422670089793,
+        0.021563644175244794
+      ],
+      "sources": [
+        {
+          "matched_knn": 3,
+          "primary": 4,
+          "v3": 1
+        },
+        {
+          "matched_knn": 3,
+          "primary": 4,
+          "v3": 1
+        },
+        {
+          "matched_knn": 5,
+          "primary": 2,
+          "v3": 1
+        }
+      ]
+    },
+    "IO_4": {
+      "accepted": 0,
+      "count": 8,
+      "interval": [
+        0.03238849557341105,
+        0.044375623518387405
+      ],
+      "sources": [
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        }
+      ]
+    },
+    "IO_close": {
+      "accepted": 0,
+      "count": 8,
+      "interval": [
+        0.07820133853427576,
+        0.08639618627133613
+      ],
+      "sources": [
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        }
+      ]
+    },
+    "IO_free": {
+      "accepted": 0,
+      "count": 8,
+      "interval": [
+        0.09331121934762031,
+        0.11675079814783514
+      ],
+      "sources": [
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        }
+      ]
+    },
+    "OI_16": {
+      "accepted": 8,
+      "count": 8,
+      "interval": [
+        0.013991963653428854,
+        0.02079840108912737
+      ],
+      "sources": [
+        {
+          "matched_knn": 5,
+          "primary": 3
+        },
+        {
+          "matched_knn": 3,
+          "primary": 5
+        },
+        {
+          "matched_knn": 4,
+          "primary": 4
+        }
+      ]
+    },
+    "OI_free": {
+      "accepted": 0,
+      "count": 8,
+      "interval": [
+        0.09377735333570156,
+        0.11084510187409742
+      ],
+      "sources": [
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        },
+        {
+          "v3": 8
+        }
+      ]
+    }
+  },
+  "times": {
+    "boundary": 1797145789443745100,
+    "calibration_capture": 1797143825534291384,
+    "calibration_captured": 1797143892980141584,
+    "calibration_done": 1797144015428962832,
+    "calibration_movement": 1797143894255856721,
+    "calibration_seal": 1797143893115441000,
+    "design": 1797143595328129500,
+    "graded": 1797145825409982400,
+    "hands": 1797145764470887000,
+    "issued": 1797144360848868224,
+    "lock": 1797144028784566900,
+    "precommit": 1797143824440840700,
+    "replayed": 1797144379833599239,
+    "retired_check": 1797143614297853300,
+    "sealed": 1797145764619892100,
+    "table": 1797144028472555200,
+    "test_capture": 1797144044980746473,
+    "test_captured": 1797144348059636863,
+    "test_done": 1797145763206812003,
+    "test_movement": 1797144381156697381
+  }
+}

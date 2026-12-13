@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReviseWAM · At arrival</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:32px 22px;background:#f5f7f8;color:#152d42;font:16px/1.5 system-ui}
+h1{font-size:clamp(27px,4vw,43px);letter-spacing:-.04em;margin:10px 0}p{max-width:850px;margin:7px 0 20px}
+b{color:#00675f}header{font-size:13px;letter-spacing:.12em;color:#00675f;font-weight:bold}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:24px 0}select{font:inherit;padding:6px;border:1px solid #879baa;background:white;color:inherit;border-radius:6px}
+input{accent-color:#00675f}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+article{border:1px solid #d4dfe4;border-radius:9px;padding:15px;background:white}article.active{outline:2px solid #007774}
+article>div{display:flex;gap:12px;align-items:center}img{width:44%;max-width:148px;height:auto;border-radius:4px}
+h2{font-size:16px;margin:0 0 12px;text-transform:capitalize;display:flex;justify-content:space-between}span{font-size:14px;color:#a44620}span.good{color:#00675f}
+section{font-size:14px;font-variant-numeric:tabular-nums}small{font-size:12px;color:#567;display:block;margin:10px 0}
+button{width:100%;padding:8px;background:#e8f2f2;color:#005c57;border:0;border-radius:6px;cursor:pointer;font-weight:600}
+button[aria-pressed=true]{background:#00675f;color:white}footer{font-size:14px;margin-top:24px}
+</style>
+<header>REVISEWAM &nbsp; / &nbsp; DEVELOPMENT RECORDS</header>
+<h1>What the wrist saw before PLACE</h1>
+<p>Compare the actual 128 × 128 reader crops. Cards run from the smallest to the largest horizontal displacement along x. Select a reference to see how far each four-value grip code moved.</p>
+<nav>
+<label>Base <select id="base"><option>142</option><option>104</option><option>154</option></select> mm</label>
+<label>Grasp <select id="cmd"><option value="32">+32</option><option value="12">+12</option><option value="-12">−12</option></select> mm</label>
+<label>Reader seed <select id="seed"><option>0</option><option>1</option><option>2</option></select></label>
+<label><input type="checkbox" id="released" checked> Releases only</label></nav>
+<p id="count" aria-live="polite"></p><main id="grid"></main>
+<footer>Pitch and x displacement come from verified simulator replays and were excluded from model inputs. The score uses the recorded arrival code and original nest image. It is a diagnostic seat score, separate from the forecast at pickup. Reset numbers start at zero. Each row represents a recorded execution shared by all three seeds.</footer>
+<script>
+const rows=__ROWS__, el=id=>document.getElementById(id);
+function draw(ref){
+ const s=el('seed').value;
+ const a=rows.filter(x=>x.body===el('base').value&&x.command===el('cmd').value&&(!el('released').checked||x.released==='True')).sort((x,y)=>x.dx_mm-y.dx_mm);
+ const r=a.find(x=>x.trial===ref)||a[0];
+ el('count').textContent=a.length?a.length+' arrivals · '+a.filter(x=>x.seated==='True').length+' seated · '+new Set(a.map(x=>x.study)).size+' studies':'No releases in this group. Clear “Releases only” to see all arrivals.';
+ el('grid').innerHTML=a.map(x=>{
+ const distance=Math.hypot(...[0,1,2,3].map(i=>x['R'+s+'_'+i]-r['R'+s+'_'+i]));
+ const win=x.seated==='True',state=win?'Seated':x.released==='True'?'Failed':'Withheld';
+ return `<article class="${r===x?'active':''}"><h2>${x.study} · ${x.reset} <span class="${win?'good':''}">${state}</span></h2>
+ <div><img alt="Recorded wrist crop for ${x.trial}" src="data:image/png;base64,${x.image}"><section>Pitch &nbsp; ${(+x.pitch_deg).toFixed(2)}°<br>Δx &nbsp; ${(+x.dx_mm).toFixed(2)} mm<br>Gap &nbsp; ${(+x.gap_mm).toFixed(3)} mm<br>Score &nbsp; ${(+x['score_'+s]).toFixed(5)}<br><b>Code Δ &nbsp; ${distance.toFixed(4)}</b></section></div>
+ <small>Trial &nbsp; ${x.trial}</small><button aria-pressed="${r===x}" data-ref="${x.trial}">${r===x?'Reference crop':'Set as reference'}</button></article>`;
+ }).join('');
+}
+document.querySelector('nav').onchange=()=>draw(document.querySelector('button[aria-pressed=true]')?.dataset.ref);
+el('grid').onclick=e=>{if(e.target.dataset.ref)draw(e.target.dataset.ref)};
+draw();
+</script></html>

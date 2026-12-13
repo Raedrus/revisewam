@@ -1,0 +1,110 @@
+{
+  "advance": false,
+  "arrivals": 96,
+  "attempts": 96,
+  "cells": [
+    {
+      "arrived": 12,
+      "gap": 4,
+      "mode": "center",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 4,
+      "mode": "offset",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 4,
+      "mode": "raised",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 4,
+      "mode": "color",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 16,
+      "mode": "center",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 16,
+      "mode": "offset",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 16,
+      "mode": "raised",
+      "usable_starts": 4
+    },
+    {
+      "arrived": 12,
+      "gap": 16,
+      "mode": "color",
+      "usable_starts": 4
+    }
+  ],
+  "contrasts": {
+    "offset": {
+      "forecast": false,
+      "physical": {
+        "by_gap": [
+          {
+            "direction": 0,
+            "gap": 4,
+            "negative": 0,
+            "nuisance_ok": 3,
+            "passed": false,
+            "positive": 0
+          },
+          {
+            "direction": 0,
+            "gap": 16,
+            "negative": 0,
+            "nuisance_ok": 3,
+            "passed": false,
+            "positive": 0
+          }
+        ],
+        "passed": false
+      },
+      "qualified": false,
+      "residual_seeds": []
+    },
+    "raised": {
+      "forecast": true,
+      "physical": {
+        "by_gap": [
+          {
+            "direction": 0,
+            "gap": 4,
+            "negative": 2,
+            "nuisance_ok": 1,
+            "passed": false,
+            "positive": 0
+          },
+          {
+            "direction": -1,
+            "gap": 16,
+            "negative": 4,
+            "nuisance_ok": 1,
+            "passed": false,
+            "positive": 0
+          }
+        ],
+        "passed": false
+      },
+      "qualified": false,
+      "residual_seeds": []
+    }
+  },
+  "transport": true
+}

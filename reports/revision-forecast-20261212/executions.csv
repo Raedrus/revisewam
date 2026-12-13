@@ -1,0 +1,46 @@
+scene,reset,layout,pickup,winners,command,trial,status,arrived,stop,released,steps,replay_error
+8d02ea9d2c9af067ef95,0,IO,close,,-12,6b91ce6d62fa875047fe,failed,True,vertical_stall,False,238,0.0
+8d02ea9d2c9af067ef95,0,IO,close,,12,6217b61643866825c062,failed,True,vertical_stall,False,215,0.0
+8d02ea9d2c9af067ef95,0,IO,close,,32,250948a93e47cb66c89b,failed,True,step_limit,True,277,0.0
+e270bef09f55eeb017c0,0,IO,free,12,-12,c3bdcbb351a66238cd67,failed,True,vertical_stall,False,217,0.0
+e270bef09f55eeb017c0,0,IO,free,12,12,ee23915d23fe5feea9f5,seated,True,step_limit,True,275,0.0
+e270bef09f55eeb017c0,0,IO,free,12,32,d2c719f8425538f330cb,failed,True,vertical_stall,False,119,0.0
+0bbbdf695206034c0b50,0,OI,close,,-12,5bcdd4c7edfa9f95bac5,failed,True,vertical_stall,False,238,0.0
+0bbbdf695206034c0b50,0,OI,close,,12,c6824a81cc2425e5607e,failed,True,target_reached,True,249,0.0
+0bbbdf695206034c0b50,0,OI,close,,32,5ef3a556144a3c9697df,failed,True,vertical_stall,False,183,0.0
+a6c9b8e235eadbbc5fbc,0,OI,free,-12,-12,b4c881615d5ba9eed9bf,seated,True,target_reached,True,242,0.0
+a6c9b8e235eadbbc5fbc,0,OI,free,-12,12,195e9ed8cc4a87c9638e,failed,True,vertical_stall,False,174,0.0
+a6c9b8e235eadbbc5fbc,0,OI,free,-12,32,4ae1ab906b79200af595,failed,True,vertical_stall,False,119,0.0
+87153e957d6f88e01450,0,near,free,-12,-12,5733434ac0f0eb2ac4a5,seated,True,step_limit,True,266,0.0
+87153e957d6f88e01450,0,near,free,-12,12,f3d3077283b7b537e695,failed,True,vertical_stall,False,118,0.0
+87153e957d6f88e01450,0,near,free,-12,32,80369bdb077b2789395b,failed,True,vertical_stall,False,110,0.0
+1d863b74adc97940dbb3,1,IO,close,12,-12,17764af016ff8d778dec,failed,True,vertical_stall,False,241,0.0
+1d863b74adc97940dbb3,1,IO,close,12,12,e13118fe195da9b636d2,seated,True,step_limit,True,296,0.0
+1d863b74adc97940dbb3,1,IO,close,12,32,ff64118ab8fffdf305e0,failed,True,step_limit,True,277,0.0
+6ad64a797c8ae2623f2b,1,IO,free,12,-12,83edabb578ac91539eea,failed,True,vertical_stall,False,221,0.0
+6ad64a797c8ae2623f2b,1,IO,free,12,12,5644d6365e2ac3be6109,seated,True,step_limit,True,276,0.0
+6ad64a797c8ae2623f2b,1,IO,free,12,32,b4ee8b185112be8000c4,failed,True,vertical_stall,False,119,0.0
+dd40755ba8b6fd436df2,1,OI,close,12,-12,d4051c6e39df840910b0,failed,True,vertical_stall,False,241,0.0
+dd40755ba8b6fd436df2,1,OI,close,12,12,c27919c2d0f7d4379833,seated,True,step_limit,True,297,0.0
+dd40755ba8b6fd436df2,1,OI,close,12,32,237b6a649fb0f2e575ea,failed,True,vertical_stall,False,180,0.0
+0e07ea24c098b2064d80,1,OI,free,-12,-12,d4bb7cf141673a2b6e63,seated,True,target_reached,True,249,0.0
+0e07ea24c098b2064d80,1,OI,free,-12,12,e4e2f20542b14e77df08,failed,True,vertical_stall,False,177,0.0
+0e07ea24c098b2064d80,1,OI,free,-12,32,bf5083187a785fb6f81e,failed,True,vertical_stall,False,121,0.0
+c5c2c4445971e66b76a0,1,near,free,-12,-12,e5495e9daa1fbca21927,seated,True,step_limit,True,268,0.0
+c5c2c4445971e66b76a0,1,near,free,-12,12,a0a906751dc759b327f3,failed,True,vertical_stall,False,121,0.0
+c5c2c4445971e66b76a0,1,near,free,-12,32,0027ec4610a0b6f9e85b,failed,True,vertical_stall,False,112,0.0
+7c5bb9759490de63bb5f,2,IO,close,12 32,-12,3fbd2aec7c66e576752b,failed,True,vertical_stall,False,238,0.0
+7c5bb9759490de63bb5f,2,IO,close,12 32,12,abf4ee5ff0b49446ae0d,seated,True,step_limit,True,294,0.0
+7c5bb9759490de63bb5f,2,IO,close,12 32,32,4af17d00c5a5f074cfe0,seated,True,step_limit,True,277,0.0
+3ba11848884df9a84b2c,2,IO,free,12,-12,05550a1fe425a279e8e4,failed,True,vertical_stall,False,216,0.0
+3ba11848884df9a84b2c,2,IO,free,12,12,dde7a24ee5cdef505f97,seated,True,step_limit,True,274,0.0
+3ba11848884df9a84b2c,2,IO,free,12,32,633530b7fde6749ffae8,failed,True,vertical_stall,False,119,0.0
+ea5236eda258dfa35aae,2,OI,close,12,-12,3cc2732c8adf99a6170f,failed,True,vertical_stall,False,238,0.0
+ea5236eda258dfa35aae,2,OI,close,12,12,160022938d3ed8e98d35,seated,True,target_reached,True,242,0.0
+ea5236eda258dfa35aae,2,OI,close,12,32,6bf1a0886ebb94bb7c41,failed,True,vertical_stall,False,187,0.0
+72c351dc2f3cfb0c3fb5,2,OI,free,-12,-12,4c225f2c7c51bbaf2ce6,seated,True,target_reached,True,252,0.0
+72c351dc2f3cfb0c3fb5,2,OI,free,-12,12,ade1f51b47fa03ecec4b,failed,True,vertical_stall,False,175,0.0
+72c351dc2f3cfb0c3fb5,2,OI,free,-12,32,fb0d2b03cc03bfa77221,failed,True,vertical_stall,False,119,0.0
+861cd33d6fc1e2f88c41,2,near,free,-12,-12,52ec1a8c5eb455b178f3,seated,True,target_reached,True,192,0.0
+861cd33d6fc1e2f88c41,2,near,free,-12,12,f9eb5639afa850be4514,failed,True,vertical_stall,False,118,0.0
+861cd33d6fc1e2f88c41,2,near,free,-12,32,93335ce871e2cb7dd310,failed,True,vertical_stall,False,109,0.0

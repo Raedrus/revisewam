@@ -1,0 +1,18 @@
+# Goal · Test whether the system can choose a useful revision
+
+Use the same robot, public observations, controller and terminal tests. Run a development benchmark that separates the **next intervention to investigate** from **permission to replace a policy**. Keep every deployed component frozen. No prior confirmation cohort may be opened. Preserve the failed clearance qualification and all failed sets. No training on the development outcomes.
+
+## Fixed cases
+
+Use the existing right-side B guide and nuisance reset blocks as six development blocks. Every method receives the same executed three-command outcomes. Provide a separate fresh panel with three new matched resets and both guide layouts, with and without a finish-only edit. Seal each recommendation from the archive and every corresponding first choice before fresh motion. Count 12 new starts and 36 physical simulator branches once across all cases, models and seeds. These are repeated development checks, not final confirmation.
+
+- A. Unchanged v3 under guide and harmless appearance shifts. A perfect incumbent should be kept.
+- B. Historical original model before guide adaptation. Its existing V/Q-only adaptation is an available alternative using the same R/G. The anticipated route is scorer repair if practice transfers.
+- C. Positive control with a transposition of the two smaller commands at the forecast output only. The measured-grip path is unchanged. The anticipated route is same-code forecasting. Also test the unmodified left rack interference records separately. A software perturbation cannot establish a natural transfer result.
+- D. Positive control with a constant hand code in both predicted and observed paths. Test whether a learned hand measurement can recover performance after loss of information. This deliberately removes information. It cannot show that v3 needs a new physical variable. Assess natural D against the sealed candidate screens, independently of this positive control.
+
+The route function receives only matrices of success by reset, arm and seed from past alternatives, plus observed-code diagnostics. No case name, setup or injected fault is supplied. Keep if no avoidable miss. If every action failed, flag coverage. Require positive net gains on at least two development blocks and at least two seeds, with no aggregate seed loss, and improvement on average. A forecast recommendation also requires observed-code rescue. Prefer the smallest change at tied gains. A hand proposal requires measurable improvement over both simpler repairs. Report all routes including unresolved. No recommendation overrides the deployment gate.
+
+## Comparisons
+
+Replay the original and historical scorer-only branches. Use archive-only, within-command and goal nearest pickup images as the same-code forecast alternative. For the constant-code control this can return only the same constant. Train an independent replacement using placement labels to learn one scalar hand measurement and an interaction with the frozen fixture encoding, then forecast that scalar on the old pickup archive. Avoid naming its meaning. Compare always keep, always scorer-only, always replace the learned hand pathway, and matched direct and auxiliary direct students. Always replace is a fixed retraining proxy for the learned pathway with the perception base and motor routines frozen. Also report the original v3 full checkpoint as a restoration control. Require independent fresh predictions, command receipts and controller replay. Count selected scope separately from realized success and include failures even if the selector is wrong. Inspect natural alignment and legacy failures separately with no retuning. No validation label enters the forecast or learned hand modules.

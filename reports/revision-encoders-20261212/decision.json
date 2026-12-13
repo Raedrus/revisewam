@@ -1,0 +1,110 @@
+{
+  "alternatives": {
+    "cls": {
+      "checks": {
+        "alignment": true,
+        "archive": true,
+        "local": true,
+        "lost": true,
+        "right": true,
+        "transfer": false
+      },
+      "follow_up": false
+    },
+    "dino": {
+      "checks": {
+        "alignment": true,
+        "archive": false,
+        "local": true,
+        "lost": true,
+        "right": true,
+        "transfer": false
+      },
+      "follow_up": false
+    },
+    "dino_early": {
+      "checks": {
+        "alignment": true,
+        "archive": true,
+        "local": true,
+        "lost": false,
+        "right": true,
+        "transfer": true
+      },
+      "follow_up": false
+    },
+    "dino_spatial": {
+      "checks": {
+        "alignment": false,
+        "archive": true,
+        "local": true,
+        "lost": false,
+        "right": true,
+        "transfer": true
+      },
+      "follow_up": false
+    },
+    "mean": {
+      "checks": {
+        "alignment": true,
+        "archive": false,
+        "local": true,
+        "lost": false,
+        "right": true,
+        "transfer": true
+      },
+      "follow_up": false
+    },
+    "random": {
+      "checks": {
+        "alignment": false,
+        "archive": false,
+        "local": false,
+        "lost": true,
+        "right": true,
+        "transfer": false
+      },
+      "follow_up": false
+    },
+    "rgb_early": {
+      "checks": {
+        "alignment": false,
+        "archive": false,
+        "local": false,
+        "lost": false,
+        "right": true,
+        "transfer": false
+      },
+      "follow_up": false
+    },
+    "rgb_spatial": {
+      "checks": {
+        "alignment": false,
+        "archive": false,
+        "local": false,
+        "lost": true,
+        "right": true,
+        "transfer": false
+      },
+      "follow_up": false
+    }
+  },
+  "spatial": {
+    "dino": {
+      "increased": [
+        false,
+        false,
+        false
+      ],
+      "repeat": false
+    },
+    "rgb": {
+      "increased": [
+        false,
+        false,
+        false
+      ],
+      "repeat": false
+    }
+  }
+}

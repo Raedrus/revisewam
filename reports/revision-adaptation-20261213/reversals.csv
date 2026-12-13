@@ -1,0 +1,9 @@
+draw,IO_free,IO_close,IO_16,OI_free,IO_4,OI_16,strict
+1,12,,,-12,,,False
+2,12,,,-12,32,,False
+3,12,,,-12,,-12,False
+4,12,,,-12,,-12,False
+5,12,12,,-12,,,False
+6,12,,,-12,,-12,False
+7,12,,,-12,,,False
+8,12,,12,-12,,,False

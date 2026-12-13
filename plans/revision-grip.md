@@ -1,0 +1,15 @@
+# Does the measured grip actually explain the near-lip failure?
+
+Master v1.10 §§10, 15, 18, 21.16. Local development replication of the single left near-lip coverage start f7b748fc3e0737d203ab. No reserved evaluation, training on new outcomes, controller change, threshold search, replacement or model promotion. The original v3 grip reader, forecaster, fixture scorer, transport model, all motor routines and terminal evaluator stay fixed. Keep DINOv2 linear, DINOv2 neural with early pooling and the RGB linear readout fixed as well. Reconstruct the linear predictors solely from the 144 old TRAIN pickups with the original labels, cells and ridge rule. Hash the predictions and reproduce them before motion. The original direct and structured controls remain in the standard campaign.
+
+## Three matched blocks
+
+Use seed 476901 and randomize within ±0.15 mm, ±0.40 mm, ±0.40 degrees around the original (+2.8063 mm, +4.0374 mm, −4.9536 degrees) reset. Same free pickup, cameras and three commands −12, +12 and +32 mm in each layout. On the left use unmodified Fixture B with the near and far lips including the original fasteners. Use right IO/OI guide layouts as positive controls. Three complete blocks give 12 starts and 36 branches. This is deliberately local. Keep all failures. Record passive simulator states for evaluation only. Check all streams, decision timing, command replay, release, outcomes and settled grades.
+
+## Stop rule and interpretation
+
+Call a left reset informative if both lip conditions have three arrivals, only −12 seats on near and +12 fails there. The far outcome is reported separately. Require at least two informative blocks including block 3. A repeated observed-grip error requires that on at least two informative blocks including block 3 the same two or more seeds rank +12 above −12 both by raw seating logit and by transport-weighted score using real arrival readings. Report all three commands and seeds. Report separately whether the right IO/OI guides have the intended sole +12 and −12 winners. Inconclusive if there are too few informative resets. Do not refit deployed components or infer a population frequency.
+
+## Internal diagnostics
+
+Compare grip codes, wrist and finger evidence for −12 versus +12 across resets. Use a fixed nearest-other-reset test to identify whether codes distinguish the delivered grips. Compare real and swapped grips at the same nest, real and swapped matched near/far nest images at the same grip, plus the known IO/OI guide contrast. Compare frozen scoring with existing TRAIN-only scoring corrections on the old representation. Test a separate readout of the old grip and fixture codes using only reviewed TRAIN placement labels, with the same readout on raw hand or raw fixture features. Check held-out historical placements and fresh measured-grip decisions separately. A distinct code does not prove outcome sufficiency. A correct TRAIN-only re-ranking would support a scorer repair only if retained elsewhere. Any remaining ambiguity or failed recurrence leaves selection open. No diagnostic can change a pre-pickup choice.

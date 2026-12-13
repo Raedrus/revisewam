@@ -1,0 +1,86 @@
+{
+  "area_frac": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "asymmetry_mm": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "center_px": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "depth_mm": {
+    "complete": false,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "gap_mm": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "hand_dino": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "hand_rgb": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "height_px": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "lateral_mm": {
+    "complete": false,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "longitudinal_mm": {
+    "complete": false,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "pitch_deg": {
+    "complete": false,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "roll_deg": {
+    "complete": false,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "skew_px": {
+    "complete": true,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  },
+  "yaw_deg": {
+    "complete": false,
+    "lead": false,
+    "raw_both": false,
+    "residual_seeds_both": []
+  }
+}

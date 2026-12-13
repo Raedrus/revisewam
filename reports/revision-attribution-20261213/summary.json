@@ -1,0 +1,107 @@
+{
+  "arrived": 144,
+  "attempts": 144,
+  "carry_steps": 16499,
+  "corrected": [
+    8,
+    14
+  ],
+  "corrected_draws": [
+    2,
+    4
+  ],
+  "empty_conditions": 10,
+  "forecast_lead": true,
+  "grasp_steps": 38191,
+  "lifted": 144,
+  "menus": {
+    "0": 30,
+    "1": 13,
+    "2": 5
+  },
+  "mixed_groups": 3,
+  "place_steps": 32100,
+  "released": 67,
+  "robust_miss": [
+    7,
+    8,
+    14
+  ],
+  "seated": 23,
+  "seeds": [
+    {
+      "choices": {
+        "32": 16
+      },
+      "corrected": [
+        8,
+        14
+      ],
+      "gains": 6,
+      "hits": 8,
+      "losses": 0,
+      "menus": 48,
+      "misses": [
+        7,
+        8,
+        14
+      ],
+      "seed": "0",
+      "solvable_misses": 10,
+      "sub_available": 48,
+      "sub_hits": 14
+    },
+    {
+      "choices": {
+        "32": 16
+      },
+      "corrected": [
+        8,
+        14
+      ],
+      "gains": 6,
+      "hits": 8,
+      "losses": 0,
+      "menus": 48,
+      "misses": [
+        7,
+        8,
+        14
+      ],
+      "seed": "1",
+      "solvable_misses": 10,
+      "sub_available": 48,
+      "sub_hits": 14
+    },
+    {
+      "choices": {
+        "32": 16
+      },
+      "corrected": [
+        8,
+        14
+      ],
+      "gains": 6,
+      "hits": 8,
+      "losses": 0,
+      "menus": 48,
+      "misses": [
+        7,
+        8,
+        14
+      ],
+      "seed": "2",
+      "solvable_misses": 10,
+      "sub_available": 48,
+      "sub_hits": 14
+    }
+  ],
+  "specific_draws": {
+    "16_flat2": [],
+    "16_raised": [],
+    "4_flat2": [],
+    "4_raised": []
+  },
+  "stable_available": 6,
+  "support_lead": false
+}

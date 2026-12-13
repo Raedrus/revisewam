@@ -1,0 +1,25 @@
+reset,trial,available,xy_mm,warning,decision,released,lead_seconds,grade,minus12,plus12,winners
+1,57636816478179d655d4,True,0.5020565600443703,True,180,True,3.0,failed,failed,failed,none
+2,95ee80454bfa0b727d94,True,0.7038513645305555,True,180,True,3.0,failed,failed,seated,12
+3,22300de42e9b8d6b4b60,True,0.2045450813481829,False,180,True,3.0,seated,failed,seated,12 32
+4,81ae2435659d0f7311fd,True,0.20818117732836758,False,112,True,0.7333333333333333,seated,failed,failed,32
+5,7ff39aed271c648f0f18,True,0.6416462783931152,True,180,True,3.0,failed,failed,failed,none
+6,ca36dda50ac405d5fe33,True,0.1916287514831812,False,180,True,3.0,seated,failed,failed,32
+7,f65a4f59a7e63aca4ed7,True,0.6204005452014804,True,180,True,3.0,failed,failed,failed,none
+8,7d7870eeac134ee3d59e,True,1.0049753482457382,True,180,True,3.0,failed,failed,failed,none
+9,0e5b6dd092e0641cd8a1,True,0.4369180216756592,True,180,True,3.0,failed,failed,failed,none
+10,34343e0f196bf6fcc9fa,True,0.5681404222224103,True,180,True,3.0,failed,failed,seated,12
+11,34f90cc52bf5038577a5,True,0.18731236700793133,False,180,True,3.0,seated,failed,failed,32
+12,ac23c71795bea1e6421c,True,0.7985168641071683,True,180,True,3.0,failed,failed,seated,12
+13,d93bb92a5b69aa3c8660,True,0.20542952992148247,False,180,True,3.0,seated,failed,failed,32
+14,3a20ed5b3a3292f9ff0e,True,0.132117967740073,False,180,True,3.0,seated,failed,failed,32
+15,12cb0081b7ac5e771e8e,True,0.8847415103978734,True,180,True,3.0,failed,failed,failed,none
+16,10d96342d03dd116af34,True,0.40971012787427374,True,180,True,3.0,failed,failed,failed,none
+17,a0fc214d7422042be2d7,True,0.5298073467308028,True,116,True,0.8666666666666667,failed,failed,seated,12
+18,71b28e8309a28e1d1d6c,True,0.15700590760022934,False,180,True,3.0,seated,failed,seated,12 32
+19,ae07fcacbf89666dda12,True,0.17442839973816215,False,180,True,3.0,seated,failed,seated,12 32
+20,ff29ff372ae38dbf8dca,True,0.39206689008253776,True,118,True,0.9333333333333333,failed,failed,failed,none
+21,55b355df42f605b1599e,True,0.32433424502915337,False,180,True,3.0,seated,failed,failed,32
+22,28cb58cfa720fda5c051,True,0.20420574339392925,False,180,True,3.0,seated,failed,seated,12 32
+23,850d1da27406e55698b9,True,0.59268054168269,True,180,True,3.0,failed,failed,failed,none
+24,da335738102aad733c5f,True,0.18516969042597498,False,180,True,3.0,seated,failed,failed,32

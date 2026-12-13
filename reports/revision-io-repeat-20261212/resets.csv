@@ -1,0 +1,17 @@
+cohort,reset,scene,winners,event,signature,released32,status_-12,status_12,status_32
+broad,1,3a514c7f291c2ba24349,none,False,False,True,failed,failed,failed
+broad,2,a9305500a569c535b6d2,32,False,False,True,failed,failed,seated
+broad,3,926ac42bdce089677ce4,12,True,True,True,failed,seated,failed
+broad,4,a0f19adddbccc5d7bec9,32,False,False,True,failed,failed,seated
+broad,5,2f184cc7f998aaafc3b9,32,False,False,True,failed,failed,seated
+broad,6,30457ccebade17545301,12,True,True,True,failed,seated,failed
+broad,7,bc9b69a143257f44576a,12 32,False,False,True,failed,seated,seated
+broad,8,23cc56745e3fcfe58353,32,False,False,True,failed,failed,seated
+broad,9,410d6868f7071153adab,32,False,False,True,failed,failed,seated
+broad,10,c9cf198ffe59201e5650,12,True,True,True,failed,seated,failed
+broad,11,319556eef34c11394c89,none,False,False,True,failed,failed,failed
+broad,12,78a62cbf2aa5f12324a0,none,False,False,True,failed,failed,failed
+local,1,6ccc3cef2ad592bb222f,none,False,False,True,failed,failed,failed
+local,2,28ba9f82a0a76b30563b,none,False,False,True,failed,failed,failed
+local,3,fb60724379b1937353d0,none,False,False,True,failed,failed,failed
+local,4,2aa642671a331d1a4b74,32,False,False,True,failed,failed,seated

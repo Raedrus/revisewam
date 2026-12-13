@@ -1,0 +1,7 @@
+{
+  "all_bytes_exact": true,
+  "donor_triples": 3888,
+  "grader": "451eb31d848c1ea9918947eed271f00d6b71dd32b0fd6481af1d64cda38686ba",
+  "issue_sha256": "e10129833717115b89673be5625ab5f43659aabb89d66dcce5ed48bd1770013a",
+  "wrapper": "3596975abe078ef15bd35c2567f84a6af5113ead782b144f33e92fffe53fd3d7"
+}

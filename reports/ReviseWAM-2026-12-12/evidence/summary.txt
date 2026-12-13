@@ -1,0 +1,90 @@
+Model arms share the same outcome records within a scene.
+Agreement figures are paired by scene and checkpoint, not independent samples.
+
+Fixture A
+  original matched v3 24 / 72
+    0 seats 8 observed 13 weighted Brier 0.314683
+    1 seats 8 observed 13 weighted Brier 0.315553
+    2 seats 8 observed 8 weighted Brier 0.294478
+  rvq-v2 matched v3 72 / 72
+    0 seats 24 observed 24 weighted Brier 0.103554
+    1 seats 24 observed 24 weighted Brier 0.033363
+    2 seats 24 observed 23 weighted Brier 0.050689
+  vq-v3-frozen-r matched v3 72 / 72
+    0 seats 24 observed 24 weighted Brier 0.049283
+    1 seats 24 observed 24 weighted Brier 0.032428
+    2 seats 24 observed 24 weighted Brier 0.031382
+  rvq-v3 matched v3 72 / 72
+    0 seats 24 observed 24 weighted Brier 0.030763
+    1 seats 24 observed 24 weighted Brier 0.031989
+    2 seats 24 observed 24 weighted Brier 0.02829
+  number of reset blocks 4
+  winning commands {'-12': 8, '12': 12, '32': 4}
+  any seat 24 fixed +12 13
+  changed outcomes relative to frozen reader
+
+Fixture B
+  original matched v3 64 / 96
+    0 seats 12 observed 16 weighted Brier 0.163161
+    1 seats 16 observed 16 weighted Brier 0.139584
+    2 seats 20 observed 20 weighted Brier 0.103547
+  rvq-v2 matched v3 96 / 96
+    0 seats 24 observed 22 weighted Brier 0.101471
+    1 seats 24 observed 24 weighted Brier 0.067073
+    2 seats 24 observed 22 weighted Brier 0.127896
+  vq-v3-frozen-r matched v3 96 / 96
+    0 seats 24 observed 22 weighted Brier 0.097909
+    1 seats 24 observed 24 weighted Brier 0.069541
+    2 seats 24 observed 22 weighted Brier 0.132364
+  rvq-v3 matched v3 96 / 96
+    0 seats 24 observed 22 weighted Brier 0.068273
+    1 seats 24 observed 24 weighted Brier 0.067762
+    2 seats 24 observed 22 weighted Brier 0.087802
+  number of reset blocks 4
+  winning commands {'-12': 12, '12': 16, '32': 4}
+  any seat 24 fixed +12 12
+  gap rule agreement 32
+  gap rule success 24
+  all-failed selected_seat 0.9795518517494202 0.9969745874404907
+  all-failed selected_weighted 0.8616622686386108 0.8890514373779297
+  changed outcomes relative to frozen reader
+
+Fixture C
+  original matched v3 0 / 54
+    0 seats 1 observed 1 weighted Brier 0.514551
+    1 seats 1 observed 1 weighted Brier 0.482612
+    2 seats 1 observed 1 weighted Brier 0.602422
+  rvq-v2 matched v3 36 / 54
+    0 seats 8 observed 14 weighted Brier 0.270189
+    1 seats 3 observed 1 weighted Brier 0.271183
+    2 seats 14 observed 14 weighted Brier 0.06544
+  vq-v3-frozen-r matched v3 52 / 54
+    0 seats 14 observed 14 weighted Brier 0.063146
+    1 seats 14 observed 14 weighted Brier 0.083389
+    2 seats 13 observed 13 weighted Brier 0.221698
+  rvq-v3 matched v3 54 / 54
+    0 seats 14 observed 14 weighted Brier 0.077442
+    1 seats 14 observed 14 weighted Brier 0.086978
+    2 seats 14 observed 14 weighted Brier 0.078157
+  number of reset blocks 6
+  winning commands {'32': 6, '12': 12}
+  any seat 14 fixed +12 12
+  gap rule agreement 0
+  gap rule success 1
+  all-failed selected_seat 0.8359418511390686 0.982984185218811
+  all-failed selected_weighted 0.7353358268737793 0.8712888956069946
+  changed outcomes relative to frozen reader
+     c4b1b2c58328bd5e4792 seed 2 v3 12 control -12 success change 0
+     30b1a5329841f55337c5 seed 2 v3 12 control -12 success change 1
+Swap original 0 {'changes': 0, 'sham_changes': 0, 'agrees_with_seated_opposite': 8, 'own_agrees_with_seated_opposite': 8}
+Swap original 1 {'changes': 0, 'sham_changes': 0, 'agrees_with_seated_opposite': 8, 'own_agrees_with_seated_opposite': 8}
+Swap original 2 {'changes': 0, 'sham_changes': 0, 'agrees_with_seated_opposite': 8, 'own_agrees_with_seated_opposite': 8}
+Swap rvq-v2 0 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap rvq-v2 1 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap rvq-v2 2 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap rvq-v3 0 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap rvq-v3 1 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap rvq-v3 2 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap vq-v3-frozen-r 0 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap vq-v3-frozen-r 1 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}
+Swap vq-v3-frozen-r 2 {'changes': 24, 'sham_changes': 0, 'agrees_with_seated_opposite': 24, 'own_agrees_with_seated_opposite': 2}

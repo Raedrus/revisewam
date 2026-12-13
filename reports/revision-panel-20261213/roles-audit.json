@@ -1,0 +1,15 @@
+{
+  "active": "qualification",
+  "attempts": 324,
+  "captures": 36,
+  "draw_counts": {
+    "adaptation": 6,
+    "evaluation": 8,
+    "qualification": 6
+  },
+  "max_static_error_m": 2.379951691278137e-08,
+  "overlap": 0,
+  "reserved_captures": 0,
+  "reserved_motions": 0,
+  "role_sha256": "7bd57639eef281a9622f5c91fd9c43a3394976d6092601aa6466d637f810b0ba"
+}

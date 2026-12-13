@@ -1,0 +1,20 @@
+# Phase 2E · Independent development replication
+
+13 December 2026. [Phase 2D](../reports/revision-attribution-20261213/README.md) found two correctable misses on right IO level supports at 16 mm. Replicate that exact direction on new draws and assess the case for choosing among commands. Do not pool the old and new results. No training, selection of new policies, expansion of the archive, confirmation or new fixture.
+
+## Allocation before motion
+
+Seed 478701. Eight independent uniform reset jitters within ±2 mm, ±3 mm and ±4°. Each appears once at each 4 and 16 mm pickup gap in shuffled order. Keep the two 2 mm level pads, green stop, existing right IO fixture B with near lip, 24/35 mm guides, 142 mm body, calibrated cameras and Phase 2D tolerances. Omit the single pad because the stated replication question concerns level supports. No screening or resampling using scores or outcomes. One decision capture and one execution session per condition. Rotate shuffled −12, +12, +32 mm commands across three complete rounds so each position is used once. Every command runs on a fresh reset regardless of score. Keep failures and all 144 attempts. Never retry a started attempt. Incomplete evidence is descriptive only.
+
+## Boundary
+
+Reuse the Phase 2D acquisition, sensors, motor tracing, decision, substitution and terminal verification modules byte for byte. Seal all three incumbent v3 seed choices before motion and replay in reverse. Only the initial two camera images, measured joints, kinematics, calibration, station inferred from RGB and public commands reach inference. Disregard the stored goal-based crop and fingertip. Use original transport-weighted scores with ascending tie order. Share decision RGB for initial localization. All later feedback stays live. Verify each skill target. Setup values are for construction and integrity. True tab state is restricted to scoring after withdrawal and 45 settling ticks and checking that score. No step-90 signal or future observations at decision time.
+
+Seal retrospective rankings before reading terminal results. Replace only the three predicted grip codes with observed reader codes from their corresponding arrival wrist images and last four finger ticks. Preserve scorer, original nest image, predicted transport weights and tie rule. No substitutions on incomplete arrivals. Independently reproduce both sets of scores and all terminal verdicts. Substitution is diagnostic and cannot count as a deployed policy.
+
+## Registered decisions
+
+1. A replication case requires every seed to pick +32, +32 to seat 0/3, +12 to seat 3/3 and every seed to switch to +12 in all three observed-grip replays. Require at least two distinct fresh draws at **16 mm**. Apply the same test at 4 mm as a comparison. Count paired contrasts and preservation of 3/3 +32 wins at 4 mm. A difference between rates alone does not prove a gap mechanism.
+2. Count the seats for every fixed command, each pre-pickup seed and each retrospective replay over all 48 menus and separately by gap. Report gains and losses, menus with no winners, mixed command groups, stable alternatives and maximum available seats. For a descriptive advantage require all three seeds to strictly exceed the best fixed total. Separate the retrospective and original comparisons. No new decision rule may use the gap label.
+3. Check whether retaining different actions is demonstrably necessary. A strict paired reversal requires only +32 seating 3/3 at 4 mm and only +12 seating 3/3 at 16 mm in the same draw, all other commands 0/3. Require two distinct draws to call this a repeated reversal. Also report exclusive reliable winners across all starts. These checks separate forecast attribution from evidence that adaptive selection can beat a constant command.
+4. A positive primary result identifies a recurring forecast-related miss only. Judge RQ3 against the fixed choices and reversals before proposing any learning. Keep the original scorer, reader, forecaster, encoders and skills unchanged. No new target, autonomous revision or placement gain claim from hindsight.

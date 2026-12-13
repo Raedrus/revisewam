@@ -1,0 +1,18 @@
+{
+  "corrected": [
+    8,
+    14
+  ],
+  "draws": [
+    2,
+    4
+  ],
+  "exact": true,
+  "menu_checks": 144,
+  "robust_miss": [
+    7,
+    8,
+    14
+  ],
+  "terminal_checks": 144
+}

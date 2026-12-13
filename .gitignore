@@ -11,6 +11,10 @@ __pycache__/
 !/Paper Notes/obsidian/
 /Paper Notes/obsidian/Attachments/
 /outputs/*
+# Context cited by the 12 Dec source index, outside the frozen rack archive.
+!/outputs/grasp_grounded_round5/
+/outputs/grasp_grounded_round5/*
+!/outputs/grasp_grounded_round5/README.md
 !/outputs/breakaway-hold-repair-v1/
 /outputs/breakaway-hold-repair-v1/*
 !/outputs/breakaway-hold-repair-v2/

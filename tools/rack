@@ -1,0 +1,80 @@
+#!/usr/bin/env bash
+# Offline ReviseWAM navigation and verification. See docs/rack-maintenance.md.
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+report=reports/ReviseWAM-2026-12-12
+audit=$report/evidence
+
+case "${1:-}" in
+  files|search)
+    # Use explicit script paths so ignore rules don't hide restored collectors.
+    shopt -s nullglob
+    files=(handoff/replay_choices.py
+           run_scene.sh sim/{run_scene,rack_scene,scene,cameras,workspace_mount,wrist_mount}.py
+           training/rack_skills.py training/{world_model,guide_reversal,known_geometry_vq,breakaway_hold_repair,breakaway_hold_repair_v2,breakaway_hold_repair_v3,fixture_b_zeroshot,fixture_c_milestone2,fixture_seat_evaluation}/*.py
+           training/world_model/tests/*.py "$audit"/*.py)
+    [[ ! -f REVISEWAM_ARCHITECTURE_MASTER.md ]] || files+=(REVISEWAM_ARCHITECTURE_MASTER.md)
+    if [[ -d training/revision_study ]]; then
+      shopt -s globstar
+      files+=(training/revision_study/**/*.py)
+    fi
+    while IFS= read -r path; do
+      [[ $path == outputs/* ]] || continue
+      files+=("$path"/*.{py,sh})
+      for doc in "$path"/{,results/}REPORT.md; do
+        [[ ! -f $doc ]] || files+=("$doc")
+      done
+    done < handoff/rack-archive-paths.txt
+    files+=(outputs/breakaway-hold-repair-v3-replay/tools/*.py)
+    if [[ $1 == files ]]; then
+      printf '%s\n' "${files[@]}" | LC_ALL=C sort -u
+    else
+      exec rg -n -- "${2:?Supply a search expression}" "${files[@]}"
+    fi
+    exit 0 ;;
+  check|replay) ;;
+  *) echo 'Usage: tools/rack {files | search PATTERN | check | replay}' >&2; exit 2 ;;
+esac
+
+py=${RACK_PYTHON:-python3}
+export PYTHONPATH="$PWD" PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 CUDA_VISIBLE_DEVICES=''
+unset PYTHONOPTIMIZE
+(cd "$report" && sha256sum --quiet -c SHA256SUMS)
+"$py" - "$audit/source-index.json" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+
+sources = json.loads(Path(sys.argv[1]).read_text())["files"]
+errors = []
+for name, spec in sources.items():
+    path = Path(name)
+    if not path.is_file():
+        errors.append(f"missing: {path}")
+    elif hashlib.sha256(path.read_bytes()).hexdigest() != spec["sha256"]:
+        errors.append(f"changed: {path}")
+if errors:
+    sys.exit("\n".join(errors))
+print(f"Verified the report and {len(sources)} indexed sources.")
+PY
+
+if [[ $1 == check ]]; then
+  # This one test compares pre-C inodes and timestamps on the original host.
+  "$py" -m pytest -q -p no:cacheprovider \
+    training/world_model/tests/test_published_split.py \
+    training/{guide_reversal,known_geometry_vq,breakaway_hold_repair,breakaway_hold_repair_v2,breakaway_hold_repair_v3,fixture_b_zeroshot}/test_protocol.py \
+    training/fixture_seat_evaluation/test_terminal.py \
+    --deselect=training/fixture_b_zeroshot/test_protocol.py::test_archives_unchanged
+  exec "$py" -m handoff.replay_choices
+fi
+
+dest=$(mktemp -d)
+trap 'rm -rf -- "$dest"' EXIT
+"$py" "$audit/replay.py" "$dest"
+"$py" "$audit/nest_swap.py" "$dest"
+"$py" "$audit/weights.py" > "$dest/weights.log"
+diff -u "$audit/weights.log" "$dest/weights.log"
+"$py" "$audit/summarize.py" "$dest" | diff -u "$audit/summary.txt" -
+for table in choices branches nest_swap; do
+  cmp "$audit/replay/$table.csv" "$dest/$table.csv"
+done
+echo 'Matched D1–D3 tables, summary and parameter check byte for byte.'

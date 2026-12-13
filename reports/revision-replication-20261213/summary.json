@@ -1,0 +1,112 @@
+{
+  "arrived": 144,
+  "attempts": 144,
+  "best_fixed": 24,
+  "carry_steps": 16431,
+  "comparison_draws": [],
+  "corrected": [
+    6,
+    10
+  ],
+  "empty_conditions": 3,
+  "exclusive": {
+    "-12": [],
+    "12": [
+      2,
+      6,
+      10
+    ],
+    "32": []
+  },
+  "grasp_steps": 38030,
+  "lifted": 144,
+  "menus": {
+    "0": 18,
+    "1": 25,
+    "2": 5
+  },
+  "mixed_groups": 10,
+  "place_steps": 31895,
+  "policy_beats_fixed": false,
+  "primary_draws": [
+    3,
+    5
+  ],
+  "released": 72,
+  "repeated_reversal": false,
+  "replay_beats_fixed": false,
+  "replicated": true,
+  "reversal_draws": [],
+  "robust_miss": [
+    2,
+    6,
+    10
+  ],
+  "seated": 35,
+  "seeds": [
+    {
+      "best_fixed": 24,
+      "choices": "0 0 16",
+      "corrected": 2,
+      "gains": 12,
+      "gap": "all",
+      "hits": 11,
+      "losses": 0,
+      "menus": 48,
+      "minus12": 0,
+      "misses": 3,
+      "no_win": 18,
+      "plus12": 24,
+      "plus32": 11,
+      "possible": 30,
+      "seed": "0",
+      "solvable_misses": 19,
+      "stable": 6,
+      "sub_available": 48,
+      "sub_hits": 23
+    },
+    {
+      "best_fixed": 24,
+      "choices": "0 0 16",
+      "corrected": 2,
+      "gains": 12,
+      "gap": "all",
+      "hits": 11,
+      "losses": 0,
+      "menus": 48,
+      "minus12": 0,
+      "misses": 3,
+      "no_win": 18,
+      "plus12": 24,
+      "plus32": 11,
+      "possible": 30,
+      "seed": "1",
+      "solvable_misses": 19,
+      "stable": 6,
+      "sub_available": 48,
+      "sub_hits": 23
+    },
+    {
+      "best_fixed": 24,
+      "choices": "0 0 16",
+      "corrected": 2,
+      "gains": 12,
+      "gap": "all",
+      "hits": 11,
+      "losses": 0,
+      "menus": 48,
+      "minus12": 0,
+      "misses": 3,
+      "no_win": 18,
+      "plus12": 24,
+      "plus32": 11,
+      "possible": 30,
+      "seed": "2",
+      "solvable_misses": 19,
+      "stable": 6,
+      "sub_available": 48,
+      "sub_hits": 23
+    }
+  ],
+  "stable_available": 6
+}

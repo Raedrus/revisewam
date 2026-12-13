@@ -1,0 +1,11 @@
+{
+  "contrast_matches": {
+    "offset": 0,
+    "raised": 6
+  },
+  "nuisance_above_at_lift": 5,
+  "retrieval": {
+    "count": 32,
+    "maximum": 3.1086244689504383e-15
+  }
+}

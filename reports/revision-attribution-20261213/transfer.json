@@ -1,0 +1,12 @@
+{
+  "matched_depth": 6,
+  "medians": {
+    "depth_mm": -0.31812468445462816,
+    "heading_deg": -0.7655500633986161,
+    "longitudinal_mm": 0.44486995280053154,
+    "pitch_deg": -2.38364024519786,
+    "yaw_deg": -0.3929151661393524
+  },
+  "separated": 8,
+  "valid": 8
+}

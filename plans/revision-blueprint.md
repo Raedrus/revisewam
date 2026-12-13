@@ -1,0 +1,13 @@
+# ReviseWAM v1.0 implementation with a frozen DINOv2 backbone
+
+Use the verified v1.0 master §§5–6, 7–11, 15–18, the evidence through §21.24, and no confirmation or reserved data. Keep v3, the existing readers, scorers, forecasts, DINOv2 ViT-S/14 weights, cameras, grading and GRASP/CARRY/PLACE unchanged. Work in a separate development package. The aim is to improve the first choice using an observable hand distinction that transfers to old pickups. Later observations never enter first-choice inputs. Omit the three-second signal entirely here.
+
+## 1 · I4 repeatability and I3 opportunity
+
+Repeat the eleven exact starting conditions with one seated action in §21.23. These are deliberately reused development conditions. Use two independent simulator launches per condition with new captures and unique trial IDs, randomized menu order and the same controller and rack construction. Execute the complete original three-command bank to preserve the definition of a sole winner. No retries or filtering. Compare each new seated set to its own reference, reporting both, neither and reversals. Report conditional persistence per original winner and counts of nominal resets where both repeats reproduce the complete original outcome. Never count repeats or model seeds as new independent conditions.
+
+For the next engineering decision, call the winner sufficiently stable for a deterministic IO placement study only if at least 3/4 +12 and 5/7 +32 conditions reproduce their sole winner on both repeats. This threshold is a development choice. Failure means keep IO labels out of deterministic target selection and check variability. Instability by itself does not prove several distinct grip modes. No repeat, original test outcome or privileged trajectory is training data. Use simulator state solely for setup, integrity checks and grading after withdrawal. Replay first-choice scores from calibrated start RGB and nine measured joints before execution.
+
+## 2 · Implementation order
+
+Implement the v1.0 residual-reader screen and frozen DINOv2 archive forecast in isolation. Add the matching old-code and capacity controls. Keep I1 conditional on repeatable separated modes. Keep I2 separate from a hand revision. Report I3 coverage independently of forced ranking. I4 must allow unresolved or no change. Use I5 only with support for the teacher on the candidate holds. Reuse the existing matched direct students, earlier forecast comparison and physical baselines. Lock an additional detailed fitting contract before any optimization. If IO repeatability fails, only independent historical TRAIN and development engineering experiments may proceed. Do not claim IO learning from those experiments. No automatic promotion or new motor skill.

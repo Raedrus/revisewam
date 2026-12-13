@@ -1,0 +1,58 @@
+{
+  "branches": 72,
+  "checked": [
+    {
+      "body": 142,
+      "rankings": 39,
+      "scope": "all"
+    },
+    {
+      "body": 142,
+      "rankings": 39,
+      "scope": "released"
+    },
+    {
+      "body": 104,
+      "rankings": 39,
+      "scope": "all"
+    },
+    {
+      "body": 104,
+      "rankings": 39,
+      "scope": "released"
+    }
+  ],
+  "closure": "96f3d381ef66180fd61184af6c22be7654a431bcd6a6aaa180f2d33479e46057",
+  "counts": {
+    "all_arrived": 24,
+    "all_failed": 17,
+    "arrived": 72,
+    "blocks": 12,
+    "conditions_by_block": {
+      "0": 2,
+      "1": 2,
+      "10": 2,
+      "11": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2
+    },
+    "executions": 72,
+    "failed": 65,
+    "lifted": 72,
+    "opportunities": 7,
+    "opportunity_rate": 0.2916666666666667,
+    "partial_seat": 0,
+    "scenes": 24,
+    "seated": 7
+  },
+  "decision": "71510cb0337e9306fa325ddcd027d5e9b3b8da5e0b9d7fb04d183437364ce86b",
+  "max_command_error": 0.0,
+  "place_steps": 11694,
+  "starts": 24
+}

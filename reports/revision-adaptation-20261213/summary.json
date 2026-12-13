@@ -1,0 +1,222 @@
+{
+  "arrived": 432,
+  "attempts": 432,
+  "carry_steps": 49350,
+  "gates": {
+    "both_switches": false,
+    "learned_over_reuse": false,
+    "mechanism": true,
+    "new_practice": true,
+    "retention": false,
+    "utility": true
+  },
+  "grasp_steps": 112049,
+  "lifted": 432,
+  "place_steps": 93248,
+  "released": 201,
+  "seated": 123,
+  "seeds": [
+    {
+      "benefits": {
+        "IO_16": [
+          8
+        ],
+        "OI_16": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "free_losses": 0,
+      "gates": {
+        "both_switches": false,
+        "learned_over_reuse": false,
+        "mechanism": true,
+        "new_practice": true,
+        "retention": true,
+        "utility": true
+      },
+      "hits": {
+        "archive_knn": 88,
+        "archive_only": 75,
+        "bias": 79,
+        "coord": 90,
+        "fixed_-12": 47,
+        "fixed_12": 58,
+        "fixed_32": 18,
+        "matched_knn": 96,
+        "no_replay": 96,
+        "observed": 97,
+        "primary": 92,
+        "reuse_forecast": 96,
+        "v3": 75
+      },
+      "net": [
+        0,
+        2,
+        3,
+        3,
+        1,
+        3,
+        1,
+        4
+      ],
+      "observed_n": 144,
+      "possible": 106,
+      "seed": 0,
+      "vs_matched": [
+        -2,
+        1,
+        -3,
+        -2,
+        1,
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "benefits": {
+        "IO_16": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "OI_16": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "free_losses": 0,
+      "gates": {
+        "both_switches": true,
+        "learned_over_reuse": false,
+        "mechanism": true,
+        "new_practice": true,
+        "retention": false,
+        "utility": true
+      },
+      "hits": {
+        "archive_knn": 93,
+        "archive_only": 75,
+        "bias": 96,
+        "coord": 96,
+        "fixed_-12": 47,
+        "fixed_12": 58,
+        "fixed_32": 18,
+        "matched_knn": 96,
+        "no_replay": 96,
+        "observed": 97,
+        "primary": 96,
+        "reuse_forecast": 96,
+        "v3": 75
+      },
+      "net": [
+        2,
+        1,
+        6,
+        5,
+        0,
+        2,
+        2,
+        3
+      ],
+      "observed_n": 144,
+      "possible": 106,
+      "seed": 1,
+      "vs_matched": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "benefits": {
+        "IO_16": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "OI_16": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "free_losses": 0,
+      "gates": {
+        "both_switches": true,
+        "learned_over_reuse": false,
+        "mechanism": true,
+        "new_practice": true,
+        "retention": false,
+        "utility": true
+      },
+      "hits": {
+        "archive_knn": 93,
+        "archive_only": 75,
+        "bias": 82,
+        "coord": 96,
+        "fixed_-12": 47,
+        "fixed_12": 58,
+        "fixed_32": 18,
+        "matched_knn": 96,
+        "no_replay": 96,
+        "observed": 97,
+        "primary": 96,
+        "reuse_forecast": 96,
+        "v3": 75
+      },
+      "net": [
+        2,
+        1,
+        6,
+        5,
+        0,
+        2,
+        2,
+        3
+      ],
+      "observed_n": 144,
+      "possible": 106,
+      "seed": 2,
+      "vs_matched": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "statuses": {
+    "failed": 297,
+    "partial_seat": 12,
+    "seated": 123
+  },
+  "strict": [],
+  "useful": false
+}

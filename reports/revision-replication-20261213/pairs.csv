@@ -1,0 +1,9 @@
+block,miss4,miss16,corrected4,corrected16,preserved32,reversal
+1,True,False,False,False,False,False
+2,False,False,False,False,True,False
+3,False,True,False,True,False,False
+4,False,False,False,False,False,False
+5,False,True,False,True,False,False
+6,False,False,False,False,False,False
+7,False,False,False,False,False,False
+8,False,False,False,False,False,False

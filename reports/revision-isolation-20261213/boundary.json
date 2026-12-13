@@ -1,0 +1,51 @@
+{
+  "carry_targets": 22222,
+  "exact": true,
+  "forecasts": 144,
+  "grasp_targets": 50622,
+  "observations": 576,
+  "order": "reversed",
+  "placement_calls": 0,
+  "reverse_delta": {
+    "pred0": 0.0,
+    "pred1": 0.0,
+    "pred2": 0.0,
+    "rgb": 0.0,
+    "start": 0.0
+  },
+  "weight_lineage": [
+    {
+      "adapter": "a9a0a900cd4fc98a0c21326e0abffbab3b2b40d8dc5a9ae4105dff750eeb4188",
+      "arm": "rvq-v3",
+      "base": "99d3674bcf6f31c13394542d928fc54806f38abbf0c6b485fa143e5f758d9411",
+      "membership": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb",
+      "reader_head": "0e9cec94eec25dc684b828e0dc5d023cc286bed767199db03fe910d0ca657c22",
+      "seed": 0,
+      "sensor": "symmetric_v2/arrival-wrist/128/last4-fingers-7-8-sum",
+      "sensor_source": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18",
+      "splits": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    },
+    {
+      "adapter": "ccb0f7889a876ff6355d4f00d9280f029d63b535eca921e1ed6d4db633fd67f6",
+      "arm": "rvq-v3",
+      "base": "157d9e5c8faef64f68a71019be41e480346b3b0969cc0993d6079e0c4b796986",
+      "membership": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb",
+      "reader_head": "444316f2d0fc9ef742897e1f68d6dcd099880dbd1b514cdfe945d9f886565744",
+      "seed": 1,
+      "sensor": "symmetric_v2/arrival-wrist/128/last4-fingers-7-8-sum",
+      "sensor_source": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18",
+      "splits": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    },
+    {
+      "adapter": "b6a93053e5c1139912ca91378d02e40852139a06819b790881a1195fde8b0f87",
+      "arm": "rvq-v3",
+      "base": "24097ad3dc5e55ddd46a37f0c8a049c8c6417f8a8b2e9ef14962b7f6d703db4a",
+      "membership": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb",
+      "reader_head": "9d84e400f21911e055a05d4fa530d55cdef4f41a610b04d9b5810aeef8c92cc7",
+      "seed": 2,
+      "sensor": "symmetric_v2/arrival-wrist/128/last4-fingers-7-8-sum",
+      "sensor_source": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18",
+      "splits": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    }
+  ]
+}

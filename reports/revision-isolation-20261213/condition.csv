@@ -1,0 +1,17 @@
+gap,view,n,raised,flat2,correct,passed
+4,rgb,8,4.0,4.0,8.0,True
+4,start,8,4.0,4.0,8.0,True
+4,pred0,8,2.0,2.0,4.0,False
+4,pred1,8,2.0,4.0,6.0,False
+4,pred2,8,1.0,2.0,3.0,False
+4,code0,8,4.0,4.0,8.0,True
+4,code1,8,4.0,3.0,7.0,True
+4,code2,8,3.0,3.0,6.0,True
+16,rgb,8,4.0,4.0,8.0,True
+16,start,8,4.0,4.0,8.0,True
+16,pred0,8,2.0,2.0,4.0,False
+16,pred1,8,2.0,2.0,4.0,False
+16,pred2,8,2.0,2.0,4.0,False
+16,code0,8,4.0,4.0,8.0,True
+16,code1,8,4.0,4.0,8.0,True
+16,code2,8,4.0,4.0,8.0,True

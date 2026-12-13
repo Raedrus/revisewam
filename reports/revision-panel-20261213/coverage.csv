@@ -1,0 +1,7 @@
+regime,stable,empty,miss,corrected,mixed,released,partial,sole_minus12,sole_plus12,sole_plus32
+IO_free,6,0,0,0,0,18,0,0,6,0
+OI_free,6,0,0,0,0,18,0,6,0,0
+IO_close,4,0,0,0,3,24,2,0,0,4
+IO_16,1,1,1,1,4,18,1,0,1,0
+OI_16,6,0,2,2,3,36,1,2,0,0
+IO_4,2,0,0,0,7,36,5,0,0,0

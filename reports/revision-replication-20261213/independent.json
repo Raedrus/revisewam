@@ -1,0 +1,21 @@
+{
+  "best_fixed": 24,
+  "comparison_draws": [],
+  "corrected": [
+    6,
+    10
+  ],
+  "exact": true,
+  "menu_checks": 144,
+  "paired_reversals": [],
+  "replication_draws": [
+    3,
+    5
+  ],
+  "robust_miss": [
+    2,
+    6,
+    10
+  ],
+  "terminal_checks": 144
+}

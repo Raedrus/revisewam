@@ -1,0 +1,43 @@
+A separate terminal audit Counter({'failed': 12, 'seated': 6})
+Checking A
+A original 0 forecast 8 observed 13 Brier 0.31468
+A original 1 forecast 8 observed 13 Brier 0.31555
+A original 2 forecast 8 observed 8 Brier 0.29448
+A rvq-v3 0 forecast 24 observed 24 Brier 0.03076
+A rvq-v3 1 forecast 24 observed 24 Brier 0.03199
+A rvq-v3 2 forecast 24 observed 24 Brier 0.02829
+A rvq-v2 0 forecast 24 observed 24 Brier 0.10355
+A rvq-v2 1 forecast 24 observed 24 Brier 0.03336
+A rvq-v2 2 forecast 24 observed 23 Brier 0.05069
+A vq-v3-frozen-r 0 forecast 24 observed 24 Brier 0.04928
+A vq-v3-frozen-r 1 forecast 24 observed 24 Brier 0.03243
+A vq-v3-frozen-r 2 forecast 24 observed 24 Brier 0.03138
+Checking B
+B original 0 forecast 12 observed 16 Brier 0.16316
+B original 1 forecast 16 observed 16 Brier 0.13958
+B original 2 forecast 20 observed 20 Brier 0.10355
+B rvq-v3 0 forecast 24 observed 22 Brier 0.06827
+B rvq-v3 1 forecast 24 observed 24 Brier 0.06776
+B rvq-v3 2 forecast 24 observed 22 Brier 0.0878
+B rvq-v2 0 forecast 24 observed 22 Brier 0.10147
+B rvq-v2 1 forecast 24 observed 24 Brier 0.06707
+B rvq-v2 2 forecast 24 observed 22 Brier 0.1279
+B vq-v3-frozen-r 0 forecast 24 observed 22 Brier 0.09791
+B vq-v3-frozen-r 1 forecast 24 observed 24 Brier 0.06954
+B vq-v3-frozen-r 2 forecast 24 observed 22 Brier 0.13236
+Checking C
+C original 0 forecast 1 observed 1 Brier 0.51455
+C original 1 forecast 1 observed 1 Brier 0.48261
+C original 2 forecast 1 observed 1 Brier 0.60242
+C rvq-v3 0 forecast 14 observed 14 Brier 0.07744
+C rvq-v3 1 forecast 14 observed 14 Brier 0.08698
+C rvq-v3 2 forecast 14 observed 14 Brier 0.07816
+C rvq-v2 0 forecast 8 observed 14 Brier 0.27019
+C rvq-v2 1 forecast 3 observed 1 Brier 0.27118
+C rvq-v2 2 forecast 14 observed 14 Brier 0.06544
+C vq-v3-frozen-r 0 forecast 14 observed 14 Brier 0.06315
+C vq-v3-frozen-r 1 forecast 14 observed 14 Brier 0.08339
+C vq-v3-frozen-r 2 forecast 13 observed 13 Brier 0.2217
+A max absolute weighted-score deviations by arm {'original': 0.00011629501988336122, 'rvq-v3': 0.000341191660926915, 'rvq-v2': 2.6735374775155307e-05, 'vq-v3-frozen-r': 8.616922205251232e-05}
+Matched all 222 primary choices. B/C frozen-reader results are retrospective.
+torch 2.7.0+cu128 numpy 1.26.0 cv2 4.11.0

@@ -1,0 +1,452 @@
+{
+  "archive_mse": {
+    "contrast": 0.0031673565972596407,
+    "uniform": 0.002887686986165742,
+    "weighted": 0.003254922262082497
+  },
+  "both_views_identical": 0,
+  "choices": {
+    "original": {
+      "attention": [
+        11,
+        11,
+        11
+      ],
+      "attention_pair": [
+        11,
+        11,
+        11
+      ],
+      "contrast": [
+        11,
+        11,
+        11
+      ],
+      "dino": [
+        11,
+        11,
+        11
+      ],
+      "direct": [
+        0,
+        0,
+        0
+      ],
+      "direct_aux": [
+        8,
+        11,
+        11
+      ],
+      "finger_1": [
+        11,
+        11,
+        11
+      ],
+      "finger_2": [
+        11,
+        11,
+        11
+      ],
+      "fixed": [
+        11,
+        11,
+        11
+      ],
+      "joint_1": [
+        11,
+        11,
+        11
+      ],
+      "joint_2": [
+        11,
+        11,
+        11
+      ],
+      "old": [
+        11,
+        11,
+        11
+      ],
+      "uniform": [
+        11,
+        11,
+        11
+      ],
+      "v3": [
+        11,
+        11,
+        11
+      ],
+      "weighted": [
+        11,
+        11,
+        11
+      ],
+      "wide": [
+        11,
+        11,
+        11
+      ],
+      "wrist_1": [
+        11,
+        11,
+        11
+      ],
+      "wrist_2": [
+        11,
+        11,
+        11
+      ]
+    },
+    "repeated": {
+      "attention": [
+        7,
+        7,
+        7
+      ],
+      "attention_pair": [
+        7,
+        7,
+        7
+      ],
+      "contrast": [
+        7,
+        7,
+        7
+      ],
+      "dino": [
+        7,
+        7,
+        7
+      ],
+      "direct": [
+        0,
+        0,
+        0
+      ],
+      "direct_aux": [
+        2,
+        7,
+        7
+      ],
+      "finger_1": [
+        7,
+        7,
+        7
+      ],
+      "finger_2": [
+        7,
+        7,
+        7
+      ],
+      "fixed": [
+        7,
+        7,
+        7
+      ],
+      "joint_1": [
+        7,
+        7,
+        7
+      ],
+      "joint_2": [
+        7,
+        7,
+        7
+      ],
+      "old": [
+        7,
+        7,
+        7
+      ],
+      "uniform": [
+        7,
+        7,
+        7
+      ],
+      "v3": [
+        7,
+        7,
+        7
+      ],
+      "weighted": [
+        7,
+        7,
+        7
+      ],
+      "wide": [
+        7,
+        7,
+        7
+      ],
+      "wrist_1": [
+        7,
+        7,
+        7
+      ],
+      "wrist_2": [
+        7,
+        7,
+        7
+      ]
+    }
+  },
+  "decision": {
+    "confirmation": false,
+    "deployed": "v3",
+    "eligible": [],
+    "fixture": [],
+    "placement": [],
+    "selected": null,
+    "transfer": [
+      "finger_1",
+      "wrist_2",
+      "finger_2",
+      "joint_2"
+    ]
+  },
+  "gate": {
+    "blocks": [
+      {
+        "agree": true,
+        "original": 12,
+        "repeats": [
+          [],
+          []
+        ],
+        "source": 2,
+        "stable": false
+      },
+      {
+        "agree": false,
+        "original": 32,
+        "repeats": [
+          [
+            12
+          ],
+          []
+        ],
+        "source": 4,
+        "stable": false
+      },
+      {
+        "agree": false,
+        "original": 32,
+        "repeats": [
+          [],
+          [
+            32
+          ]
+        ],
+        "source": 6,
+        "stable": false
+      },
+      {
+        "agree": true,
+        "original": 12,
+        "repeats": [
+          [],
+          []
+        ],
+        "source": 10,
+        "stable": false
+      },
+      {
+        "agree": false,
+        "original": 32,
+        "repeats": [
+          [
+            12
+          ],
+          []
+        ],
+        "source": 11,
+        "stable": false
+      },
+      {
+        "agree": false,
+        "original": 12,
+        "repeats": [
+          [
+            32
+          ],
+          []
+        ],
+        "source": 12,
+        "stable": false
+      },
+      {
+        "agree": true,
+        "original": 32,
+        "repeats": [
+          [
+            32
+          ],
+          [
+            32
+          ]
+        ],
+        "source": 13,
+        "stable": true
+      },
+      {
+        "agree": true,
+        "original": 32,
+        "repeats": [
+          [
+            32
+          ],
+          [
+            32
+          ]
+        ],
+        "source": 14,
+        "stable": true
+      },
+      {
+        "agree": true,
+        "original": 12,
+        "repeats": [
+          [],
+          []
+        ],
+        "source": 17,
+        "stable": false
+      },
+      {
+        "agree": false,
+        "original": 32,
+        "repeats": [
+          [],
+          [
+            32
+          ]
+        ],
+        "source": 21,
+        "stable": false
+      },
+      {
+        "agree": true,
+        "original": 32,
+        "repeats": [
+          [],
+          []
+        ],
+        "source": 24,
+        "stable": false
+      }
+    ],
+    "passed": false,
+    "stable": {
+      "12": 0,
+      "32": 2
+    }
+  },
+  "placement": {
+    "attention": {
+      "development": 0.0298044389816,
+      "folds": 0.029658951952297213
+    },
+    "attention_pair": {
+      "development": 0.029469095537792478,
+      "folds": 0.02911439140258153
+    },
+    "finger_1": {
+      "development": 0.02342705410828196,
+      "folds": 0.035018811673930256
+    },
+    "finger_2": {
+      "development": 0.023408008870761807,
+      "folds": 0.03433196633044084
+    },
+    "fixed": {
+      "development": 0.02776229882852982,
+      "folds": 0.038238186422685165
+    },
+    "generic_1": {
+      "development": 0.029831327599564694,
+      "folds": 0.05586040488601738
+    },
+    "generic_2": {
+      "development": 0.02738884375907462,
+      "folds": 0.052299113957367645
+    },
+    "joint_1": {
+      "development": 0.029917778552965606,
+      "folds": 0.05575578381075669
+    },
+    "joint_2": {
+      "development": 0.027401831785308254,
+      "folds": 0.0522284415271811
+    },
+    "keep": {
+      "development": 0.02304986170046072,
+      "folds": 0.13492700927919207
+    },
+    "old": {
+      "development": 0.026639760621235676,
+      "folds": 0.03982584785629684
+    },
+    "wide": {
+      "development": 0.023542706501040952,
+      "folds": 0.021342740825909035
+    },
+    "wrist_1": {
+      "development": 0.03092416633815589,
+      "folds": 0.050782633657634996
+    },
+    "wrist_2": {
+      "development": 0.028388243235737052,
+      "folds": 0.04439391633845661
+    }
+  },
+  "repeat_counts": {
+    "12": 2,
+    "32": 7,
+    "none": 13
+  },
+  "risk": {
+    "brier": [
+      {
+        "fixed": 0.5310407284479896,
+        "learned": 0.22222226604267745
+      },
+      {
+        "fixed": 0.515984223118681,
+        "learned": 0.2222214002180222
+      },
+      {
+        "fixed": 0.5275710781990627,
+        "learned": 0.22222358308689985
+      }
+    ],
+    "menus": 6,
+    "no_winner": 4
+  },
+  "same_order": 3,
+  "substitution": [
+    {
+      "changed": 0,
+      "harm": 0,
+      "rescue": 0
+    },
+    {
+      "changed": 0,
+      "harm": 0,
+      "rescue": 0
+    },
+    {
+      "changed": 0,
+      "harm": 0,
+      "rescue": 0
+    }
+  ],
+  "transfer_gain": {
+    "finger_1": 0.07372406806135312,
+    "finger_2": 0.09200233678929552,
+    "joint_1": -0.02101899132387745,
+    "joint_2": 0.11704768915408537,
+    "wrist_1": -0.07083289920570494,
+    "wrist_2": 0.12879222822634295
+  }
+}

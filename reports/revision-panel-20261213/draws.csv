@@ -1,0 +1,7 @@
+draw,free_pair,close_retained,close_exclusive,io16,io4,oi16_sole,guide_flip
+1,True,True,True,False,False,,False
+2,True,True,True,False,False,,False
+3,True,False,False,False,False,,False
+4,True,False,False,False,False,-12,False
+5,True,True,True,True,False,,False
+6,True,True,True,False,False,-12,False

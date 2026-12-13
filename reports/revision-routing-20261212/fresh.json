@@ -1,0 +1,341 @@
+{
+  "audit": {
+    "closure": "78e6c121cb39c3eca088bd84eb198fe9361a0b01e79991ca02c1c954287c4a7d",
+    "count": {
+      "all_arrived": 12,
+      "all_failed": 0,
+      "arrived": 36,
+      "blocks": 3,
+      "conditions_by_block": {
+        "0": 4,
+        "1": 4,
+        "2": 4
+      },
+      "executions": 36,
+      "failed": 24,
+      "lifted": 36,
+      "opportunities": 12,
+      "opportunity_rate": 1.0,
+      "partial_seat": 0,
+      "scenes": 12,
+      "seated": 12
+    },
+    "decision": "55415108e1fdc5fa1fb097ecd0df248787a6e57f5c7db8b5620f881690ab6c32",
+    "geometry": {
+      "blocks": [
+        {
+          "block": 0,
+          "invariant": true,
+          "matched": true,
+          "opposite": true,
+          "variant": "base"
+        },
+        {
+          "block": 0,
+          "invariant": true,
+          "matched": true,
+          "opposite": true,
+          "variant": "finish"
+        },
+        {
+          "block": 1,
+          "invariant": true,
+          "matched": true,
+          "opposite": true,
+          "variant": "base"
+        },
+        {
+          "block": 1,
+          "invariant": true,
+          "matched": true,
+          "opposite": true,
+          "variant": "finish"
+        },
+        {
+          "block": 2,
+          "invariant": true,
+          "matched": true,
+          "opposite": true,
+          "variant": "base"
+        },
+        {
+          "block": 2,
+          "invariant": true,
+          "matched": true,
+          "opposite": true,
+          "variant": "finish"
+        }
+      ],
+      "passed": true
+    },
+    "max_error": 0.0,
+    "routing": "ae8e6a7fc75020f861868779644bb1e239bfef20165677db51023c20a2e3653c",
+    "steps": 6960
+  },
+  "cases": {
+    "bottleneck": {
+      "applied": "hand",
+      "recommendation": "hand",
+      "results": {
+        "available": 12,
+        "blocks": 3,
+        "scores": {
+          "direct": [
+            6,
+            6,
+            6
+          ],
+          "direct_aux": [
+            6,
+            12,
+            12
+          ],
+          "forecast": [
+            6,
+            6,
+            6
+          ],
+          "hand": [
+            6,
+            12,
+            10
+          ],
+          "keep": [
+            6,
+            6,
+            6
+          ],
+          "observed": [
+            6,
+            6,
+            6
+          ],
+          "remove": [
+            6,
+            6,
+            6
+          ],
+          "scorer": [
+            6,
+            6,
+            6
+          ],
+          "structured": [
+            12,
+            12,
+            12
+          ],
+          "v3": [
+            12,
+            12,
+            12
+          ]
+        },
+        "starts": 12
+      },
+      "selected_hits": [
+        6,
+        12,
+        10
+      ]
+    },
+    "current": {
+      "applied": "keep",
+      "recommendation": "keep",
+      "results": {
+        "available": 12,
+        "blocks": 3,
+        "scores": {
+          "direct": [
+            6,
+            6,
+            6
+          ],
+          "direct_aux": [
+            6,
+            12,
+            12
+          ],
+          "forecast": [
+            12,
+            12,
+            12
+          ],
+          "hand": [
+            6,
+            12,
+            10
+          ],
+          "keep": [
+            12,
+            12,
+            12
+          ],
+          "observed": [
+            12,
+            12,
+            12
+          ],
+          "remove": [
+            6,
+            6,
+            6
+          ],
+          "scorer": [
+            12,
+            12,
+            12
+          ],
+          "structured": [
+            12,
+            12,
+            12
+          ],
+          "v3": [
+            12,
+            12,
+            12
+          ]
+        },
+        "starts": 12
+      },
+      "selected_hits": [
+        12,
+        12,
+        12
+      ]
+    },
+    "legacy": {
+      "applied": "keep",
+      "recommendation": "unresolved",
+      "results": {
+        "available": 12,
+        "blocks": 3,
+        "scores": {
+          "direct": [
+            6,
+            6,
+            6
+          ],
+          "direct_aux": [
+            6,
+            12,
+            12
+          ],
+          "forecast": [
+            6,
+            6,
+            6
+          ],
+          "hand": [
+            6,
+            12,
+            10
+          ],
+          "keep": [
+            6,
+            6,
+            6
+          ],
+          "observed": [
+            6,
+            6,
+            6
+          ],
+          "remove": [
+            6,
+            6,
+            6
+          ],
+          "scorer": [
+            6,
+            6,
+            12
+          ],
+          "structured": [
+            12,
+            12,
+            12
+          ],
+          "v3": [
+            12,
+            12,
+            12
+          ]
+        },
+        "starts": 12
+      },
+      "selected_hits": [
+        6,
+        6,
+        6
+      ]
+    },
+    "transposed": {
+      "applied": "forecast",
+      "recommendation": "forecast",
+      "results": {
+        "available": 12,
+        "blocks": 3,
+        "scores": {
+          "direct": [
+            6,
+            6,
+            6
+          ],
+          "direct_aux": [
+            6,
+            12,
+            12
+          ],
+          "forecast": [
+            12,
+            12,
+            12
+          ],
+          "hand": [
+            6,
+            12,
+            10
+          ],
+          "keep": [
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            12,
+            12,
+            12
+          ],
+          "remove": [
+            6,
+            6,
+            6
+          ],
+          "scorer": [
+            0,
+            0,
+            0
+          ],
+          "structured": [
+            12,
+            12,
+            12
+          ],
+          "v3": [
+            12,
+            12,
+            12
+          ]
+        },
+        "starts": 12
+      },
+      "selected_hits": [
+        12,
+        12,
+        12
+      ]
+    }
+  }
+}

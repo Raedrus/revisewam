@@ -1,0 +1,24 @@
+seed 0 parameters {'base': 558054, 'reader': 218052, 'V': 205728, 'Q': 17633, 'G': 495604} total 1495071
+ws_enc 16 state tensors, identical to initialization False
+wr_enc 16 state tensors, identical to initialization False
+lift_fuse 6 state tensors, identical to initialization True
+arr_fuse 6 state tensors, identical to initialization True
+start_fuse 6 state tensors, identical to initialization False
+f_grasp 10 state tensors, identical to initialization False
+f_carry 10 state tensors, identical to initialization False
+seed 1 parameters {'base': 558054, 'reader': 218052, 'V': 205728, 'Q': 17633, 'G': 495604} total 1495071
+ws_enc 16 state tensors, identical to initialization False
+wr_enc 16 state tensors, identical to initialization False
+lift_fuse 6 state tensors, identical to initialization True
+arr_fuse 6 state tensors, identical to initialization True
+start_fuse 6 state tensors, identical to initialization False
+f_grasp 10 state tensors, identical to initialization False
+f_carry 10 state tensors, identical to initialization False
+seed 2 parameters {'base': 558054, 'reader': 218052, 'V': 205728, 'Q': 17633, 'G': 495604} total 1495071
+ws_enc 16 state tensors, identical to initialization False
+wr_enc 16 state tensors, identical to initialization False
+lift_fuse 6 state tensors, identical to initialization True
+arr_fuse 6 state tensors, identical to initialization True
+start_fuse 6 state tensors, identical to initialization False
+f_grasp 10 state tensors, identical to initialization False
+f_carry 10 state tensors, identical to initialization False

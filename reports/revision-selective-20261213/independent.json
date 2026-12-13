@@ -1,0 +1,16 @@
+{
+  "exact": true,
+  "gates": {
+    "avoided_loss": true,
+    "beats_support": false,
+    "beats_unconditional": false,
+    "preservation": true,
+    "three_way": false,
+    "transfer": true,
+    "useful": true,
+    "utility": true
+  },
+  "groups": 486,
+  "records": 9072,
+  "terminal_checks": 504
+}

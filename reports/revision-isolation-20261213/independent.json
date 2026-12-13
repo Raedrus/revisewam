@@ -1,0 +1,9 @@
+{
+  "contrasts": 24,
+  "reader_checks": 32,
+  "retrieval": {
+    "count": 32,
+    "maximum": 3.107514245925813e-13
+  },
+  "shared_pairs": 16
+}

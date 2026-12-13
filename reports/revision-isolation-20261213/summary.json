@@ -1,0 +1,133 @@
+{
+  "advance": false,
+  "arrivals": 192,
+  "attempts": 192,
+  "cells": [
+    {
+      "arrived": 12,
+      "donor": "center",
+      "gap": 4,
+      "mode": "color"
+    },
+    {
+      "arrived": 12,
+      "donor": "flat1",
+      "gap": 4,
+      "mode": "flat1"
+    },
+    {
+      "arrived": 12,
+      "donor": "flat3",
+      "gap": 4,
+      "mode": "flat3"
+    },
+    {
+      "arrived": 12,
+      "donor": "raised",
+      "gap": 4,
+      "mode": "raised"
+    },
+    {
+      "arrived": 12,
+      "donor": "color",
+      "gap": 4,
+      "mode": "color"
+    },
+    {
+      "arrived": 12,
+      "donor": "center",
+      "gap": 4,
+      "mode": "center"
+    },
+    {
+      "arrived": 12,
+      "donor": "flat3",
+      "gap": 16,
+      "mode": "flat3"
+    },
+    {
+      "arrived": 12,
+      "donor": "color",
+      "gap": 16,
+      "mode": "color"
+    },
+    {
+      "arrived": 12,
+      "donor": "flat1",
+      "gap": 16,
+      "mode": "flat1"
+    },
+    {
+      "arrived": 12,
+      "donor": "raised",
+      "gap": 16,
+      "mode": "raised"
+    },
+    {
+      "arrived": 12,
+      "donor": "flat2",
+      "gap": 16,
+      "mode": "flat2"
+    },
+    {
+      "arrived": 12,
+      "donor": "color",
+      "gap": 4,
+      "mode": "center"
+    },
+    {
+      "arrived": 12,
+      "donor": "center",
+      "gap": 16,
+      "mode": "center"
+    },
+    {
+      "arrived": 12,
+      "donor": "flat2",
+      "gap": 4,
+      "mode": "flat2"
+    },
+    {
+      "arrived": 12,
+      "donor": "center",
+      "gap": 16,
+      "mode": "color"
+    },
+    {
+      "arrived": 12,
+      "donor": "color",
+      "gap": 16,
+      "mode": "center"
+    }
+  ],
+  "forecast": false,
+  "physical": {
+    "by_gap": [
+      {
+        "direction": -1,
+        "gap": 4,
+        "negative": 4,
+        "nuisance_ok": 4,
+        "passed": true,
+        "positive": 0
+      },
+      {
+        "direction": -1,
+        "gap": 16,
+        "negative": 4,
+        "nuisance_ok": 4,
+        "passed": true,
+        "positive": 0
+      }
+    ],
+    "passed": true
+  },
+  "reader_screen": true,
+  "reader_seeds": [
+    0,
+    1,
+    2
+  ],
+  "residual_seeds": [],
+  "transport": true
+}

@@ -1,0 +1,66 @@
+{
+  "archive_groups": 24,
+  "max_static_error_m": 1.968869534074713e-08,
+  "overlap": 0,
+  "practice_placements": 0,
+  "role_sha256": "7bd57639eef281a9622f5c91fd9c43a3394976d6092601aa6466d637f810b0ba",
+  "roles": {
+    "adaptation": {
+      "draw_hash": "ddd136e668f1ffb4147cbcf97f137b9d3e3e7f5dcbd88dc276ea0d06929d55a9",
+      "draws": 6,
+      "packets": 6,
+      "paired_crops_sha256": "f0b2cdadb9d86c54b32859887567c2e41a8c2840ec630aa91eea5cb1f65f5ed1",
+      "trials": 54,
+      "trials_sha256": "77854c1c8442dc78861658bdccb3452d339c60c0db7367f3745b8ebc03c6311e",
+      "unique_pairs": 6
+    },
+    "archive": {
+      "draw_hash": null,
+      "draws": null,
+      "packets": 72,
+      "paired_crops_sha256": "d33a24fd6b60af464f32565f498d5fedccaa95e00e64daae8b62f3d8ae64aa94",
+      "trials": 72,
+      "trials_sha256": "13d2d7b271e756803d8c76aac27cba45e01eb5daa5ecdc4facdce6ad548fa766",
+      "unique_pairs": 72
+    },
+    "evaluation": {
+      "draw_hash": "646ac7cf77044df1a87a1de8d06ca8158c2ba49afcfe21f994e73ef21915f5b9",
+      "draws": 8,
+      "packets": 48,
+      "paired_crops_sha256": "1577f5afc1f992dc29093c852820a8ccbf3e410cebec4e51134375a13cc2b78b",
+      "trials": 432,
+      "trials_sha256": "1bc377bfbc87d518e4a3fc7eeddbc2949831c8c1eac910f360343c89fbd92112",
+      "unique_pairs": 48
+    },
+    "qualification": {
+      "draw_hash": "0b99b06c85dcdc312eac2f6357a004cb44f9f7ce341f88956ca8e911da0bfe22",
+      "draws": 6,
+      "packets": 36,
+      "paired_crops_sha256": "ab80bda308cc7c52a1350d1bd425a6a5b8141666fdc22901ea79bd8a46e0092c",
+      "trials": 324,
+      "trials_sha256": "bfa16d8ae259891e97ce6b75c31333a1430c3ba4864721eb263422bc39470fac",
+      "unique_pairs": 36
+    }
+  },
+  "times_ns": {
+    "evaluation_begin": 1797140808535570233,
+    "evaluation_capture_begin": 1797140536774257311,
+    "evaluation_capture_end": 1797140781389472585,
+    "evaluation_end": 1797141992978516502,
+    "export": 1797140516715728200,
+    "fitted": 1797140523161701667,
+    "graded": 1797142058428627900,
+    "hands": 1797141995209354100,
+    "issued": 1797140792223698588,
+    "lock": 1797140532549277700,
+    "practice_begin": 1797140396841520600,
+    "practice_capture_begin": 1797140366114178502,
+    "practice_capture_end": 1797140394583830279,
+    "practice_end": 1797140505950371364,
+    "practice_seal": 1797140395817556000,
+    "precommit": 1797140355065160100,
+    "ranking_replayed": 1797140807309182350,
+    "readback": 1797142016819131300,
+    "sensor_seal": 1797141995340358800
+  }
+}

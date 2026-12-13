@@ -1,0 +1,30 @@
+{
+  "recaptured": {
+    "chosen": {
+      "failed": 14,
+      "partial_seat": 1,
+      "seated": 12,
+      "withheld": 9
+    },
+    "hindsight": 14,
+    "right_io_released_plus32": {
+      "clear_seated": 10,
+      "warned_failed": 7,
+      "warned_partial_seat": 1
+    },
+    "warning_mm": 0.35
+  },
+  "shared": {
+    "chosen": {
+      "failed": 13,
+      "seated": 14,
+      "withheld": 9
+    },
+    "hindsight": 14,
+    "right_io_released_plus32": {
+      "clear_seated": 11,
+      "warned_failed": 7
+    },
+    "warning_mm": 0.35
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "assignments": 2496144,
+  "auc": 1.0,
+  "aware": [
+    {
+      "picks": {
+        "32": 24
+      },
+      "seats": 11,
+      "seed": "0"
+    },
+    {
+      "picks": {
+        "32": 24
+      },
+      "seats": 11,
+      "seed": "1"
+    },
+    {
+      "picks": {
+        "32": 24
+      },
+      "seats": 11,
+      "seed": "2"
+    }
+  ],
+  "eligible": 24,
+  "evaluation": "f79833dd38e44606fa8d46d391ff95deb0922639dbf8f952f1451a54c16b359e",
+  "fn": 0,
+  "fp": 0,
+  "hz": 30,
+  "incumbent": [
+    {
+      "picks": {
+        "32": 24
+      },
+      "seats": 11,
+      "seed": "0"
+    },
+    {
+      "picks": {
+        "32": 24
+      },
+      "seats": 11,
+      "seed": "1"
+    },
+    {
+      "picks": {
+        "32": 24
+      },
+      "seats": 11,
+      "seed": "2"
+    }
+  ],
+  "lead_commands": {
+    "22": 1,
+    "26": 1,
+    "28": 1,
+    "90": 21
+  },
+  "measurement_lock": "270677d3e40a9f88bd5e7189306230703a13df6781230153de9f3b0e5bd0b94d",
+  "min_lead_commands": 22,
+  "miss_range_mm": [
+    0.39206689008253776,
+    1.0049753482457382
+  ],
+  "misses": 13,
+  "outcomes": {
+    "-12": {
+      "failed": 24
+    },
+    "12": {
+      "failed": 16,
+      "seated": 8
+    },
+    "32": {
+      "failed": 13,
+      "seated": 11
+    }
+  },
+  "p": 4.0061791306911783e-07,
+  "patterns": {
+    "12": 4,
+    "12 32": 4,
+    "32": 7,
+    "none": 9
+  },
+  "perfect": true,
+  "precision": 1.0,
+  "replayed_places": 72,
+  "result": "replicated",
+  "seat_range_mm": [
+    0.132117967740073,
+    0.32433424502915337
+  ],
+  "seats": 11,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "step": 90,
+  "tail": 1,
+  "tn": 11,
+  "total_commands": 18813,
+  "tp": 13,
+  "unavailable": 0,
+  "warned_alternative": 4,
+  "warning_mm": 0.35,
+  "withheld": 0
+}

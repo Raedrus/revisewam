@@ -1,0 +1,121 @@
+{
+  "arrived": 324,
+  "attempts": 324,
+  "carry_steps": 37077,
+  "gates": {
+    "core": false,
+    "draws": {
+      "close_exclusive": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "close_retained": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "free_pair": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "guide_flip": [],
+      "io16": [
+        5
+      ],
+      "io4": []
+    },
+    "passed": {
+      "close_exclusive": true,
+      "close_retained": true,
+      "free_pair": true,
+      "guide_flip": false,
+      "io16": false,
+      "oi16": true
+    }
+  },
+  "grasp_steps": 84127,
+  "lifted": 324,
+  "place_steps": 70320,
+  "released": 150,
+  "seated": 106,
+  "seeds": [
+    {
+      "best_fixed": 50,
+      "choices": "18 36 54",
+      "chosen": 67,
+      "gains": 18,
+      "losses": 1,
+      "menus": 108,
+      "minus12": 35,
+      "no_win": 16,
+      "plus12": 50,
+      "plus32": 21,
+      "policy_vs_fixed": 17,
+      "possible": 92,
+      "regime": "all",
+      "seed": "0",
+      "solvable_misses": 25,
+      "sub_available": 108,
+      "sub_hits": 84,
+      "sub_vs_fixed": 34
+    },
+    {
+      "best_fixed": 50,
+      "choices": "18 36 54",
+      "chosen": 67,
+      "gains": 18,
+      "losses": 1,
+      "menus": 108,
+      "minus12": 35,
+      "no_win": 16,
+      "plus12": 50,
+      "plus32": 21,
+      "policy_vs_fixed": 17,
+      "possible": 92,
+      "regime": "all",
+      "seed": "1",
+      "solvable_misses": 25,
+      "sub_available": 108,
+      "sub_hits": 84,
+      "sub_vs_fixed": 34
+    },
+    {
+      "best_fixed": 50,
+      "choices": "18 36 54",
+      "chosen": 67,
+      "gains": 18,
+      "losses": 1,
+      "menus": 108,
+      "minus12": 35,
+      "no_win": 16,
+      "plus12": 50,
+      "plus32": 21,
+      "policy_vs_fixed": 17,
+      "possible": 92,
+      "regime": "all",
+      "seed": "2",
+      "solvable_misses": 25,
+      "sub_available": 108,
+      "sub_hits": 84,
+      "sub_vs_fixed": 34
+    }
+  ],
+  "solved_misses": [
+    21,
+    30,
+    31
+  ],
+  "statuses": {
+    "failed": 209,
+    "partial_seat": 9,
+    "seated": 106
+  },
+  "unresolved_misses": []
+}

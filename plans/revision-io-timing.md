@@ -1,0 +1,15 @@
+# When do the six +32 seats and six +32 misses start to differ?
+
+Frozen, retrospective development diagnostic under master §21.21. Use only the twelve broad right IO close-stop +32 trials. No new motion, parameter fitting, selection, changes to decisions or use of reserved data. All twelve released. The prior labels and earlier neighbor comparison are known. Freeze the measurements and analysis before opening the new joined timing results. Treat this as exploratory.
+
+## Information boundary
+
+Extract and seal features without reading terminal verdicts, object state, commanded perturbations, scene-side fields or settled pictures. Verify sealed receipts separately. Use the recorded pre-choice workspace and wrist RGB, q_start, camera calibration and kinematics. Distinguish those from the re-rendered post-choice reset that drives control. At lift and arrival use the recorded wrist and joint sensors. Record the existing camera estimates of longitudinal hold and depth for diagnosis only. Never assume those values are true object poses. During PLACE use the joint history and the target reconstructed from reset RGB and post-lift wrist correction. Validate by replaying the original controller and checking all commands. Use only the saved seated/failed labels for the final comparison.
+
+## Comparisons
+
+Pre-choice and execution reset each supply stereo tab XYZ, axis yaw and rack XY and yaw. At lift and arrival compare visual offset, visual depth, jaw gap and finger asymmetry. At arrival also check offset drift since lift and the three frozen grip codes by component. Use tip XYZ errors in the rack frame (height is absolute), XY error norm, yaw error, jaw gap and asymmetry from arrival onward. Include their changes since arrival. Treat one reset as one sample.
+
+Use every common elapsed tick from arrival through descent with jaws closed. Stop the common sequence at the earliest opening decision. Separately align each run to its own last closed reading, then 1 through 22 opening commands and the first 10 withdrawal commands. A trial-specific decision time can be recognized only once that decision occurs. Opening and withdrawal are too late for this release. A release command does not measure the instant the tab leaves the fingers.
+
+Rank each scalar by its ability to order a seated versus failed run. Give tied pairs half credit, use both directions, and report signed AUC with a higher seat value as positive. Enumerate all 924 balanced assignments and recompute the maximum absolute rank separation across every tested scalar and tick, including opening. Report the earliest family-adjusted p ≤ 0.05 and whether it persists for at least three consecutive ticks of one signal in the same direction. Report the strongest observed contrasts even if none clears that criterion. Show group ranges and sensitivity to omitting each reset for the strongest contrasts. This is an association screen on a small reused cohort. No classifier accuracy or causal claims. Do not reinterpret a later signal as available to the pickup policy.

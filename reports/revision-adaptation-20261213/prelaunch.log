@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_adaptation/practice.py", line 217, in <module>
+    batch(sys.argv[1],int(sys.argv[2]))
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_adaptation/practice.py", line 204, in batch
+    list(pool.map(launch,pending[i:i+n]))
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_adaptation/practice.py", line 195, in launch
+    path.parent.mkdir(exist_ok=True)
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/pathlib.py", line 1116, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/media/rae/Fuwei/TheOneWAM/outputs/revision-adaptation-20261213-v1/practice/logs'

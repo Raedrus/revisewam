@@ -1,0 +1,311 @@
+{
+  "closure": "0b7f6af9f728928412e7b70385ebb1476094aa277e6edc4b02300c7ec3197c18",
+  "counts": {
+    "all_arrived": 12,
+    "all_failed": 5,
+    "arrived": 36,
+    "blocks": 3,
+    "conditions_by_block": {
+      "0": 4,
+      "1": 4,
+      "2": 4
+    },
+    "executions": 36,
+    "failed": 28,
+    "lifted": 36,
+    "opportunities": 7,
+    "opportunity_rate": 0.5833333333333334,
+    "partial_seat": 1,
+    "scenes": 12,
+    "seated": 7
+  },
+  "decision": "35176ea358d49c30b60dcdc10127369f2deb797004a43ac0a01780de0de06fb6",
+  "extra": "b8c69accb5b246e06d32fb568ef2ec675f511d61fb0d109430b447082e17001b",
+  "gate": {
+    "blocks": [
+      {
+        "guides": true,
+        "informative": false,
+        "reset": 0,
+        "wins": {
+          "IO": [
+            12
+          ],
+          "OI": [
+            -12
+          ],
+          "far": [],
+          "near": []
+        },
+        "wrong": [
+          0,
+          2
+        ]
+      },
+      {
+        "guides": true,
+        "informative": false,
+        "reset": 1,
+        "wins": {
+          "IO": [
+            12
+          ],
+          "OI": [
+            -12
+          ],
+          "far": [],
+          "near": []
+        },
+        "wrong": [
+          0,
+          2
+        ]
+      },
+      {
+        "guides": true,
+        "informative": true,
+        "reset": 2,
+        "wins": {
+          "IO": [
+            12
+          ],
+          "OI": [
+            -12
+          ],
+          "far": [],
+          "near": [
+            -12
+          ]
+        },
+        "wrong": [
+          0,
+          2
+        ]
+      }
+    ],
+    "guide_reversals": 3,
+    "recurring_seeds": [],
+    "repeated": false,
+    "supported": false
+  },
+  "hits": {
+    "dino": {
+      "IO": [
+        3,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        7,
+        7,
+        7
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        1,
+        1,
+        1
+      ]
+    },
+    "dino_early": {
+      "IO": [
+        3,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        6,
+        7,
+        6
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        0,
+        1,
+        0
+      ]
+    },
+    "direct": {
+      "IO": [
+        0,
+        0,
+        0
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        4,
+        4,
+        4
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        1,
+        1,
+        1
+      ]
+    },
+    "direct_aux": {
+      "IO": [
+        0,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        4,
+        7,
+        7
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        1,
+        1,
+        1
+      ]
+    },
+    "incumbent": {
+      "IO": [
+        3,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        7,
+        7,
+        7
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        1,
+        1,
+        1
+      ]
+    },
+    "observed": {
+      "IO": [
+        3,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        6,
+        7,
+        6
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        0,
+        1,
+        0
+      ]
+    },
+    "rgb": {
+      "IO": [
+        3,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        6,
+        7,
+        6
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        0,
+        1,
+        0
+      ]
+    },
+    "structured": {
+      "IO": [
+        3,
+        3,
+        3
+      ],
+      "OI": [
+        3,
+        3,
+        3
+      ],
+      "all": [
+        7,
+        7,
+        7
+      ],
+      "far": [
+        0,
+        0,
+        0
+      ],
+      "near": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "max_error": 0.0,
+  "place_steps": 5850
+}

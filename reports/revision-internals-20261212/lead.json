@@ -1,0 +1,52 @@
+{
+  "decision": {
+    "checks": {
+      "delta_error": true,
+      "development": false,
+      "hits": false,
+      "local": true,
+      "right": true
+    },
+    "passed": false
+  },
+  "fine_grid": {
+    "checks": {
+      "delta_error": true,
+      "development": true,
+      "hits": false,
+      "local": true,
+      "right": true
+    },
+    "passed": false
+  },
+  "grid_only": {
+    "checks": {
+      "delta_error": true,
+      "development": false,
+      "hits": false,
+      "local": true,
+      "right": true
+    },
+    "passed": false
+  },
+  "no_xy": {
+    "checks": {
+      "delta_error": false,
+      "development": false,
+      "hits": false,
+      "local": true,
+      "right": true
+    },
+    "passed": false
+  },
+  "paired": {
+    "checks": {
+      "delta_error": true,
+      "development": true,
+      "hits": false,
+      "local": true,
+      "right": true
+    },
+    "passed": false
+  }
+}

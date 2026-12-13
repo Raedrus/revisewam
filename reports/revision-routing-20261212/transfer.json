@@ -1,0 +1,146 @@
+{
+  "audit": {
+    "closure": "624437371abdc38338bb0a68e5913faefea9c8575fe7d8998a2a812020773cb7",
+    "count": {
+      "all_arrived": 6,
+      "all_failed": 4,
+      "arrived": 18,
+      "blocks": 3,
+      "conditions_by_block": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "executions": 18,
+      "failed": 16,
+      "lifted": 18,
+      "opportunities": 2,
+      "opportunity_rate": 0.3333333333333333,
+      "partial_seat": 0,
+      "scenes": 6,
+      "seated": 2
+    },
+    "decision": "a4176027ba9a42c13e74a60976c702d48be1ed9ecec6b56718ce50096f801b55",
+    "max_error": 0.0,
+    "routing": "a67b04352af20c8b582737d6f1f29f09eb7217601c0101ae153c0283266393fd",
+    "steps": 2923
+  },
+  "blocks": [
+    {
+      "all_arrived": true,
+      "nest_shift_mm": [
+        0.1339843918213472,
+        0.14543818581705392,
+        0.15273325329716925
+      ],
+      "open": [],
+      "repeat": false,
+      "reset": 0,
+      "reversal": false,
+      "tight": []
+    },
+    {
+      "all_arrived": true,
+      "nest_shift_mm": [
+        0.1288306283577425,
+        0.1364770941942871,
+        0.14685952804658234
+      ],
+      "open": [],
+      "repeat": false,
+      "reset": 1,
+      "reversal": false,
+      "tight": []
+    },
+    {
+      "all_arrived": true,
+      "nest_shift_mm": [
+        0.1440473943773798,
+        0.1560408505714136,
+        0.16940484108724516
+      ],
+      "open": [
+        12
+      ],
+      "repeat": true,
+      "reset": 2,
+      "reversal": true,
+      "tight": [
+        32
+      ]
+    }
+  ],
+  "gate": false,
+  "scores": {
+    "available": [
+      2,
+      2,
+      2
+    ],
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "direct_aux": [
+      1,
+      1,
+      1
+    ],
+    "edge_hit": [
+      2,
+      2,
+      2
+    ],
+    "forecast": [
+      1,
+      1,
+      1
+    ],
+    "hand": [
+      1,
+      1,
+      1
+    ],
+    "keep": [
+      1,
+      1,
+      1
+    ],
+    "keep_hit": [
+      1,
+      1,
+      1
+    ],
+    "observed": [
+      2,
+      2,
+      2
+    ],
+    "remove": [
+      0,
+      0,
+      0
+    ],
+    "rule_hit": [
+      2,
+      2,
+      2
+    ],
+    "scorer": [
+      1,
+      1,
+      1
+    ],
+    "structured": [
+      1,
+      1,
+      1
+    ],
+    "v3": [
+      1,
+      1,
+      1
+    ]
+  }
+}

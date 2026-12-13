@@ -1,0 +1,158 @@
+{
+  "checks": {
+    "finger_1": {
+      "placement": {
+        "development": false,
+        "folds": false
+      },
+      "qualified": false,
+      "stable": true,
+      "transfer": {
+        "command_goal": false,
+        "mean": false,
+        "sensor": true
+      }
+    },
+    "finger_2": {
+      "placement": {
+        "development": false,
+        "folds": false
+      },
+      "qualified": false,
+      "stable": true,
+      "transfer": {
+        "command_goal": true,
+        "mean": true,
+        "sensor": true
+      }
+    },
+    "joint_1": {
+      "placement": {
+        "development": false,
+        "folds": false
+      },
+      "qualified": false,
+      "stable": true,
+      "transfer": {
+        "command_goal": true,
+        "mean": true,
+        "sensor": true
+      }
+    },
+    "joint_2": {
+      "placement": {
+        "development": false,
+        "folds": false
+      },
+      "qualified": false,
+      "stable": true,
+      "transfer": {
+        "command_goal": true,
+        "mean": true,
+        "sensor": true
+      }
+    },
+    "wrist_1": {
+      "placement": {
+        "development": false,
+        "folds": false
+      },
+      "qualified": false,
+      "stable": true,
+      "transfer": {
+        "command_goal": true,
+        "mean": true,
+        "sensor": true
+      }
+    },
+    "wrist_2": {
+      "placement": {
+        "development": false,
+        "folds": false
+      },
+      "qualified": false,
+      "stable": true,
+      "transfer": {
+        "command_goal": true,
+        "mean": true,
+        "sensor": true
+      }
+    }
+  },
+  "means": {
+    "development": {
+      "background": 0.027761174255609977,
+      "extended": 0.027367894008109035,
+      "finger_1": 0.02117937535454506,
+      "finger_2": 0.019804027477692127,
+      "generic_1": 0.02765462497779779,
+      "generic_2": 0.027855087957942056,
+      "joint_1": 0.027714534361064875,
+      "joint_2": 0.027867197376110844,
+      "keep": 0.023049862087378286,
+      "old": 0.02284318638765423,
+      "old_plus": 0.0247385569216841,
+      "tab": 0.037357789825685245,
+      "wrist_1": 0.026103878174719916,
+      "wrist_2": 0.028315427297512494,
+      "zoom": 0.027784664921341184
+    },
+    "folds": {
+      "background": 0.01122841423670628,
+      "extended": 0.011734235755697766,
+      "finger_1": 0.011031370983781269,
+      "finger_2": 0.012745096876658778,
+      "generic_1": 0.016337128133539654,
+      "generic_2": 0.01713584632337105,
+      "joint_1": 0.016784643297827976,
+      "joint_2": 0.017060009018343144,
+      "keep": 0.008862726218995374,
+      "old": 0.00954122359117662,
+      "old_plus": 0.019275515694740147,
+      "tab": 0.013331727254611077,
+      "wrist_1": 0.016753463638492363,
+      "wrist_2": 0.018092995966349657,
+      "zoom": 0.01439972732856268
+    }
+  },
+  "mse": {
+    "finger_1": {
+      "command_goal": 0.6241718133290609,
+      "forecast": 0.7814496159553528,
+      "mean": 0.7675970594088236,
+      "sensor": 0.9734054406483968
+    },
+    "finger_2": {
+      "command_goal": 0.6496560176213583,
+      "forecast": 0.4150022615989049,
+      "mean": 0.8360191186269125,
+      "sensor": 1.0462570587793987
+    },
+    "joint_1": {
+      "command_goal": 0.9142409165700277,
+      "forecast": 0.5728781720002493,
+      "mean": 1.0879231691360474,
+      "sensor": 0.9905598163604736
+    },
+    "joint_2": {
+      "command_goal": 0.772686759630839,
+      "forecast": 0.36546125014623004,
+      "mean": 1.0299292008082073,
+      "sensor": 0.882822056611379
+    },
+    "wrist_1": {
+      "command_goal": 0.8392232259114584,
+      "forecast": 0.32691169778505963,
+      "mean": 1.0405040979385376,
+      "sensor": 0.8154815236727396
+    },
+    "wrist_2": {
+      "command_goal": 0.8766480882962545,
+      "forecast": 0.5054336984952291,
+      "mean": 1.019883632659912,
+      "sensor": 1.018881658713023
+    }
+  },
+  "old_state": [],
+  "shortlist": []
+}

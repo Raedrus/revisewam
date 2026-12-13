@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReviseWAM · Arrival alignment</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f7;color:#172e42;font:16px/1.45 system-ui;margin:0 auto;padding:32px 24px;max-width:1260px}
+header{color:#006862;font-size:13px;letter-spacing:.12em;font-weight:bold}h1{font-size:clamp(27px,4vw,43px);letter-spacing:-.045em;margin:8px 0 6px}p{max-width:875px;margin:0 0 18px}
+nav,.row{display:flex;gap:18px;flex-wrap:wrap;align-items:center}select{max-width:100%;padding:6px 8px;border:1px solid #9cb1b9;border-radius:6px;font:inherit;color:inherit;background:white}input{accent-color:#02645b}
+main{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin:20px 0}
+article,section{background:white;border:1px solid #d6dfe5;border-radius:12px;padding:18px;min-width:0}
+h2{font-size:19px;margin:0 0 6px}small,footer{font-size:14px;color:#4a6271}footer{margin:20px 0}
+svg{width:100%;display:block;font-size:14px;overflow:visible}g[data-id]{cursor:pointer}
+.good{color:#006e64}.bad{color:#b3491f}.held{color:#5a6a84}
+#summary{font-size:14px;line-height:1.6}#summary b{font-size:16px}
+.imgs{display:grid;grid-template-columns:3fr 4fr;gap:10px;margin-top:16px}img{width:100%;display:block;border-radius:6px}
+#readout{font-variant-numeric:tabular-nums;line-height:1.8;font-size:15px}#trial{overflow-wrap:anywhere}
+#list{overflow-x:auto}table{width:100%;font-size:14px;white-space:nowrap;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:7px;text-align:right;border-bottom:1px solid #e5eaee}td:first-child,th:first-child{text-align:left}
+tbody tr{cursor:pointer}tr.active{background:#def2ed}tr:hover{background:#ebf4f5}button{cursor:pointer;padding:5px 10px;border:1px solid #bdccd3;border-radius:6px;background:white;color:#00675f;font-weight:600}
+@media(max-width:860px){main{grid-template-columns:1fr}body{padding:18px 12px}nav{gap:9px}article,section{padding:12px}}
+</style>
+<header>REVISEWAM &nbsp; / &nbsp; ISAAC SIM DEVELOPMENT STUDY</header>
+<h1>Alignment at the start of placement</h1>
+<p>Each point is one executed grasp on a fixed rack. Select a point or reset to inspect the reader input and the original camera view after settling.</p>
+<nav><select id="group" aria-label="Fixture and command"><option value="142">142 mm rack · +32 mm grasp</option><option value="104">104 mm rack · +12 mm grasp</option></select>
+<label>Reader seed <select id="seed"><option>0</option><option>1</option><option>2</option></select></label>
+<label>Nest image <select id="nest"><option value="-1">Original per trial</option></select></label>
+<label><input type="checkbox" id="release" checked> Releases only</label></nav>
+<main><article><h2>Position and tilt before descent</h2>
+<div class="row"><b class="good">● Seated</b><b class="bad">◆ Released, missed</b><b class="held">■ Withheld</b></div>
+<svg id="plot" role="img" aria-label="Tab center displacement along x and pitch at arrival" viewBox="0 0 540 325"></svg>
+<div id="summary"></div></article>
+<article id="trial"></article></main>
+<section>
+<h2>How the same scorer ranks the grips</h2>
+<small>Choose a common nest image above to rescore every recorded grip with the same fixture pixels. All 12 nest images are available, even when releases are filtered.</small>
+<div id="list"></div></section>
+<footer>The wrist image is the exact 128 × 128 reader crop. The terminal view was recorded 45 ticks after withdrawal. Pitch and x are simulator measurements for evaluation only. Seat scores use observed grip codes at arrival, separate from pre-pickup forecasts. Ranking uses logits before rounding. Counts of win–loss pairs reuse trials.</footer>
+<script>
+const rows=__ARRIVALS__, el=id=>document.getElementById(id);
+for(let i=0;i<12;i++)el("nest").add(new Option("Common · reset "+i,i));
+const fmt=(x,n=2)=>(+x).toFixed(n), win=r=>r.seated==='True', rel=r=>r.released==='True';
+const flag=r=>win(r)?'good':rel(r)?'bad':'held', grade=r=>win(r)?'Seated':rel(r)?'Released, missed':'Withheld';
+const ink={good:'#00766b',bad:'#bc5024',held:'#677792'};
+let chosen=null;
+function draw(){
+ const group=el('group').value,seed=+el('seed').value,nest=+el('nest').value;
+ const all=rows.filter(r=>r.body===group&&r.arrived==='True');
+ const a=all.filter(r=>!el('release').checked||rel(r));
+ const focus=a.find(r=>r.reset===chosen)||a[0];chosen=focus?.reset;
+ const logit=r=>r.common[seed][nest<0?+r.reset:nest], score=z=>1/(1+Math.exp(-z));
+ const pairs=a.filter(win).flatMap(x=>a.filter(y=>!win(y)).map(y=>[x,y]));
+ const correct=f=>pairs.reduce((sum,[x,y])=>sum+(f(x)>f(y)?1:f(x)===f(y)?.5:0),0);
+ const x=all.map(r=>+r.dx_mm),y=all.map(r=>+r.pitch_deg);
+ const lo=Math.floor(Math.min(0,...x)*2)/2-.25,hi=Math.ceil(Math.max(0,...x)*2)/2+.25;
+ const bot=Math.floor(Math.min(0,...y)*2)/2-.2,top=Math.ceil(Math.max(0,...y)*2)/2+.2;
+ const X=v=>64+450*(v-lo)/(hi-lo),Y=v=>269-230*(v-bot)/(top-bot);
+ let s='<g fill="#435a6e" font-size="13"><text x="15" y="16">Pitch (°)</text><text text-anchor="middle" x="285" y="317">Tab center relative to seat along x (mm)</text>';
+ for(let i=0;i<=4;i++){
+  const u=lo+(hi-lo)*i/4,v=bot+(top-bot)*i/4;
+  s+=`<path d="M${X(u)},39V269 M64,${Y(v)}H514" stroke="#e1e8ed"/><text x="${X(u)}" y="289" text-anchor="middle">${fmt(u)}</text><text x="54" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+ }
+ s+=`<path d="M${X(0)},39V269 M64,${Y(0)}H514" stroke="#7393a3" stroke-dasharray="4 4"/></g>`;
+ for(const r of [...a].sort((u,v)=>(u===focus)-(v===focus))){
+  s+=`<g data-id="${r.reset}" transform="translate(${X(+r.dx_mm)} ${Y(+r.pitch_deg)})" fill="${ink[flag(r)]}" stroke="#fff" stroke-width="1.4"><title>Reset ${r.reset} · ${grade(r)} · ${fmt(r.dx_mm)} mm, ${fmt(r.pitch_deg)}°</title>${r===focus?'<circle r="13" fill="none" stroke="#112f46" stroke-width="2"/>':''}${win(r)?'<circle r="7"/>':rel(r)?'<path d="M0,-9 L9,0 0,9 -9,0 Z"/>':'<rect x="-6" y="-6" width="12" height="12"/>'}</g>`;
+ }
+ el("plot").innerHTML=s;
+ el("summary").innerHTML=`<b>${a.length} arrivals · ${a.filter(win).length} seated</b><br>`+(pairs.length?`Of ${pairs.length} win–loss pairs, the scorer ranked the win higher in <b>${correct(logit)}</b>. The win had less absolute tilt in ${correct(r=>-Math.abs(r.pitch_deg))} and a smaller absolute x offset in ${correct(r=>-Math.abs(r.dx_mm))}. Ties count half.`:'No win–loss pairs in this selection.');
+ const r=focus;
+ el("trial").innerHTML=r?`<h2>Reset ${r.reset} · <span class="${flag(r)}">${grade(r)}</span></h2><small>Trial ${r.trial}</small>
+ <div class="imgs"><div><img alt="Recorded wrist input" src="data:image/png;base64,${r.wrist}"><small>Before PLACE</small></div><div><img alt="Settled outcome camera" src="data:image/png;base64,${r.settled}"><small>After settling</small></div></div>
+ <div id="readout"><b>Arrival</b> &nbsp; ${fmt(r.dx_mm)} mm along x &nbsp; · &nbsp; ${fmt(r.pitch_deg)}° pitch<br><b>Seat score</b> &nbsp; ${fmt(score(logit(r)),6)} &nbsp; · &nbsp; Seed ${seed}<br><b>Final bottom height spread</b> &nbsp; ${fmt(r.spread_mm)} mm<br><b>Failed checks</b> &nbsp; ${r.failed_checks.replaceAll('_',' ')||'None'}</div>`:'No releases. Clear the filter for all trials.';
+ el('list').innerHTML='<table><thead><tr><th>Reset</th><th>Outcome</th><th>Pitch (°)</th><th>Δx (mm)</th><th>Original score</th><th>Selected score</th><th>Logit change</th></tr></thead><tbody>'+a.map(v=>`<tr data-id="${v.reset}" class="${v===r?'active':''}"><td><button>${v.reset}</button></td><td class="${flag(v)}">${grade(v)}</td><td>${fmt(v.pitch_deg,3)}</td><td>${fmt(v.dx_mm,3)}</td><td>${fmt(score(v.common[seed][+v.reset]),6)}</td><td>${fmt(score(logit(v)),6)}</td><td>${fmt(logit(v)-v.common[seed][+v.reset],6)}</td></tr>`).join('')+'</tbody></table>';
+}
+document.querySelector("nav").onchange=draw;
+document.onclick=e=>{const target=e.target.closest('[data-id]');if(target){chosen=target.dataset.id;draw()}};
+draw();
+</script></html>

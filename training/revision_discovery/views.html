@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ReviseWAM · Camera audit</title>
+<style>
+body{background:#eff4f5;color:#17354a;margin:auto;max-width:1090px;padding:26px;font:16px/1.45 system-ui}h1{letter-spacing:-.04em;font-size:36px;margin:4px 0}header{color:#006962;letter-spacing:.12em;font-weight:bold;font-size:12px}
+select{font:inherit;padding:6px;border:1px solid #86a6b7;border-radius:6px}article{background:white;border-radius:12px;border:1px solid #c9d8de;padding:16px;margin:14px 0}section{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}figure{margin:0;flex:1;min-width:126px}figure:first-child{flex:2.15;min-width:205px}img{width:100%;border-radius:5px;display:block}figcaption{font-size:14px;margin:6px 0}b{color:#006962}h2{font-size:18px;margin:0 0 10px}small{display:block;overflow-wrap:anywhere}
+</style>
+<header>REVISEWAM &nbsp; / &nbsp; RGB AUDIT</header><h1>What reaches the model?</h1>
+<p>Compare the same recorded frame before and after each crop. The current inputs are shown at their actual 128 × 128 sampling resolution, enlarged for inspection. Alternatives are offline diagnostics.</p>
+<select id="which" aria-label="Select a reset"></select><small id="info"></small><main id="panels"></main>
+<script>
+const data=__DATA__,pick=document.getElementById("which");for(const k of Object.keys(data))pick.add(new Option(k,k));
+const lines=[["Arrival wrist",["reader_raw","Full frame · scaled"],["reader","<b>Current reader</b>"],["zoom","Same height, tighter width"],["extended","Wider vertical field"],["tab","Extended · tab mask"]],
+["Before pickup · workspace",["workspace_raw","Full frame · scaled"],["workspace","<b>Current workspace</b>"],["workspace_zoom","Tighter crop"]],
+["Before pickup · wrist",["start_wrist_raw","Full frame · scaled"],["start_wrist","<b>Current start wrist</b>"],["start_wrist_zoom","Tighter crop"]],
+["Fixture before pickup",["nest_raw","Recorded calibrated crop"],["nest","<b>Current fixture input</b>"]]];
+function draw(){const d=data[pick.value];document.getElementById("info").textContent="Grasp +"+d.command+" mm · Trial "+d.trial;document.getElementById("panels").innerHTML=lines.map(([h,...a])=>'<article><h2>'+h+'</h2><section>'+a.map(([k,label])=>'<figure><img alt="'+k+'" src="data:image/png;base64,'+d[k]+'"><figcaption>'+label+'</figcaption></figure>').join('')+'</section></article>').join('')}
+pick.onchange=draw;draw()
+</script></html>

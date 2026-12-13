@@ -1,0 +1,14 @@
+{
+  "assignments": 2496144,
+  "auc": 1.0,
+  "fn": 0,
+  "fp": 0,
+  "logs": {
+    "capture": 24,
+    "execute": 24
+  },
+  "records": 24,
+  "tail": 1,
+  "tn": 11,
+  "tp": 13
+}

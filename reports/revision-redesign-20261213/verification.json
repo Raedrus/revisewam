@@ -1,0 +1,166 @@
+{
+  "confirmation": false,
+  "decision": "retain v3",
+  "gates": [
+    {
+      "archive": false,
+      "archive_gain": -0.08602899801629627,
+      "arm": "hybrid",
+      "development_gain": -0.0019652709083232424,
+      "eligible": false,
+      "grouped_gain": -0.026916719332036095,
+      "head": "coupled1",
+      "max_drift": 0.009425908327102661,
+      "placement": false,
+      "track": "A"
+    },
+    {
+      "archive": true,
+      "archive_gain": 0.0748437152931134,
+      "arm": "hybrid",
+      "development_gain": -0.002545492795042807,
+      "eligible": false,
+      "grouped_gain": -0.026860081801149613,
+      "head": "coupled2",
+      "max_drift": 0.010550171136856079,
+      "placement": false,
+      "track": "A"
+    },
+    {
+      "archive": true,
+      "archive_gain": 0.088749700830196,
+      "arm": "dino",
+      "development_gain": -0.01865108161047351,
+      "eligible": false,
+      "grouped_gain": -0.009948192012939524,
+      "head": "coupled1",
+      "max_drift": 0.009337986819446087,
+      "placement": false,
+      "track": "A"
+    },
+    {
+      "archive": false,
+      "archive_gain": -0.03451439036979087,
+      "arm": "dino",
+      "development_gain": -0.02020078234496424,
+      "eligible": false,
+      "grouped_gain": -0.009077248624916887,
+      "head": "coupled2",
+      "max_drift": 0.009726188145577908,
+      "placement": false,
+      "track": "A"
+    },
+    {
+      "archive": false,
+      "archive_gain": 0.04249825746523195,
+      "arm": "hybrid",
+      "development_gain": -0.00012358830377687835,
+      "eligible": false,
+      "grouped_gain": -0.019422227888098987,
+      "head": "coupled1",
+      "max_drift": 0.011834941804409027,
+      "placement": false,
+      "track": "B"
+    },
+    {
+      "archive": false,
+      "archive_gain": 0.04795128316541034,
+      "arm": "hybrid",
+      "development_gain": -0.0016260348606833598,
+      "eligible": false,
+      "grouped_gain": -0.020779002064914648,
+      "head": "coupled2",
+      "max_drift": 0.010107897222042084,
+      "placement": false,
+      "track": "B"
+    },
+    {
+      "archive": false,
+      "archive_gain": -0.018991227793754322,
+      "arm": "dino",
+      "development_gain": -0.013880397522214908,
+      "eligible": false,
+      "grouped_gain": -0.01766334003773486,
+      "head": "coupled1",
+      "max_drift": 0.011157041415572166,
+      "placement": false,
+      "track": "B"
+    },
+    {
+      "archive": true,
+      "archive_gain": 0.11694321249633481,
+      "arm": "dino",
+      "development_gain": -0.012491023992562128,
+      "eligible": false,
+      "grouped_gain": -0.012220776750511003,
+      "head": "coupled2",
+      "max_drift": 0.00961851142346859,
+      "placement": false,
+      "track": "B"
+    }
+  ],
+  "menus": {
+    "complete": 22,
+    "conditions": 6,
+    "multiple": 2,
+    "policies": 252,
+    "single": 16,
+    "traced": 21,
+    "zero": 4
+  },
+  "phases": {
+    "dev": {
+      "agree": 70,
+      "attempts": 72,
+      "commands": 14926,
+      "outcomes": {
+        "failed": 48,
+        "seated": 22,
+        "unknown": 2
+      },
+      "reviewed": 70,
+      "traced": 69
+    },
+    "diag": {
+      "attempts": 48,
+      "commands": 12559,
+      "outcomes": {
+        "failed": 32,
+        "partial_seat": 1,
+        "seated": 15
+      },
+      "traced": 48
+    },
+    "train": {
+      "agree": 144,
+      "attempts": 144,
+      "commands": 30925,
+      "outcomes": {
+        "failed": 101,
+        "seated": 43
+      },
+      "reviewed": 144,
+      "traced": 144
+    }
+  },
+  "prior": {
+    "exact": true,
+    "fit": "c8c09a07f82fd883ea20a8ca848d982b7e48d25368e203e2cc4b80adb304ded1",
+    "rankings": "6e47f6cd8aae62b59fab59de23d7b7285a8c5d3e1a1f24688ef806076c828c9e",
+    "starts": 46
+  },
+  "replay": {
+    "dev": {
+      "changed_decisions": 0,
+      "changed_scores": 156,
+      "max_abs_diff": 1.1920928955078125e-07,
+      "rankings": 5400
+    },
+    "train": {
+      "changed_decisions": 0,
+      "changed_scores": 0,
+      "max_abs_diff": 0.0,
+      "rankings": 5040
+    }
+  }
+}

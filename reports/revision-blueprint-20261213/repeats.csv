@@ -1,0 +1,23 @@
+source,replica,original,seated,order,same_order,same_workspace,same_wrist,scene
+2,1,12,none,32 -12 12,False,False,False,2ecd2d31a7e88e370fa9
+2,2,12,none,12 32 -12,True,False,False,1698fba7dc3459573353
+4,1,32,12,32 -12 12,False,False,False,911eb8e7c5dbe2ee0b7d
+4,2,32,none,12 32 -12,False,False,False,50af88cfd98be5d9faf2
+6,1,32,none,-12 32 12,False,False,False,f1e3fab789a1071d8a78
+6,2,32,32,12 32 -12,False,False,False,573b7e7c432a310471df
+10,1,12,none,-12 12 32,True,False,False,b90076b078adcca6c2ea
+10,2,12,none,12 -12 32,False,False,False,4830fdcccb095100a5c0
+11,1,32,12,-12 32 12,False,False,False,765bc01ff197a0223110
+11,2,32,none,12 32 -12,False,False,False,5d7277737944c733fd0b
+12,1,12,32,12 -12 32,False,False,False,ac9a5585334d2b4c991a
+12,2,12,none,-12 32 12,True,False,False,f7c5768343913f115710
+13,1,32,32,12 32 -12,False,False,False,8115e817b54ea111b2e8
+13,2,32,32,12 32 -12,False,False,False,eb4c0332bec388f737c4
+14,1,32,32,12 -12 32,False,False,False,66c8a7af5f4fa76b7221
+14,2,32,32,32 12 -12,False,False,False,b202ce6f097d6fbaa4a9
+17,1,12,none,32 12 -12,False,False,False,a6ea3702151245e8f580
+17,2,12,none,32 12 -12,False,False,False,20662a3fbe4952894291
+21,1,32,none,-12 32 12,False,False,False,f8b972ddc1e7ae24fbf6
+21,2,32,32,-12 32 12,False,False,False,370a2fddeb6f4739cf5f
+24,1,32,none,32 12 -12,False,False,False,a1f2d9e4763515da526e
+24,2,32,none,32 12 -12,False,False,False,ba7cc059a117b54eccc5

@@ -1,0 +1,16 @@
+{
+  "draw_rows": 24,
+  "exact": true,
+  "gates": {
+    "both_switches": false,
+    "learned_over_reuse": false,
+    "mechanism": true,
+    "new_practice": true,
+    "retention": false,
+    "utility": true
+  },
+  "menus": 5616,
+  "seed_regime_totals": 273,
+  "terminal_checks": 432,
+  "weighted_checks": 12960
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "authors": "Jialiang Zhao, Daniel Troniak, Oliver Kroemer",
+    "title": "Towards Robotic Assembly by Predicting Robust, Precise and Task-oriented Grasps",
+    "source": "CoRL · PMLR 155 · 2021",
+    "url": "https://proceedings.mlr.press/v155/zhao21c.html"
+  },
+  {
+    "id": 2,
+    "authors": "Zhanpeng He et al.",
+    "title": "Pick2Place: Task-aware 6DoF Grasp Estimation via Object-Centric Perspective Affordance",
+    "source": "arXiv 2304.04100 · 2023",
+    "url": "https://arxiv.org/abs/2304.04100"
+  },
+  {
+    "id": 3,
+    "authors": "Tianyuan Liu et al.",
+    "title": "Execution-Aware Pre-Execution Ranking for Grasp-Conditioned Robotic Placement",
+    "source": "arXiv 2609.19946 · 2026",
+    "url": "https://arxiv.org/abs/2609.19946"
+  },
+  {
+    "id": 4,
+    "authors": "Xun Tu, Minghao Zou, Karthik Desingh",
+    "title": "Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation",
+    "source": "arXiv 2611.09864 · 2026",
+    "url": "https://arxiv.org/abs/2611.09864"
+  },
+  {
+    "id": 5,
+    "authors": "Danfei Xu et al.",
+    "title": "Deep Affordance Foresight: Planning Through What Can Be Done in the Future",
+    "source": "arXiv 2011.08424 · 2020",
+    "url": "https://arxiv.org/abs/2011.08424"
+  },
+  {
+    "id": 6,
+    "authors": "Christopher Agia et al.",
+    "title": "STAP: Sequencing Task-Agnostic Policies",
+    "source": "arXiv 2210.12250 · 2022",
+    "url": "https://arxiv.org/abs/2210.12250"
+  },
+  {
+    "id": 7,
+    "authors": "Yuanpei Chen et al.",
+    "title": "Sequential Dexterity: Chaining Dexterous Policies for Long-Horizon Manipulation",
+    "source": "CoRL · PMLR 229 · 2023",
+    "url": "https://proceedings.mlr.press/v229/chen23e.html"
+  },
+  {
+    "id": 8,
+    "authors": "Avi Singh et al.",
+    "title": "Chaining Behaviors from Data with Model-Free Reinforcement Learning",
+    "source": "CoRL · PMLR 155 · 2021",
+    "url": "https://proceedings.mlr.press/v155/singh21a.html"
+  },
+  {
+    "id": 9,
+    "authors": "Yevgen Chebotar et al.",
+    "title": "Actionable Models: Unsupervised Offline Reinforcement Learning of Robotic Skills",
+    "source": "ICML · PMLR 139 · 2021",
+    "url": "https://proceedings.mlr.press/v139/chebotar21a.html"
+  },
+  {
+    "id": 10,
+    "authors": "Arthur Guez et al.",
+    "title": "Value-driven Hindsight Modelling",
+    "source": "NeurIPS · 2020",
+    "url": "https://proceedings.neurips.cc/paper/2020/hash/9381fc93ad66f9ec4b2eef71147a6665-Abstract.html"
+  },
+  {
+    "id": 11,
+    "authors": "Jinchang Xu et al.",
+    "title": "PlanWAM: Planning-Shaped Future Representations for End-to-End Autonomous Driving",
+    "source": "arXiv 2610.11382 · 2026",
+    "url": "https://arxiv.org/abs/2610.11382"
+  },
+  {
+    "id": 12,
+    "authors": "Vivek Veeriah et al.",
+    "title": "Discovery of Useful Questions as Auxiliary Tasks",
+    "source": "NeurIPS · 2019",
+    "url": "https://papers.neurips.cc/paper_files/paper/2019/hash/10ff0b5e85e5b85cc3095d431d8c08b4-Abstract.html"
+  },
+  {
+    "id": 13,
+    "authors": "Alex Kearney et al.",
+    "title": "What Should I Know? Using Meta-Gradient Descent for Predictive Feature Discovery in a Single Stream of Experience",
+    "source": "CoLLAs · PMLR 199 · 2022",
+    "url": "https://proceedings.mlr.press/v199/kearney22a.html"
+  },
+  {
+    "id": 14,
+    "authors": "Marcin Andrychowicz et al.",
+    "title": "Hindsight Experience Replay",
+    "source": "arXiv 1707.01495 · 2017",
+    "url": "https://arxiv.org/abs/1707.01495"
+  },
+  {
+    "id": 15,
+    "authors": "Anders Jonsson, Andrew G. Barto",
+    "title": "Automated State Abstraction for Options using the U-Tree Algorithm",
+    "source": "NIPS · 2000",
+    "url": "https://papers.nips.cc/paper_files/paper/2000/file/596dedf4498e258e4bdc9fd70df9a859-Paper.pdf"
+  },
+  {
+    "id": 16,
+    "authors": "Ziyi Yang et al.",
+    "title": "SkillWrapper: Generative Predicate Invention for Task-level Robot Planning",
+    "source": "arXiv 2511.18203 · 2025",
+    "url": "https://arxiv.org/abs/2511.18203"
+  },
+  {
+    "id": 17,
+    "authors": "Bowen Li et al.",
+    "title": "Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures",
+    "source": "arXiv 2606.18328 · 2026",
+    "url": "https://arxiv.org/abs/2606.18328"
+  },
+  {
+    "id": 18,
+    "authors": "Yue Yu et al.",
+    "title": "ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation",
+    "source": "arXiv 2610.15814 · 2026",
+    "url": "https://arxiv.org/abs/2610.15814"
+  },
+  {
+    "id": 19,
+    "authors": "Jiahao Xu et al.",
+    "title": "Grasp-Then-Plan with Failure Attribution: A Closed Two-Stage Framework for Precise and Generalizable Robotic Manipulation",
+    "source": "arXiv 2606.03385 · 2026",
+    "url": "https://arxiv.org/abs/2606.03385"
+  },
+  {
+    "id": 20,
+    "authors": "Rongzhe Wei et al.",
+    "title": "What Must a World Model Distinguish for Planning?",
+    "source": "arXiv 2609.33030 · 2026",
+    "url": "https://arxiv.org/abs/2609.33030"
+  },
+  {
+    "id": 21,
+    "authors": "Christopher Grimm et al.",
+    "title": "The Value Equivalence Principle for Model-Based Reinforcement Learning",
+    "source": "arXiv 2011.03506 · 2020",
+    "url": "https://arxiv.org/abs/2011.03506"
+  },
+  {
+    "id": 22,
+    "authors": "Claas Voelcker et al.",
+    "title": "Value Gradient weighted Model-Based Reinforcement Learning",
+    "source": "arXiv 2204.01464 · 2022",
+    "url": "https://arxiv.org/abs/2204.01464"
+  },
+  {
+    "id": 23,
+    "authors": "Florian Strohm et al.",
+    "title": "Keeping JEPA World Models Plannable When Little of the Frame Moves",
+    "source": "arXiv 2610.03137 · 2026",
+    "url": "https://arxiv.org/abs/2610.03137"
+  },
+  {
+    "id": 24,
+    "authors": "Sajid Ansari, Antony Thomas, Girish Varma",
+    "title": "Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals",
+    "source": "arXiv 2611.09130 · 2026",
+    "url": "https://arxiv.org/abs/2611.09130"
+  },
+  {
+    "id": 25,
+    "authors": "Zhiruo Zhou et al.",
+    "title": "A Case of Mistaken Identity: Repairing Consequence Identity in World Action Models",
+    "source": "arXiv 2611.39268 · 2026",
+    "url": "https://arxiv.org/abs/2611.39268"
+  },
+  {
+    "id": 26,
+    "authors": "Jiuyi Xu et al.",
+    "title": "World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models",
+    "source": "arXiv 2610.09134 · 2026",
+    "url": "https://arxiv.org/abs/2610.09134"
+  },
+  {
+    "id": 27,
+    "authors": "Quanquan Peng et al.",
+    "title": "FACT: Failure-Aware Causal Training for World-Action Models",
+    "source": "arXiv 2608.10232 · 2026",
+    "url": "https://arxiv.org/abs/2608.10232"
+  },
+  {
+    "id": 28,
+    "authors": "Junwon Seo, Kensuke Nakamura, Andrea Bajcsy",
+    "title": "Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures",
+    "source": "arXiv 2505.00779 · 2025",
+    "url": "https://arxiv.org/abs/2505.00779"
+  },
+  {
+    "id": 29,
+    "authors": "Gaoyue Zhou et al.",
+    "title": "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning",
+    "source": "arXiv 2411.04983 · 2024",
+    "url": "https://arxiv.org/abs/2411.04983"
+  },
+  {
+    "id": 30,
+    "authors": "Wancong Zhang et al.",
+    "title": "Hierarchical Planning with Latent World Models",
+    "source": "arXiv 2604.03208 · 2026",
+    "url": "https://arxiv.org/abs/2604.03208"
+  },
+  {
+    "id": 31,
+    "authors": "Xuezhou Xu et al.",
+    "title": "Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation",
+    "source": "arXiv 2610.25600 · 2026",
+    "url": "https://arxiv.org/abs/2610.25600"
+  },
+  {
+    "id": 32,
+    "authors": "Haoyi Jiang et al.",
+    "title": "Rethinking Representations for World-Action Modeling",
+    "source": "arXiv 2609.38163 · 2026",
+    "url": "https://arxiv.org/abs/2609.38163"
+  },
+  {
+    "id": 33,
+    "authors": "Chao Xue et al.",
+    "title": "HiTac-WAM: A Hierarchical Tactile World Action Model for Contact-Rich Robot Manipulation",
+    "source": "arXiv 2608.19574 · 2026",
+    "url": "https://arxiv.org/abs/2608.19574"
+  },
+  {
+    "id": 34,
+    "authors": "Zijun Xu et al.",
+    "title": "ForceWAM: Decoupling Future and Response Learning from Demo and Play Data for Contact-Rich Manipulation",
+    "source": "arXiv 2610.18852 · 2026",
+    "url": "https://arxiv.org/abs/2610.18852"
+  },
+  {
+    "id": 35,
+    "authors": "Feihong Zhang et al.",
+    "title": "Utility-WAM: Correcting Future-Induced Action Changes",
+    "source": "arXiv 2610.39367 · 2026",
+    "url": "https://arxiv.org/abs/2610.39367"
+  },
+  {
+    "id": 36,
+    "authors": "Nicklas Hansen, Hao Su, Xiaolong Wang",
+    "title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
+    "source": "arXiv 2310.16828 · 2023",
+    "url": "https://arxiv.org/abs/2310.16828"
+  },
+  {
+    "id": 37,
+    "authors": "Rosanne Liu et al.",
+    "title": "An Intriguing Failing of Convolutional Neural Networks and the CoordConv Solution",
+    "source": "arXiv 1807.03247 · 2018",
+    "url": "https://arxiv.org/abs/1807.03247"
+  },
+  {
+    "id": 38,
+    "authors": "Adrien Bardes, Jean Ponce, Yann LeCun",
+    "title": "VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning",
+    "source": "arXiv 2105.04906 · 2021",
+    "url": "https://arxiv.org/abs/2105.04906"
+  },
+  {
+    "id": 39,
+    "authors": "Fabian Mentzer et al.",
+    "title": "Finite Scalar Quantization: VQ-VAE Made Simple",
+    "source": "arXiv 2309.15505 · 2023",
+    "url": "https://arxiv.org/abs/2309.15505"
+  },
+  {
+    "id": 40,
+    "authors": "Christopher Fifty et al.",
+    "title": "Restructuring Vector Quantization with the Rotation Trick",
+    "source": "arXiv 2410.06424 · 2024",
+    "url": "https://arxiv.org/abs/2410.06424"
+  },
+  {
+    "id": 41,
+    "authors": "Yushan Liu et al.",
+    "title": "OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation",
+    "source": "arXiv 2605.06481 · 2026",
+    "url": "https://arxiv.org/abs/2605.06481"
+  },
+  {
+    "id": 42,
+    "authors": "Heejeong Nam et al.",
+    "title": "Causal-JEPA: Learning World Models through Object-Level Latent Masking",
+    "source": "arXiv 2602.11389 · 2026",
+    "url": "https://arxiv.org/abs/2602.11389"
+  },
+  {
+    "id": 43,
+    "authors": "Kaipeng Fang et al.",
+    "title": "Data-Free Continual Learning for World Action Model with Rectified Generative Replay",
+    "source": "arXiv 2610.18038 · 2026",
+    "url": "https://arxiv.org/abs/2610.18038"
+  },
+  {
+    "id": 44,
+    "authors": "Vishal Thengane et al.",
+    "title": "What Do Continual World Action Models Actually Forget?",
+    "source": "arXiv 2612.13298 · 2026",
+    "url": "https://arxiv.org/abs/2612.13298"
+  }
+]

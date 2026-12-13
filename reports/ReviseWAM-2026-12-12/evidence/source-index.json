@@ -1,0 +1,869 @@
+{
+  "revision": "87b841c6b1b996ee8610c92bac121f1b1ea9427f",
+  "project": "ReviseWAM",
+  "input_pdf": {
+    "name": "RelayWAM Novelty and Method Innovation.pdf",
+    "sha256": "96753ea269831ebd273d31b9b6d5bb59a46a054c7363a2480be387725fdc2965",
+    "pages": 27
+  },
+  "image_sources": {
+    "wrist.png": "outputs/breakaway-hold-repair-v3/prepickup/trials/3d04964cdbc71c486025/arrival-wrist.png",
+    "workspace.png": "outputs/breakaway-hold-repair-v3/prepickup/starts/b9bb026e82fd93e51d4d/start-workspace.png",
+    "oi.png": "outputs/breakaway-hold-repair-v3/prepickup/starts/b9bb026e82fd93e51d4d/prepickup-nest-crop.png",
+    "io.png": "outputs/breakaway-hold-repair-v3/prepickup/starts/e8d76e9baf81cfc5a3b1/prepickup-nest-crop.png",
+    "perch.png": "outputs/breakaway-hold-repair-v3-replay/replay-vs-archive.png"
+  },
+  "note": "Selected local sources by path relative to the checkout. Related helper files included to identify the pipeline. Frozen run receipts provide full trial-level lineage.",
+  "files": {
+    "README.md": {
+      "section": "context",
+      "bytes": 18172,
+      "sha256": "a357fea3814695fc8dc2e6ce98ec321e2d5148b55ed1eeea1e7d9a1bc2abe744"
+    },
+    "DEVELOPMENT.md": {
+      "section": "context",
+      "bytes": 17406,
+      "sha256": "a47495c32de885d8afc6ce24c4aa3d4f871762e944607ebd2a05a188b14a48f1"
+    },
+    "docs/architecture-review/DESIGN.md": {
+      "section": "context",
+      "bytes": 12201,
+      "sha256": "eb1809d6b274a897a7dc63dfc634cffbd66ac509cf50e279dd23045f3eed6c4d"
+    },
+    "docs/consequence-discovery.md": {
+      "section": "context",
+      "bytes": 32006,
+      "sha256": "47373ef703150c9fd73ed6da7f5b13208dac6390bf1bde4eb1b44b1e651455ef"
+    },
+    "docs/world-model-research-plan.md": {
+      "section": "context",
+      "bytes": 12765,
+      "sha256": "0ba3214d1e5c39b0b8123e7678f01b570d55f2d125ca49d44fdc93d164c95044"
+    },
+    "handoff/README.md": {
+      "section": "context",
+      "bytes": 4029,
+      "sha256": "679fcc1563ed1368707a620a5837144791f1a91d495aa95a144a80a832f36ef4"
+    },
+    "handoff/replay_choices.py": {
+      "section": "context",
+      "bytes": 1332,
+      "sha256": "c2697e6a96c529e6b3011fcec4056ab219ece2268ae6e3c67eb8d9994ce6d3d6"
+    },
+    "handoff/requirements-offline.txt": {
+      "section": "context",
+      "bytes": 91,
+      "sha256": "342130f27de02bacf941032610740829736527574e8f2b44ae119dcc256c9cde"
+    },
+    "plans/fixture-guide-reversal.md": {
+      "section": "context",
+      "bytes": 18271,
+      "sha256": "fecd045ff857295e15db1a7c91fc3683bcc52e0b49d8fc4cade3fa59f170d0cb"
+    },
+    "plans/known-geometry-vq-repair.md": {
+      "section": "context",
+      "bytes": 11150,
+      "sha256": "0d59d77aa905409bbbbcd921976a82afc693e69e2711b84f38eaf1f8b7584ac7"
+    },
+    "outputs/grasp_grounded_round5/README.md": {
+      "section": "context",
+      "bytes": 6369,
+      "sha256": "06af9b0737c8e804d2fc48a1489fca9dc589f47dbcc15ab65bcf3d7e3bfd70a7"
+    },
+    "sim/rack_scene.py": {
+      "section": "S1",
+      "bytes": 8337,
+      "sha256": "8abce256b0a0b2d97069ee47d6c42524db21374a3853c69aa8ec0ab9dd429943"
+    },
+    "sim/wrist_mount.py": {
+      "section": "S1",
+      "bytes": 766,
+      "sha256": "cb2ec1c62c3c85e9024875b9c66eb93bbcd12b6d0dc923456f3670356ca9a34f"
+    },
+    "sim/workspace_mount.py": {
+      "section": "S1",
+      "bytes": 347,
+      "sha256": "f423b8f99c0308b27fe9fa1317e43e45e2555104919918fe5d99a431b450281c"
+    },
+    "outputs/full-pool-collection-v2/collect.py": {
+      "section": "S2",
+      "bytes": 17165,
+      "sha256": "651b9ff8b988cf22b5484a0cd5538d98702961d999ce7c6a8e0aab29918d1433"
+    },
+    "outputs/full-pool-collection-v2/review.py": {
+      "section": "S2",
+      "bytes": 3503,
+      "sha256": "0f6d928ad87cfb65cf0072897f1269f2211994137b81b7cb94e671f958e3495c"
+    },
+    "outputs/full-pool-collection-v2/adjustable.py": {
+      "section": "S2",
+      "bytes": 2905,
+      "sha256": "127b14a2c77f2264cf80d92f3ff5461b1efc332147fb4abb02c8670f503da9b9"
+    },
+    "outputs/breakaway-hold-repair-v3/splits.json": {
+      "section": "S2",
+      "bytes": 9145,
+      "sha256": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    },
+    "outputs/breakaway-hold-repair-v3/models/pool-a-membership.json": {
+      "section": "S2",
+      "bytes": 5604,
+      "sha256": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb"
+    },
+    "outputs/pool-a-v1/manifest.json": {
+      "section": "S2",
+      "bytes": 5816,
+      "sha256": "462a16ef1d8abe31907494669bb45fc08f842ffa4ec4f47fe77608125066816c"
+    },
+    "outputs/pool-a-v1/groups.json": {
+      "section": "S2",
+      "bytes": 8856,
+      "sha256": "9f288608ae1f8e0f087fb1ad33c0b7d116efeba9f4e6c2a54956e4e22b36257d"
+    },
+    "outputs/pool-a-v1/verification.json": {
+      "section": "S2",
+      "bytes": 15088,
+      "sha256": "295edd0fe7e1bd36725a2252b9c26ca2c1ec3a821212b1140df239ebc617cf59"
+    },
+    "outputs/pool-a-v1/data.sha256": {
+      "section": "S2",
+      "bytes": 248400,
+      "sha256": "7813dc525ccc644763b7e9d1ee833a1db31af0a776c640214d0eef90d4ec9730"
+    },
+    "outputs/pool-a-v1/manifest.sha256": {
+      "section": "S2",
+      "bytes": 240,
+      "sha256": "d8c5e4c541632f87dbd205961704a8671a2539e98b36a98f7311986bb8f8eb33"
+    },
+    "outputs/pool-b-fixture-a-v1/manifest.json": {
+      "section": "S2",
+      "bytes": 5942,
+      "sha256": "4d285c0b53009f715cadeee72709000c7b96ec731dd5c84dfeb8bcc36d586d58"
+    },
+    "outputs/pool-b-fixture-a-v1/groups.json": {
+      "section": "S2",
+      "bytes": 5916,
+      "sha256": "5a5e97e68de97f5da01530f35460918be20433b8504c812da75ef4f9a47a5eba"
+    },
+    "outputs/pool-b-fixture-a-v1/verification.json": {
+      "section": "S2",
+      "bytes": 7553,
+      "sha256": "32b00b38e64c2d0df15c8c7067b81f0358183db8aa3c7c1e95cb88be41344dd5"
+    },
+    "outputs/pool-b-fixture-a-v1/data.sha256": {
+      "section": "S2",
+      "bytes": 163008,
+      "sha256": "9401426beb5226ca6fcdd71d3b5443454058a37bb839c4795220406c5dea19eb"
+    },
+    "outputs/pool-b-fixture-a-v1/manifest.sha256": {
+      "section": "S2",
+      "bytes": 240,
+      "sha256": "b7413ec158440aeecb47cdc10cfac4f5330c7e94c34e393b9ae18e697e1b44fb"
+    },
+    "training/world_model/__init__.py": {
+      "section": "S2-S5",
+      "bytes": 1300,
+      "sha256": "f3d499a86212b96ddfe8bf9646b1b6c6f4fb6778aad763d5aec5800c18ad8acd"
+    },
+    "training/world_model/baselines.py": {
+      "section": "S2-S5",
+      "bytes": 18594,
+      "sha256": "0b490dd4118be027ca0f0ed33cfc88b13572e236cfd0e9cd62d2bec8702b6948"
+    },
+    "training/world_model/dataset.py": {
+      "section": "S2-S5",
+      "bytes": 16885,
+      "sha256": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18"
+    },
+    "training/world_model/eval_transfer.py": {
+      "section": "S2-S5",
+      "bytes": 20282,
+      "sha256": "08f055b2a3950def4abd2e2ee443bb3760ea3598df97a40ccc8e83b39c1551ce"
+    },
+    "training/world_model/metrics.py": {
+      "section": "S2-S5",
+      "bytes": 4046,
+      "sha256": "9db3ae78d87129000abc639ef1f4ac2acbb970cdf1b00b561b589c7cc318a79d"
+    },
+    "training/world_model/models.py": {
+      "section": "S2-S5",
+      "bytes": 14168,
+      "sha256": "3de3d3c2331d5bfa7ed38d3c4fb2a9bd593dfadcbdd116a254f4cd0a2db08f50"
+    },
+    "training/world_model/train.py": {
+      "section": "S2-S5",
+      "bytes": 32878,
+      "sha256": "52edaa8ab60e940e7b86ddeecfb3a514006c91b82def0156d200935af9c2e585"
+    },
+    "outputs/wm-full-v1/train_summary.json": {
+      "section": "S3",
+      "bytes": 18808,
+      "sha256": "b56affbd6e71035bff933d72bb79521bf28f557d93ade8724ee18f7822c0f2dd"
+    },
+    "outputs/wm-full-v1/checkpoint_verification.json": {
+      "section": "S3",
+      "bytes": 1434,
+      "sha256": "6c4e1a8f92da8d6d0f42532dac6c6f43a2306697037ba308faa57db4a741adca"
+    },
+    "outputs/wm-full-v1/split_verification.json": {
+      "section": "S3",
+      "bytes": 1041,
+      "sha256": "00db930a4e6b05332b8ecb0adde2b4b34c59c65601ba249b40b79072134ba86d"
+    },
+    "outputs/wm-full-v1/run_training.py": {
+      "section": "S3",
+      "bytes": 911,
+      "sha256": "e07751381745d13c24584e6dd14786235a9ce5a477b586491e9fb6d02e487404"
+    },
+    "training/rack_skills.py": {
+      "section": "S6",
+      "bytes": 16974,
+      "sha256": "af0972585d46c4eb6afd97d977aa4719b56cff85e6cef0f481593d50f56a359e"
+    },
+    "outputs/mini-pilot-v2/breakaway.py": {
+      "section": "S6",
+      "bytes": 2230,
+      "sha256": "8adf2637ec84c885d51429ef7976e2b026213333447cb13f6a14373c0e9446ee"
+    },
+    "outputs/mini-pilot-v2/held_offset.py": {
+      "section": "S6",
+      "bytes": 1347,
+      "sha256": "17aa7e0fb50079864789e125764ae8f2f20cded24d53ca50e46f62b7be41e6af"
+    },
+    "training/fixture_seat_evaluation/__init__.py": {
+      "section": "S6",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/fixture_seat_evaluation/audit.py": {
+      "section": "S6",
+      "bytes": 6790,
+      "sha256": "b527fa4f73a1eac812d560c48fa0d3547443b02cea0d4389229b4291f276a2e0"
+    },
+    "training/fixture_seat_evaluation/terminal.py": {
+      "section": "S6",
+      "bytes": 3079,
+      "sha256": "1f54423116fbd82767571483bc105aa0fd825555f7e161fc1eabcbd9f8973b12"
+    },
+    "training/fixture_seat_evaluation/test_terminal.py": {
+      "section": "S6",
+      "bytes": 1691,
+      "sha256": "d9c5c4a77e4d3795bbd1bc726c8288073e4982b702a3d519f24ec627d2c691e8"
+    },
+    "training/guide_reversal/__init__.py": {
+      "section": "S7",
+      "bytes": 43,
+      "sha256": "7356f9131d89b093a7d4b3c54f8f701d3e4bab2deabca52bf51ebed204d7634c"
+    },
+    "training/guide_reversal/adapter.py": {
+      "section": "S7",
+      "bytes": 1323,
+      "sha256": "00d66da5021c915923d7affa9bb83f55fed5d525ea7bc7af4db0d7e1346d66b6"
+    },
+    "training/guide_reversal/collector.py": {
+      "section": "S7",
+      "bytes": 14239,
+      "sha256": "2ab2c08a96a46631d18ee9aef73c5bcedd2fae30800360d578e9b6a40ede359f"
+    },
+    "training/guide_reversal/fit.py": {
+      "section": "S7",
+      "bytes": 12516,
+      "sha256": "3f9ea93c0c3e39064bfbf736bfaa31dacd35c53651d09c76120821aab106a77c"
+    },
+    "training/guide_reversal/model_eval.py": {
+      "section": "S7",
+      "bytes": 7730,
+      "sha256": "83f74ad30a00b43b55b6acce8754fe76aad8042e17e17df89594154e327e1181"
+    },
+    "training/guide_reversal/observations.py": {
+      "section": "S7",
+      "bytes": 1354,
+      "sha256": "ab883a8ed937d74ac8772d669e9f819714adc0f60008c6584b117de8527b1717"
+    },
+    "training/guide_reversal/physical.py": {
+      "section": "S7",
+      "bytes": 9219,
+      "sha256": "32f8b9c34e0bbc5379afffd0a771dadd68e3e53d6fd97b7c6d11684aab76052e"
+    },
+    "training/guide_reversal/prepickup.py": {
+      "section": "S7",
+      "bytes": 14056,
+      "sha256": "0e7b5ec16863e4bc0455ca3e4ad6b84fcfa87a19f82bd1ffdc691a8424cbda77"
+    },
+    "training/guide_reversal/prepickup_scene.py": {
+      "section": "S7",
+      "bytes": 11473,
+      "sha256": "29ce3ea54b5eee50e0030289eceb7f8e0dab7d3553512c0af236c06f26e906db"
+    },
+    "training/guide_reversal/protocol.py": {
+      "section": "S7",
+      "bytes": 12431,
+      "sha256": "88271ce43d5101dda42f62a55027f8a475c83b455c140cc88142f28c2086ec4d"
+    },
+    "training/guide_reversal/ranking.py": {
+      "section": "S7",
+      "bytes": 462,
+      "sha256": "ce0a961d2504b24c46ab0c5e422f9d4b272890186e590b3a800a5fede4f25a90"
+    },
+    "training/guide_reversal/report.py": {
+      "section": "S7",
+      "bytes": 13866,
+      "sha256": "1fc6b08859ab8ca1fecca90b16b4d341f1d4c7375cf70969489b9155c0e30c3d"
+    },
+    "training/guide_reversal/review.py": {
+      "section": "S7",
+      "bytes": 7797,
+      "sha256": "88605b292bcbabb931bb061ea81d3f17f1072038e3c0816222dd74a209104f6f"
+    },
+    "training/guide_reversal/run.py": {
+      "section": "S7",
+      "bytes": 1202,
+      "sha256": "b6f7e9e38a72d14b45e52eca60c664be041b721811469fb6299f882c0a381719"
+    },
+    "training/guide_reversal/smoke.py": {
+      "section": "S7",
+      "bytes": 6669,
+      "sha256": "a5e090e38c00eaf7933819275a28537d137711e5f11ef740441cf005f0f0fcba"
+    },
+    "training/guide_reversal/test_protocol.py": {
+      "section": "S7",
+      "bytes": 3414,
+      "sha256": "e46258e47a57f6e249478aea9be75146e835ec07913356babf69a12392bf2c7d"
+    },
+    "training/known_geometry_vq/__init__.py": {
+      "section": "S7",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/known_geometry_vq/collect.py": {
+      "section": "S7",
+      "bytes": 3236,
+      "sha256": "a6518d4c8d07a61654e03d85104687f466349e5b6d9cd0056624ce8e73e3c1be"
+    },
+    "training/known_geometry_vq/fit.py": {
+      "section": "S7",
+      "bytes": 9546,
+      "sha256": "7c28276bccef18833cfbd4b949b92f5784495d59b8add1c4b3a5686454483bd5"
+    },
+    "training/known_geometry_vq/locked.py": {
+      "section": "S7",
+      "bytes": 6354,
+      "sha256": "c1561ac5d61b1432fc636c2c47f8ec56c5bd271449b2f65d9f5a96f3f37fe02e"
+    },
+    "training/known_geometry_vq/pickup.py": {
+      "section": "S7",
+      "bytes": 15286,
+      "sha256": "5098a6984d8ab0a521b11ff07107062363f4aaecb5d23d1b67b29bfe56780fe4"
+    },
+    "training/known_geometry_vq/pickup_review.py": {
+      "section": "S7",
+      "bytes": 975,
+      "sha256": "f375e76527cf41f71963c1be94596bdee6c49df8cd6b00b1c869ec24af7c9004"
+    },
+    "training/known_geometry_vq/protocol.py": {
+      "section": "S7",
+      "bytes": 12747,
+      "sha256": "dca4169ca1b9717947f8ee3f85a58132251eef30a61652a745caacc252cdfd5c"
+    },
+    "training/known_geometry_vq/report.py": {
+      "section": "S7",
+      "bytes": 13144,
+      "sha256": "55c72ad781cd2ec3bdc886a67376c9ff57605571b9543cfdf91aeb03fa379484"
+    },
+    "training/known_geometry_vq/review.py": {
+      "section": "S7",
+      "bytes": 2968,
+      "sha256": "b5853db64ef5814d2d30d89113635e7535215df3f38a1a07c50f6bb988f4bae8"
+    },
+    "training/known_geometry_vq/test_protocol.py": {
+      "section": "S7",
+      "bytes": 2104,
+      "sha256": "00b2493ed46b5837d49dbbf66c391585ca0c97229893b2a10a3cbcbc1ae57f22"
+    },
+    "training/breakaway_hold_repair/__init__.py": {
+      "section": "S10",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/breakaway_hold_repair/collect.py": {
+      "section": "S10",
+      "bytes": 3036,
+      "sha256": "b16f9a9c1e2c988b8976387d25426caf73e60c039bf1d104eaf5a0234be1c9ef"
+    },
+    "training/breakaway_hold_repair/common.py": {
+      "section": "S10",
+      "bytes": 1250,
+      "sha256": "7f601ace048176aad5ca2ef67650a00a9c1d28e68f0b4cecd2e1c6174d217fbf"
+    },
+    "training/breakaway_hold_repair/diagnose.py": {
+      "section": "S10",
+      "bytes": 15267,
+      "sha256": "ed97ca42eb03da0777b7fbe7c430ebd93c6195ad222d48f393e9cd6ef4f715ea"
+    },
+    "training/breakaway_hold_repair/protocol.py": {
+      "section": "S10",
+      "bytes": 8810,
+      "sha256": "ae263d2a9bc9c47202f7aef15f2f8a8f51d17bd5bddcbdab12a762b43fa4ad92"
+    },
+    "training/breakaway_hold_repair/report.py": {
+      "section": "S10",
+      "bytes": 4684,
+      "sha256": "91c0d6d25973f502a9c7cdb946fc88025595f88d124d72443cce69b0eb611c84"
+    },
+    "training/breakaway_hold_repair/smoke.py": {
+      "section": "S10",
+      "bytes": 3462,
+      "sha256": "a79a2679b418dbadb559c840d8e149948727a040a5a88a1986acb8d792bd491d"
+    },
+    "training/breakaway_hold_repair/test_protocol.py": {
+      "section": "S10",
+      "bytes": 1357,
+      "sha256": "9dc1f565594e26d29cbead5fda5c4f622522f4e3695f66d27ed97d36db742ff9"
+    },
+    "training/breakaway_hold_repair_v2/__init__.py": {
+      "section": "S4-S5, S10",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/breakaway_hold_repair_v2/arrival_depth.py": {
+      "section": "S4-S5, S10",
+      "bytes": 1931,
+      "sha256": "ea5bd497e2d07bc5b08fa3751991f6942aeca8682d004d2fccd19034b564ff73"
+    },
+    "training/breakaway_hold_repair_v2/collect.py": {
+      "section": "S4-S5, S10",
+      "bytes": 2906,
+      "sha256": "aae73ae9bc4098a271c4403fa2c7a745ea7687f0f027d49228b4f64429a0f314"
+    },
+    "training/breakaway_hold_repair_v2/common.py": {
+      "section": "S4-S5, S10",
+      "bytes": 599,
+      "sha256": "863e3df812405b3eba3be4ccd12b5ccac4fed276353eca83aaa742a00bf25117"
+    },
+    "training/breakaway_hold_repair_v2/fit_adapter.py": {
+      "section": "S4-S5, S10",
+      "bytes": 8129,
+      "sha256": "49a6c39ff78845177a49f7933438d41eda2e631949f6d9258e7eb32c4effe995"
+    },
+    "training/breakaway_hold_repair_v2/fit_downstream.py": {
+      "section": "S4-S5, S10",
+      "bytes": 11877,
+      "sha256": "02592105216457ce79a2f4a652990d9c98db13501282ecba84b23a000f0bd760"
+    },
+    "training/breakaway_hold_repair_v2/pickup.py": {
+      "section": "S4-S5, S10",
+      "bytes": 5086,
+      "sha256": "1c697ef483e3ffd9fc9e235a9e980e6c3a1e621ec8a366810d8b6a2daa888934"
+    },
+    "training/breakaway_hold_repair_v2/pickup_policy.py": {
+      "section": "S4-S5, S10",
+      "bytes": 6831,
+      "sha256": "f272f003ad14b75140b04e6de1bea378c175d07d05bb4fcd55a830464fe8cdb8"
+    },
+    "training/breakaway_hold_repair_v2/pickup_review.py": {
+      "section": "S4-S5, S10",
+      "bytes": 10334,
+      "sha256": "0a624af082a1e4a37ebd3474e7256c199636d2a8008d4295c17829e907f8f3eb"
+    },
+    "training/breakaway_hold_repair_v2/protocol.py": {
+      "section": "S4-S5, S10",
+      "bytes": 7076,
+      "sha256": "2cd4344a37acaf339109540db6ca9931f6de3da04e34497ef065723938c7127b"
+    },
+    "training/breakaway_hold_repair_v2/report.py": {
+      "section": "S4-S5, S10",
+      "bytes": 13908,
+      "sha256": "3a6267aff427fee623f428e90df248756fb21d32f85df33e31f2c7d853e28294"
+    },
+    "training/breakaway_hold_repair_v2/review.py": {
+      "section": "S4-S5, S10",
+      "bytes": 5138,
+      "sha256": "5e5ddc5805e24346e07bc3950e39e2667269eb78b9266b0c7b9dd9df23f65bd8"
+    },
+    "training/breakaway_hold_repair_v2/test_protocol.py": {
+      "section": "S4-S5, S10",
+      "bytes": 5912,
+      "sha256": "826bfcaf63377c203839175bee586783abaf95807bb7e8f3c9a0bbea66f623f6"
+    },
+    "training/breakaway_hold_repair_v3/__init__.py": {
+      "section": "S4-S5, S10",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/breakaway_hold_repair_v3/collect.py": {
+      "section": "S4-S5, S10",
+      "bytes": 9510,
+      "sha256": "9c16569144380c110bfb490cf094bcace4f93e0130718a70d85438e49ef86216"
+    },
+    "training/breakaway_hold_repair_v3/common.py": {
+      "section": "S4-S5, S10",
+      "bytes": 559,
+      "sha256": "b263e23a0e8a75be845e98c2f9e723c08c135b0c328ba6b8b22d23a4d78b6aeb"
+    },
+    "training/breakaway_hold_repair_v3/fit_adapter.py": {
+      "section": "S4-S5, S10",
+      "bytes": 6240,
+      "sha256": "48c7e4e9fa518e3c362d2fd50211dcbe5e689398f4b21ca5dcf1b4471c5a7360"
+    },
+    "training/breakaway_hold_repair_v3/fit_downstream.py": {
+      "section": "S4-S5, S10",
+      "bytes": 11624,
+      "sha256": "4a4241ab14447bdb8e6c10412b4aafee5120021f9488478a23cf0b59153bbfb1"
+    },
+    "training/breakaway_hold_repair_v3/pickup.py": {
+      "section": "S4-S5, S10",
+      "bytes": 5086,
+      "sha256": "9de69334d6c9337c7c233ae22d1ad47d5caea6d0b0b3271f0640628cf27ef8d2"
+    },
+    "training/breakaway_hold_repair_v3/pickup_policy.py": {
+      "section": "S4-S5, S10",
+      "bytes": 7463,
+      "sha256": "d132f7e5cd47221c4a812361146f1ff5bdf0a6a9cbaa3f94255a39f9e14d1a5f"
+    },
+    "training/breakaway_hold_repair_v3/pickup_review.py": {
+      "section": "S4-S5, S10",
+      "bytes": 10575,
+      "sha256": "cf8a0ce3bd7eedc4a6d5ee9cbdb60ae2d075c38c98c281c4f5992b1ca0004be4"
+    },
+    "training/breakaway_hold_repair_v3/protocol.py": {
+      "section": "S4-S5, S10",
+      "bytes": 10216,
+      "sha256": "24ab8f47a69201f0a2299ee55a68a2b50c6f4109eaf99cfde38c8d8ba00faa3a"
+    },
+    "training/breakaway_hold_repair_v3/report.py": {
+      "section": "S4-S5, S10",
+      "bytes": 13104,
+      "sha256": "acdc418dbc6438bfcc88fd0c8cd965d886898c6aa25d1590489e454b21a7b593"
+    },
+    "training/breakaway_hold_repair_v3/review.py": {
+      "section": "S4-S5, S10",
+      "bytes": 5154,
+      "sha256": "ed418a3c95a936781ddcddc3fb62c5834d08851e5f2226a5826cdd4777aee730"
+    },
+    "training/breakaway_hold_repair_v3/smoke.py": {
+      "section": "S4-S5, S10",
+      "bytes": 4535,
+      "sha256": "58149f31f5de9b3b60fba9186b179d660f3b19da7577b87b11d4a5347f5c692e"
+    },
+    "training/breakaway_hold_repair_v3/test_protocol.py": {
+      "section": "S4-S5, S10",
+      "bytes": 7743,
+      "sha256": "7f62051654a057fceef80765b5c9b507741faa152b8a81cf8075c7807267ef64"
+    },
+    "training/fixture_b_zeroshot/__init__.py": {
+      "section": "S1, S9, S11",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/fixture_b_zeroshot/common.py": {
+      "section": "S1, S9, S11",
+      "bytes": 3969,
+      "sha256": "f1956bb0a37f97d40b2d41a194608a6d9e2b14cb799859eab3ec8f158244d92e"
+    },
+    "training/fixture_b_zeroshot/decide.py": {
+      "section": "S1, S9, S11",
+      "bytes": 3030,
+      "sha256": "b6198fb070d1fd41af4a9c4e4438d47c6d571232cabee2d041684d2ae5ef7641"
+    },
+    "training/fixture_b_zeroshot/diagnose_archived.py": {
+      "section": "S1, S9, S11",
+      "bytes": 13233,
+      "sha256": "d89e9bcbc1df1173ac70ff2a2863e13ddc8cd5dd99251a364b2b9e7101d9e8bf"
+    },
+    "training/fixture_b_zeroshot/protocol.py": {
+      "section": "S1, S9, S11",
+      "bytes": 6113,
+      "sha256": "8d38d999817c27ffec8062a6fa92d5567dd5177449b41668a81fe5dbb0444ad4"
+    },
+    "training/fixture_b_zeroshot/report.py": {
+      "section": "S1, S9, S11",
+      "bytes": 8472,
+      "sha256": "d0c5a1770b04f1a6e093f5a553de20a42c5934a66b31877945addcec7f72f2ba"
+    },
+    "training/fixture_b_zeroshot/run.py": {
+      "section": "S1, S9, S11",
+      "bytes": 3599,
+      "sha256": "5a334b920b51fdc746fd0ec79ab5d3899a4a8d54854ba81e93b11efe4657a473"
+    },
+    "training/fixture_b_zeroshot/scene_runner.py": {
+      "section": "S1, S9, S11",
+      "bytes": 16419,
+      "sha256": "18277b65040b90b5fff2a8912e4e64469c36db1e98ff6f76a57ba5fe01c7bf18"
+    },
+    "training/fixture_b_zeroshot/score.py": {
+      "section": "S1, S9, S11",
+      "bytes": 12157,
+      "sha256": "4827a3f7d5f8573dffc5a22d1f0b45634f915d2cf8037e3af003e4c1da698297"
+    },
+    "training/fixture_b_zeroshot/test_protocol.py": {
+      "section": "S1, S9, S11",
+      "bytes": 3958,
+      "sha256": "b67e86c085c06e3e74d9cdd60074b06fb94c2d96560aaa9db0c377349b16914d"
+    },
+    "training/fixture_c_milestone2/__init__.py": {
+      "section": "S11",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "training/fixture_c_milestone2/decision.py": {
+      "section": "S11",
+      "bytes": 2601,
+      "sha256": "f63cb5423321ee41fe8743ecc29f4673f15b19f92290ca956552ba80c5bb434d"
+    },
+    "training/fixture_c_milestone2/protocol.py": {
+      "section": "S11",
+      "bytes": 8141,
+      "sha256": "376e6bd7445792c1fe9c6b63b569592c0771f00b430d8b334d18a05c2e8cc95d"
+    },
+    "training/fixture_c_milestone2/run.py": {
+      "section": "S11",
+      "bytes": 2241,
+      "sha256": "86e5834148e0dde7ae0ec0e01ba830e35dadf6d9b194b75638d438ab60cbc25b"
+    },
+    "training/fixture_c_milestone2/scene_runner.py": {
+      "section": "S11",
+      "bytes": 16175,
+      "sha256": "0df798b1d635270d11ff968dfe55c931937e3c8b3592638cf38dc479776cde42"
+    },
+    "training/fixture_c_milestone2/score.py": {
+      "section": "S11",
+      "bytes": 12592,
+      "sha256": "7d14a6bdd8f76d4d8765f9261c35ba0371f944b5301741a216e50e5cb5317cde"
+    },
+    "outputs/breakaway-hold-repair-v3-replay/TROUBLESHOOTING.md": {
+      "section": "S8",
+      "bytes": 5330,
+      "sha256": "90956437ee046d3317aaa67e3cfae9629d1c53690596db3207b2f20c832716e4"
+    },
+    "outputs/fixture-a-terminal-gt-audit/summary.json": {
+      "section": "S8",
+      "bytes": 37631,
+      "sha256": "3deac19e27e8d2bd7297e127692d2d0d4bf9a148f958f5cc709ae9af28ae84ed"
+    },
+    "outputs/fixture-a-terminal-gt-audit/REPORT.md": {
+      "section": "S8",
+      "bytes": 3301,
+      "sha256": "1673142d9eb49334dac517a4f8e07e5b8725cfcbe4094fd4ca3e4f0376bbea38"
+    },
+    "outputs/breakaway-hold-repair-v3-replay/replay-vs-archive.png": {
+      "section": "S1, S7, S8",
+      "bytes": 244529,
+      "sha256": "2219e6d87356878d30c3146a76e9b5dcadf5c010b89e2ec440f5edcd3c8d893b"
+    },
+    "outputs/sealed-transfer-v1/REPORT.md": {
+      "section": "S9",
+      "bytes": 5467,
+      "sha256": "e49e4309954e5884b53335d595fe26407d2fdcadde5b8749e378563bf75614a9"
+    },
+    "outputs/fixture-b-zeroshot-v1/diagnosis/archived_bc.json": {
+      "section": "S9",
+      "bytes": 371698,
+      "sha256": "6e577c02dee2e9e232019f33594e7ba807fb30427b12b122a926f32bdd9917af"
+    },
+    "outputs/guide-reversal-v1/results/REPORT.md": {
+      "section": "S7",
+      "bytes": 8919,
+      "sha256": "09a4dffe0c29291c923b10bf952f4c903d8b008ac8a666174df8347958dec512"
+    },
+    "outputs/known-geometry-vq-v1/results/REPORT.md": {
+      "section": "S7",
+      "bytes": 7172,
+      "sha256": "49373a556749bab97e592789cb5cf0fa92ff1f102affa936eb8340105bc6bff3"
+    },
+    "outputs/known-geometry-vq-v1/precommit.json": {
+      "section": "S7",
+      "bytes": 11072,
+      "sha256": "65fb0a71a3da2e466e317c8de81bc6050dcb6826de11f265c2f40d6b12136a7b"
+    },
+    "outputs/known-geometry-vq-v1/results/prepickup.json": {
+      "section": "S7",
+      "bytes": 108834,
+      "sha256": "5ea9900b7b6a04a4d63d4331bffd47c96222a10de4ee797a4350d89b08f0f03d"
+    },
+    "outputs/breakaway-hold-repair-v1/results/REPORT.md": {
+      "section": "S10",
+      "bytes": 2123,
+      "sha256": "d8f8cd0c4aa52b282c767fb61dc5e7e92d4c14dd39f4be125b7a9541440bc8df"
+    },
+    "outputs/breakaway-hold-repair-v1/results/verification.json": {
+      "section": "S10",
+      "bytes": 2018,
+      "sha256": "49c5e9d5883316209656255590b02fccd2e412c4337929bf05aeb603b8ebebc8"
+    },
+    "outputs/breakaway-hold-repair-v2/results/REPORT.md": {
+      "section": "S10",
+      "bytes": 20373,
+      "sha256": "e127148d64934f4d14f3ac683c9426182a2545ddc1d10c07e4417e241d5c276e"
+    },
+    "outputs/breakaway-hold-repair-v2/precommit.json": {
+      "section": "S10",
+      "bytes": 9457,
+      "sha256": "fc6ab6fe43cb12e7d8c4703c83936d4ac1278c7c3fd1b44d05262cc2dc799430"
+    },
+    "outputs/breakaway-hold-repair-v2/results/verification.json": {
+      "section": "S10",
+      "bytes": 2576,
+      "sha256": "bc3b1eb872269d349c588f689cdb1626681634ca1eb83fdda22c32b390792735"
+    },
+    "outputs/breakaway-hold-repair-v2/results/prepickup.json": {
+      "section": "S10",
+      "bytes": 501426,
+      "sha256": "fed37752fe5c0fbb01cbaeaa98199b68af45254d9ab6c1a5740e4f3cb916240c"
+    },
+    "outputs/breakaway-hold-repair-v2/results/adapter-val.json": {
+      "section": "S10",
+      "bytes": 133535,
+      "sha256": "3c7e9f24fa1a5fe436c946472c6f08cbc465d3e12e245e2c900720e13a2c045c"
+    },
+    "outputs/breakaway-hold-repair-v2/results/dev-downstream.json": {
+      "section": "S10",
+      "bytes": 227694,
+      "sha256": "39da8fa9b52122d85fdfb7bc3805edf7929e5dc21491f67dfb92742c25387043"
+    },
+    "outputs/breakaway-hold-repair-v2/models/adapter-seal.json": {
+      "section": "S10",
+      "bytes": 997,
+      "sha256": "d09bffe8ff2b2f0d3f15522ee935c34cfcad03e06ff9b98b13f4c895500a698a"
+    },
+    "outputs/breakaway-hold-repair-v2/models/downstream-seal.json": {
+      "section": "S10",
+      "bytes": 2377,
+      "sha256": "f790b695f1af24ea02aa91d0862626091b014b429a69237277df021651175af0"
+    },
+    "outputs/breakaway-hold-repair-v3/results/REPORT.md": {
+      "section": "S10",
+      "bytes": 24177,
+      "sha256": "120ea6a21e23fae4a026a1dda0153c9c9a58b409f857dc42a674f7c2711708f8"
+    },
+    "outputs/breakaway-hold-repair-v3/precommit.json": {
+      "section": "S10",
+      "bytes": 10442,
+      "sha256": "de8cf5783095a30058e0de4b5fc67820f3e65dfc9f977821758b1dd307357af4"
+    },
+    "outputs/breakaway-hold-repair-v3/results/verification.json": {
+      "section": "S10",
+      "bytes": 2547,
+      "sha256": "2dd6f4dec6913af169369782b21d0e9e9a28c3b52f6934a16cbe45296b528829"
+    },
+    "outputs/breakaway-hold-repair-v3/results/prepickup.json": {
+      "section": "S10",
+      "bytes": 618316,
+      "sha256": "f8b691d99e112303a73796c6b168b3331cdf481d794a256222d476e5fb28c834"
+    },
+    "outputs/breakaway-hold-repair-v3/results/adapter-val.json": {
+      "section": "S10",
+      "bytes": 140727,
+      "sha256": "2abe08f1dd8ba4f193fcd134961b65b3bc1a2458dcd2a3bac172d37d9c5583dd"
+    },
+    "outputs/breakaway-hold-repair-v3/results/dev-downstream.json": {
+      "section": "S10",
+      "bytes": 88209,
+      "sha256": "d3343b3df9e790c25b72dd8f2f3d433e4a46ff65b4b6a0e1051b73160cfaa987"
+    },
+    "outputs/breakaway-hold-repair-v3/models/adapter-seal.json": {
+      "section": "S10",
+      "bytes": 1130,
+      "sha256": "c9a20eb185a928003cf45516241b3d85fce7ef0d237f3f931e4751f4662a5a58"
+    },
+    "outputs/breakaway-hold-repair-v3/models/downstream-seal.json": {
+      "section": "S10",
+      "bytes": 2413,
+      "sha256": "1d747468846e0c11e2f05b37f00cc87d6d25f998725b8eaf8f7381201318e7c1"
+    },
+    "outputs/fixture-b-zeroshot-v1/results/REPORT.md": {
+      "section": "S11",
+      "bytes": 9296,
+      "sha256": "208c74c01f4c53f14976bbd60bec3909308fe46fc2859e7e667a9b7402476289"
+    },
+    "outputs/fixture-b-zeroshot-v1/precommit.json": {
+      "section": "S11",
+      "bytes": 11974,
+      "sha256": "32365f4eb4b76ca91b575f2764e21c64c3340a6233b737b7d1242fa94acee9a5"
+    },
+    "outputs/fixture-b-zeroshot-v1/results/fixture_b.json": {
+      "section": "S11",
+      "bytes": 805100,
+      "sha256": "5b0ee8a1d72d218233bbf25032fcfa928a1759c258a4ddf7a5e888b537075d44"
+    },
+    "outputs/fixture-c-milestone2-v1/results/REPORT.md": {
+      "section": "S11",
+      "bytes": 4531,
+      "sha256": "d8c9243fc0b7996a7d16c94f5f050ee80d8427fc54d3689402d64da3d760eb28"
+    },
+    "outputs/fixture-c-milestone2-v1/precommit.json": {
+      "section": "S11",
+      "bytes": 16786,
+      "sha256": "30b623c11e7712965dd5adc36c8fb30f783c366b0ec2e29ba9e067414c853365"
+    },
+    "outputs/fixture-c-milestone2-v1/results/fixture_c.json": {
+      "section": "S11",
+      "bytes": 426538,
+      "sha256": "f810a27b1d10525d0c5c2af40d4b6a0a6b6aba7f5bd117efb707739c58daa52b"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/manifest.json": {
+      "section": "S7",
+      "bytes": 14144,
+      "sha256": "e90456f6d681a40e2476972e6f06b988d50c790d63b2062c2712726f17a936af"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/decisions.json": {
+      "section": "S7",
+      "bytes": 179411,
+      "sha256": "a798013534a3278d348986c030efd7c71a2ede9c40b208f71d6df764ffb63e28"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/decisions.sha256.json": {
+      "section": "S7",
+      "bytes": 3007,
+      "sha256": "6ff208963b03125d903ad331f3696b124eca0470043bcecb49540f9dcb5cea87"
+    },
+    "outputs/fixture-b-zeroshot-v1/manifest.json": {
+      "section": "S11",
+      "bytes": 21772,
+      "sha256": "6c8fee6a33bdd099141c592a016c1dc3961e1aa5a818435b0ecad3c5dbf7914a"
+    },
+    "outputs/fixture-b-zeroshot-v1/decisions.json": {
+      "section": "S11",
+      "bytes": 331019,
+      "sha256": "64f6c7ad183db57d4677fcdfcb998f70a83c248b41230a281a47bf8298260a64"
+    },
+    "outputs/fixture-b-zeroshot-v1/decisions.sha256.json": {
+      "section": "S11",
+      "bytes": 3929,
+      "sha256": "a79e6b361fad38f50d4e6c89ec4b4c2302b7703f677e71e4e2e1167d97ee07f5"
+    },
+    "outputs/fixture-c-milestone2-v1/manifest.json": {
+      "section": "S11",
+      "bytes": 45017,
+      "sha256": "06a9efcccda7d78308b4480a3ec446d7e8f661a4d6352416a97866238b076905"
+    },
+    "outputs/fixture-c-milestone2-v1/decisions.json": {
+      "section": "S11",
+      "bytes": 186155,
+      "sha256": "b279803237a8ce12ea1220d9aff89cb9060e2e884a831f6308ae36277fd7ad73"
+    },
+    "outputs/fixture-c-milestone2-v1/decisions.sha256.json": {
+      "section": "S11",
+      "bytes": 2333,
+      "sha256": "c19bf88cc774b87f08b5a92df6f34d18d26ecca38877cdb902829a32023cea16"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/trials/3d04964cdbc71c486025/arrival-wrist.png": {
+      "section": "S1, S7, S8",
+      "bytes": 556572,
+      "sha256": "48bfa2c34f3173b702f2b3a12e94f5e269faea00cfffe852b23b1340c8d0324d"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/starts/b9bb026e82fd93e51d4d/start-workspace.png": {
+      "section": "S1, S7, S8",
+      "bytes": 431068,
+      "sha256": "0c740ad182ef528adce9a8bde0155e04be956f505b8cb98ee1a468a3d950335b"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/starts/b9bb026e82fd93e51d4d/prepickup-nest-crop.png": {
+      "section": "S1, S7, S8",
+      "bytes": 65856,
+      "sha256": "badd39d5f3be1a8b25cd588ad560dc3d026e80ce6c3ee94e6ac33ad039a78327"
+    },
+    "outputs/breakaway-hold-repair-v3/prepickup/starts/e8d76e9baf81cfc5a3b1/prepickup-nest-crop.png": {
+      "section": "S1, S7, S8",
+      "bytes": 66816,
+      "sha256": "6700303e874db3b81de503a1b94bb2d856ecf857821c724e83834a1bba754b27"
+    }
+  }
+}

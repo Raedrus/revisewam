@@ -1,0 +1,11 @@
+split,n,x,y,within_stop_r
+train,96,pitch_deg,depth_mm,-0.019029288076422228
+train,96,pitch_deg,lift_pitch_deg,0.895602067675739
+train,96,yaw_deg,lift_yaw_deg,0.4240616462189376
+train,96,roll_deg,lift_roll_deg,0.6092942649776425
+train,96,yaw_deg,skew_px,0.5830319947629728
+development,24,pitch_deg,depth_mm,0.6027203010213767
+development,24,pitch_deg,lift_pitch_deg,0.8192498665370086
+development,24,yaw_deg,lift_yaw_deg,0.4702442223929473
+development,24,roll_deg,lift_roll_deg,0.6636615910655805
+development,24,yaw_deg,skew_px,0.41402145451020494

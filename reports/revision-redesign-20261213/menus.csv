@@ -1,0 +1,25 @@
+condition,layout,pickup,repeat,scene,order,complete,traced,-12,12,32
+0,IO,close,0,5fe29a91512a85cd8c79,32 -12 12,1,1,failed,failed,failed
+0,IO,close,1,00d462dbebb05070bd6c,32 -12 12,1,1,failed,seated,seated
+0,IO,close,2,874ef4d5da24dd0f10a8,-12 32 12,1,1,failed,seated,failed
+0,IO,close,3,eeb01de4cf1d8fcee72e,-12 32 12,1,1,failed,failed,seated
+1,OI,free,0,25b2154735fe8b13ddf5,32 12 -12,1,1,seated,failed,failed
+1,OI,free,1,311f006854156689a1ef,-12 32 12,1,1,seated,failed,failed
+1,OI,free,2,3c078b80e649a704f4e2,12 32 -12,1,1,seated,failed,failed
+1,OI,free,3,ce71e287ef69021365d5,12 32 -12,1,1,seated,failed,failed
+2,IO,close,0,3bcfec2c9f677f4c89dc,12 32 -12,1,1,failed,failed,failed
+2,IO,close,1,49c41ca660f8bbbf3926,-12 12 32,1,1,failed,failed,failed
+2,IO,close,2,3ad4b1f79a02a5fbf27e,32 12 -12,1,1,failed,failed,failed
+2,IO,close,3,619697449ea1e4284f19,12 -12 32,1,1,failed,seated,seated
+3,OI,free,0,d11c60ae3751d5a27461,32 -12 12,1,1,seated,failed,failed
+3,OI,free,1,179080137c6b84c83187,32 -12 12,1,1,seated,failed,failed
+3,OI,free,2,60bad9f798e0b8e446d7,-12 12 32,1,1,seated,failed,failed
+3,OI,free,3,f45c90a4e243348cff86,-12 12 32,1,0,seated,failed,failed
+4,IO,free,0,2574bb2924428dd14f86,-12 12 32,1,1,failed,seated,failed
+4,IO,free,1,ae95e5078c37690b6bb1,12 32 -12,1,1,failed,seated,failed
+4,IO,free,2,55676bcf47a82f5ca81b,-12 12 32,1,1,failed,seated,failed
+4,IO,free,3,8ffc62697a32a6ba493d,-12 32 12,0,0,unknown,seated,failed
+5,OI,close,0,01f4bd762d501e233f55,12 -12 32,1,1,failed,seated,failed
+5,OI,close,1,47182f476fa1dcdb67b6,12 32 -12,1,1,failed,seated,failed
+5,OI,close,2,c485515653bb4dfd5f5d,12 -12 32,1,1,failed,seated,failed
+5,OI,close,3,ba7995e6b79e972f3941,32 12 -12,0,0,failed,seated,unknown

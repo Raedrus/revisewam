@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_selective/verify.py", line 144, in <module>
+    main()
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_selective/verify.py", line 138, in main
+    max_static_error_m=max(physical(test),physical(cal)),**independently(test,cal))
+                           ^^^^^^^^^^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_adaptation/splits.py", line 66, in physical
+    parts=read(OUT/"audit/support"/f"{mode}-{sid}.json")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_redesign/common.py", line 17, in read
+    return json.loads(path.read_bytes())
+                      ^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/pathlib.py", line 1050, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/media/rae/Fuwei/TheOneWAM/outputs/revision-adaptation-20261213-v1/evaluation/audit/support/capture-447fc4168edc9a41c520.json'

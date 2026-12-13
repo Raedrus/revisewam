@@ -1,0 +1,9 @@
+{
+  "arrival_inputs": [
+    "wrist RGB",
+    "four pairs of finger readings"
+  ],
+  "exact": true,
+  "seed_start_pairs": 48,
+  "use": "after-pickup diagnostic only"
+}

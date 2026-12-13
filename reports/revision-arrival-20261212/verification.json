@@ -1,0 +1,57 @@
+{
+  "complete": "d5734635d297706b4fae92633fbe909662159f812e81b9f29f6618039949f18d",
+  "hashes_identical": true,
+  "inputs": 63,
+  "original_codes_identical": true,
+  "original_logits_identical": true,
+  "parents": {
+    "coverage": "54db5f03dc1f04762238fcf07db76bc94c2ec15f91a1a2b73000462652d8543b",
+    "design": "b4697523c059c6c25c632150c968375a4ef44a7ccc6a9862fed1332d061e2f57",
+    "guide": "fcbeef7e0ebde2e37ff5c22f4c0be17a10e80f6fbd1e692f95fbdc1797bf0154",
+    "replication": "d4bf37538e55f12dc336a286193956978ecd16129e57243020eb43e987dd4c75"
+  },
+  "replayed_codes": 189,
+  "seeds": {
+    "0": {
+      "adapter": "a9a0a900cd4fc98a0c21326e0abffbab3b2b40d8dc5a9ae4105dff750eeb4188",
+      "arm": "rvq-v3",
+      "base": "99d3674bcf6f31c13394542d928fc54806f38abbf0c6b485fa143e5f758d9411",
+      "membership": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb",
+      "reader_head": "0e9cec94eec25dc684b828e0dc5d023cc286bed767199db03fe910d0ca657c22",
+      "seed": 0,
+      "sensor": "symmetric_v2/arrival-wrist/128/last4-fingers-7-8-sum",
+      "sensor_source": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18",
+      "splits": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    },
+    "1": {
+      "adapter": "ccb0f7889a876ff6355d4f00d9280f029d63b535eca921e1ed6d4db633fd67f6",
+      "arm": "rvq-v3",
+      "base": "157d9e5c8faef64f68a71019be41e480346b3b0969cc0993d6079e0c4b796986",
+      "membership": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb",
+      "reader_head": "444316f2d0fc9ef742897e1f68d6dcd099880dbd1b514cdfe945d9f886565744",
+      "seed": 1,
+      "sensor": "symmetric_v2/arrival-wrist/128/last4-fingers-7-8-sum",
+      "sensor_source": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18",
+      "splits": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    },
+    "2": {
+      "adapter": "b6a93053e5c1139912ca91378d02e40852139a06819b790881a1195fde8b0f87",
+      "arm": "rvq-v3",
+      "base": "24097ad3dc5e55ddd46a37f0c8a049c8c6417f8a8b2e9ef14962b7f6d703db4a",
+      "membership": "fe3d633ff675a80fe361d2c62c28eb86d0c9e88c41f315ca6156f9f5684dbbcb",
+      "reader_head": "9d84e400f21911e055a05d4fa530d55cdef4f41a610b04d9b5810aeef8c92cc7",
+      "seed": 2,
+      "sensor": "symmetric_v2/arrival-wrist/128/last4-fingers-7-8-sum",
+      "sensor_source": "f491223a2f6c69655b9599ba369dc20dea83c60f686c4e752a97b855da934a18",
+      "splits": "446bebefb865ed23cd8a7ad4314cfc0b194b5164bee458c2b1861ab92545c3fb"
+    }
+  },
+  "sources": {
+    "plans/revision-arrival-audit.md": "5dca313f25c8d6b288af09becf443dfc1a41030cb53f5c1c4b29a19318278cf7",
+    "training/fixture_b_zeroshot/scene_runner.py": "18277b65040b90b5fff2a8912e4e64469c36db1e98ff6f76a57ba5fe01c7bf18",
+    "training/guide_reversal/model_eval.py": "83f74ad30a00b43b55b6acce8754fe76aad8042e17e17df89594154e327e1181",
+    "training/rack_skills.py": "af0972585d46c4eb6afd97d977aa4719b56cff85e6cef0f481593d50f56a359e",
+    "training/revision_arrival/replay.py": "44ca7a801a68d3e95e204ca2ae8d66c9da4ac2e2e9af1ae31cd626102c05b973",
+    "training/world_model/models.py": "3de3d3c2331d5bfa7ed38d3c4fb2a9bd593dfadcbdd116a254f4cd0a2db08f50"
+  }
+}

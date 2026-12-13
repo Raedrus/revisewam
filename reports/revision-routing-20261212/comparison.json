@@ -1,0 +1,71 @@
+{
+  "edge_check_hits_summed_across_three_seeds": {
+    "left": {
+      "corrected": 6,
+      "original": 3,
+      "rule": 6
+    },
+    "right": {
+      "corrected": 36,
+      "original": 36,
+      "rule": 18
+    }
+  },
+  "right_shared_case_hits_per_seed_out_of_48": {
+    "direct": [
+      24,
+      24,
+      24
+    ],
+    "direct_aux": [
+      24,
+      48,
+      48
+    ],
+    "forecast": [
+      36,
+      36,
+      36
+    ],
+    "hand": [
+      24,
+      48,
+      40
+    ],
+    "keep": [
+      24,
+      24,
+      24
+    ],
+    "observed": [
+      36,
+      36,
+      36
+    ],
+    "remove": [
+      24,
+      24,
+      24
+    ],
+    "scorer": [
+      24,
+      24,
+      30
+    ],
+    "selected": [
+      36,
+      42,
+      40
+    ],
+    "structured": [
+      48,
+      48,
+      48
+    ],
+    "v3": [
+      48,
+      48,
+      48
+    ]
+  }
+}

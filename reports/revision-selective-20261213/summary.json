@@ -1,0 +1,309 @@
+{
+  "attempts": 504,
+  "broad_no_regression": true,
+  "counts": {
+    "arrived": 504,
+    "carry_steps": 57602,
+    "grasp_steps": 131151,
+    "lifted": 504,
+    "place_steps": 109328,
+    "released": 232,
+    "seated": 137
+  },
+  "gates": {
+    "avoided_loss": true,
+    "beats_support": false,
+    "beats_unconditional": false,
+    "preservation": true,
+    "three_way": false,
+    "transfer": true,
+    "useful": true,
+    "utility": true
+  },
+  "promotion": false,
+  "seeds": [
+    {
+      "beneficial": {
+        "IO_16": [
+          3,
+          5
+        ],
+        "OI_16": [
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "exclusive": {
+        "matched_knn": {
+          "available": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "taken": [
+            3,
+            5
+          ]
+        },
+        "primary": {
+          "available": [],
+          "taken": []
+        },
+        "v3": {
+          "available": [
+            8
+          ],
+          "taken": []
+        }
+      },
+      "exposed": 3,
+      "extra": 3,
+      "full_exclusive": {
+        "matched_knn": {
+          "available": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "taken": [
+            3,
+            5,
+            6
+          ]
+        },
+        "primary": {
+          "available": [],
+          "taken": []
+        },
+        "v3": {
+          "available": [
+            8
+          ],
+          "taken": []
+        }
+      },
+      "gates": {
+        "avoided_loss": true,
+        "beats_support": false,
+        "beats_unconditional": false,
+        "preservation": true,
+        "three_way": false,
+        "transfer": true,
+        "useful": true,
+        "utility": true
+      },
+      "net": [
+        0,
+        2,
+        5,
+        0,
+        4,
+        3,
+        1,
+        -1
+      ],
+      "novel": 15,
+      "protected_losses": 0,
+      "routes": {
+        "matched_knn": 8,
+        "primary": 7,
+        "v3": 33
+      },
+      "saved": 3,
+      "seed": 0
+    },
+    {
+      "beneficial": {
+        "IO_16": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "OI_16": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "exclusive": {
+        "matched_knn": {
+          "available": [],
+          "taken": []
+        },
+        "primary": {
+          "available": [],
+          "taken": []
+        },
+        "v3": {
+          "available": [
+            1,
+            8
+          ],
+          "taken": [
+            1
+          ]
+        }
+      },
+      "exposed": 3,
+      "extra": 3,
+      "full_exclusive": {
+        "matched_knn": {
+          "available": [],
+          "taken": []
+        },
+        "primary": {
+          "available": [],
+          "taken": []
+        },
+        "v3": {
+          "available": [
+            1,
+            8
+          ],
+          "taken": [
+            1
+          ]
+        }
+      },
+      "gates": {
+        "avoided_loss": true,
+        "beats_support": false,
+        "beats_unconditional": false,
+        "preservation": true,
+        "three_way": false,
+        "transfer": true,
+        "useful": true,
+        "utility": true
+      },
+      "net": [
+        3,
+        5,
+        5,
+        2,
+        4,
+        3,
+        1,
+        -1
+      ],
+      "novel": 15,
+      "protected_losses": 0,
+      "routes": {
+        "matched_knn": 6,
+        "primary": 9,
+        "v3": 33
+      },
+      "saved": 3,
+      "seed": 1
+    },
+    {
+      "beneficial": {
+        "IO_16": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "OI_16": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "exclusive": {
+        "matched_knn": {
+          "available": [],
+          "taken": []
+        },
+        "primary": {
+          "available": [],
+          "taken": []
+        },
+        "v3": {
+          "available": [
+            1,
+            8
+          ],
+          "taken": [
+            1
+          ]
+        }
+      },
+      "exposed": 3,
+      "extra": 3,
+      "full_exclusive": {
+        "matched_knn": {
+          "available": [],
+          "taken": []
+        },
+        "primary": {
+          "available": [],
+          "taken": []
+        },
+        "v3": {
+          "available": [
+            1,
+            8
+          ],
+          "taken": [
+            1
+          ]
+        }
+      },
+      "gates": {
+        "avoided_loss": true,
+        "beats_support": false,
+        "beats_unconditional": false,
+        "preservation": true,
+        "three_way": false,
+        "transfer": true,
+        "useful": true,
+        "utility": true
+      },
+      "net": [
+        3,
+        5,
+        5,
+        2,
+        4,
+        3,
+        1,
+        -1
+      ],
+      "novel": 15,
+      "protected_losses": 0,
+      "routes": {
+        "matched_knn": 9,
+        "primary": 6,
+        "v3": 33
+      },
+      "saved": 3,
+      "seed": 2
+    }
+  ],
+  "statuses": {
+    "failed": 349,
+    "partial_seat": 18,
+    "seated": 137
+  }
+}

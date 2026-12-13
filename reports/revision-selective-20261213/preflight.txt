@@ -1,0 +1,32 @@
+........................................................................ [ 22%]
+........................................................................ [ 45%]
+........................................................................ [ 67%]
+........................................................................ [ 90%]
+................................                                         [100%]
+=============================== warnings summary ===============================
+training/revision_selective/tests/test_selective.py::test_locked
+  /home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+    warnings.warn("xFormers is disabled (SwiGLU)")
+
+training/revision_selective/tests/test_selective.py::test_locked
+  /home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+    warnings.warn("xFormers is not available (SwiGLU)")
+
+training/revision_selective/tests/test_selective.py::test_locked
+  /home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+    warnings.warn("xFormers is disabled (Attention)")
+
+training/revision_selective/tests/test_selective.py::test_locked
+  /home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+    warnings.warn("xFormers is not available (Attention)")
+
+training/revision_selective/tests/test_selective.py::test_locked
+  /home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+    warnings.warn("xFormers is disabled (Block)")
+
+training/revision_selective/tests/test_selective.py::test_locked
+  /home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+    warnings.warn("xFormers is not available (Block)")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+320 passed, 6 warnings in 17.46s
