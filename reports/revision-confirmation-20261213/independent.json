@@ -1,0 +1,17 @@
+{
+  "event_checks": 44712,
+  "exact": true,
+  "gates": {
+    "IO_16": true,
+    "OI_16": true,
+    "consistency": true,
+    "fixed": true,
+    "gain": true,
+    "positive_interval": true,
+    "restraint": true,
+    "retention": true
+  },
+  "pass": true,
+  "terminal_checks": 1944,
+  "totals": 483
+}

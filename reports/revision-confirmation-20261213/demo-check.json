@@ -1,0 +1,16 @@
+{
+  "command": 12,
+  "decision": "7cf0846027d4f48cf49cf194ef989eeddfb9c989dcb540f3f05e8216879a43c0",
+  "exact": true,
+  "frames": 354,
+  "grade": null,
+  "route": "matched_knn",
+  "settlement": 45,
+  "steps": {
+    "CARRY": 117,
+    "GRASP": 262,
+    "PLACE": 282,
+    "SETTLE": 45
+  },
+  "ticks": 706
+}

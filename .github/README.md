@@ -4,13 +4,15 @@
 
 A grasp can lift and carry a tab successfully but leave the gripper in the way when the tab reaches a rack. ReviseWAM uses placement experience to reinterpret earlier pickups, forecast the grip before contact and choose an offset for the current destination. GRASP, CARRY and PLACE remain fixed sensor-guided routines.
 
-**13 December 2026 · v1.30 research snapshot**
+## Latest experiment · Grip forecast confirmation
 
-Start with the [collaborator handoff](../handoff/V1_30.md), [architecture master](../REVISEWAM_ARCHITECTURE_MASTER.md) and [latest experiment](../reports/revision-selective-20261213/README.md). The master Markdown is current. The master PDF is the historical v1.8 edition.
+[Expert review guide](../handoff/CONFIRMATION.md) · [Frozen design](../plans/revision-confirmation.md) · [Implementation](../training/revision_confirmation/) · [Results](../reports/revision-confirmation-20261213/README.md) · [Paper draft](../reports/revision-confirmation-20261213/paper.md)
 
-![Phase 3C support check and first-choice seating](../reports/revision-selective-20261213/selection.png)
+In a simulation with 36 fresh draws and 1,944 executed alternatives, gated retrieval seated 448/648 first choices in each seed. Frozen v3 seated 369/361/361. The gated policy retained all 317 protected v3 successes per seed. Unconditional retrieval reached 459 but lost 26 protected wins. The release applies only to the six tested right-station conditions. The original [v1.30 handoff](../handoff/V1_30.md) and [architecture master](../REVISEWAM_ARCHITECTURE_MASTER.md) describe the earlier snapshot.
 
-Frozen v3 remains the incumbent. The candidate for independent confirmation is **distance-gated retrieval**. It seated 97/144 in each seed and retained all 62 protected wins in development. Unconditional retrieval reached 104/144 but lost three of those wins. All seeds and policies shared the same executed alternatives. The separate 10 mm challenge exposed a limitation of the measured-grip scorer. No subsequent confirmation, promotion or hardware run is claimed.
+![Paired confirmation results](../reports/revision-confirmation-20261213/comparison.png)
+
+**Scope.** The robot selects an offset for fixed motor skills. A human designed the retrieval rule. Three simpler gated controls made exactly the same choices. The [ungraded video](../reports/revision-confirmation-20261213/live-demo.mp4) appears to show a failed seat after release. It illustrates execution and is excluded from all counts.
 
 ## Start with just Git
 
@@ -19,10 +21,11 @@ Clone on Linux with symlinks enabled. This check needs only Python 3.11 and the 
 ```bash
 git clone https://github.com/Raedrus/revisewam.git
 cd revisewam
+python3 -B handoff/check_confirmation.py
 python3 -B handoff/check_v130.py
 ```
 
-The check verifies the Git-side Phase 3C hashes and recounts choices against the 504 archived branch grades. It does not run the neural models. For model replay, obtain the [private companion and restore instructions](../handoff/V1_30.md#restore-the-private-companion).
+The first check reproduces the latest ranking and paired comparison from saved scores and grades. The second checks the earlier 504-attempt Phase 3C study. Both run without weights. The [v1.30 companion](../handoff/V1_30.md#restore-the-private-companion) predates confirmation. The newest raw simulator records and deployment package remain separate from Git.
 
 | I want to inspect… | Start here |
 |---|---|

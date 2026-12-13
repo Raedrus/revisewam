@@ -1,0 +1,158 @@
+{
+  "cross_role_overlap": 0,
+  "donor_sets": 5832,
+  "loo_radius": 0.019471492641917627,
+  "pass": true,
+  "radius": 0.02148059784368298,
+  "raw_score_vectors": 1296,
+  "recovery": {
+    "actions_started_at_interruption": 0,
+    "controller_exit": 143,
+    "interrupted_capture_indices": [
+      22,
+      23
+    ],
+    "original_sensor_files_preserved": 4,
+    "recovery_publications": 1,
+    "repeated_actions": 0,
+    "repeated_observations": 0
+  },
+  "roles": {
+    "3B": {
+      "attempts": 432,
+      "pairs_sha": "1577f5afc1f992dc29093c852820a8ccbf3e410cebec4e51134375a13cc2b78b",
+      "starts": 48,
+      "trials_sha": "1bc377bfbc87d518e4a3fc7eeddbc2949831c8c1eac910f360343c89fbd92112",
+      "unique_pairs": 48
+    },
+    "3C": {
+      "attempts": 504,
+      "pairs_sha": "8a081d09df5a60dc3006001162ac888de28d834e880daabf3af9bd2255f86961",
+      "starts": 56,
+      "trials_sha": "3dcb9f6076182c97ab9fef575eb327cc0cd4631eddc16a38a3b2e8a2c5efbc46",
+      "unique_pairs": 56
+    },
+    "archive": {
+      "attempts": 72,
+      "pairs_sha": "d33a24fd6b60af464f32565f498d5fedccaa95e00e64daae8b62f3d8ae64aa94",
+      "starts": 72,
+      "trials_sha": "13d2d7b271e756803d8c76aac27cba45e01eb5daa5ecdc4facdce6ad548fa766",
+      "unique_pairs": 72
+    },
+    "calibration": {
+      "attempts": 36,
+      "pairs_sha": "186e65eedc498aac93279f6a473c5536ccd73460aadd8e4e2f8987c44be38864",
+      "starts": 12,
+      "trials_sha": "9348aaa6a023e52b5add53cecdca987cbe0b05ac4782a07b461a8f56d26011c1",
+      "unique_pairs": 12
+    },
+    "confirmation": {
+      "attempts": 1944,
+      "pairs_sha": "9b6af5df6177b2d62fea264c4bef80b4a6ff33714769599bf3beada0a6308fd1",
+      "starts": 216,
+      "trials_sha": "34ded713add7e4e16900918e7d63e60a6e6f75518bbb3e07982bb57bf45a3d76",
+      "unique_pairs": 216
+    },
+    "demo": {
+      "attempts": 0,
+      "pairs_sha": "a93510b2fa5673b958b120aadc83d3140e5295dfc8b5e8f3a6b83bbcbae0dd4d",
+      "starts": 2,
+      "trials_sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "unique_pairs": 2
+    },
+    "practice": {
+      "attempts": 54,
+      "pairs_sha": "f0b2cdadb9d86c54b32859887567c2e41a8c2840ec630aa91eea5cb1f65f5ed1",
+      "starts": 6,
+      "trials_sha": "77854c1c8442dc78861658bdccb3452d339c60c0db7367f3745b8ebc03c6311e",
+      "unique_pairs": 6
+    },
+    "qualification": {
+      "attempts": 324,
+      "pairs_sha": "ab80bda308cc7c52a1350d1bd425a6a5b8141666fdc22901ea79bd8a46e0092c",
+      "starts": 36,
+      "trials_sha": "bfa16d8ae259891e97ce6b75c31333a1430c3ba4864721eb263422bc39470fac",
+      "unique_pairs": 36
+    }
+  },
+  "static_max_m": 2.5829946848077157e-08,
+  "support": {
+    "IO_16": {
+      "accepted": 32,
+      "loo": 28,
+      "loo_scaled": 34,
+      "practice_range": [
+        0.011110566491482936,
+        0.025458281832520264
+      ],
+      "starts": 36
+    },
+    "IO_4": {
+      "accepted": 0,
+      "loo": 0,
+      "loo_scaled": 0,
+      "practice_range": [
+        0.03197592833304021,
+        0.04832545688369247
+      ],
+      "starts": 36
+    },
+    "IO_close": {
+      "accepted": 0,
+      "loo": 0,
+      "loo_scaled": 0,
+      "practice_range": [
+        0.07539533973223986,
+        0.09054745607628328
+      ],
+      "starts": 36
+    },
+    "IO_free": {
+      "accepted": 0,
+      "loo": 0,
+      "loo_scaled": 0,
+      "practice_range": [
+        0.09069195095142443,
+        0.10975820521967111
+      ],
+      "starts": 36
+    },
+    "OI_16": {
+      "accepted": 34,
+      "loo": 29,
+      "loo_scaled": 34,
+      "practice_range": [
+        0.01178534156112044,
+        0.024246549883547616
+      ],
+      "starts": 36
+    },
+    "OI_free": {
+      "accepted": 0,
+      "loo": 0,
+      "loo_scaled": 0,
+      "practice_range": [
+        0.08961066296737961,
+        0.11593432075602049
+      ],
+      "starts": 36
+    }
+  },
+  "times": {
+    "boundary": 1797164581151323600,
+    "bundle": 1797153694984679400,
+    "capture": 1797154042227416745,
+    "captured": 1797155763684628360,
+    "decisions_sealed": 1797155850925737200,
+    "issued": 1797155848836893333,
+    "last_trace": 1797164403567442812,
+    "measurements": 1797164453419165300,
+    "motion": 1797155960980209351,
+    "registered": 1797154041025084300,
+    "retrospective": 1797164405159212000,
+    "summary": 1797164907366874300,
+    "terminal_audit": 1797164903941892100,
+    "verified": 1797155959646785764,
+    "workers_done": 1797164404304867346
+  }
+}

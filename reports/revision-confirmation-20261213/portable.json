@@ -1,0 +1,45 @@
+{
+  "bytes": 106327232,
+  "checks": [
+    {
+      "command": 12,
+      "mode": "candidate",
+      "route": "matched_knn",
+      "seed": 0
+    },
+    {
+      "command": 32,
+      "mode": "v3",
+      "route": "v3",
+      "seed": 0
+    },
+    {
+      "command": 12,
+      "mode": "candidate",
+      "route": "matched_knn",
+      "seed": 1
+    },
+    {
+      "command": 32,
+      "mode": "v3",
+      "route": "v3",
+      "seed": 1
+    },
+    {
+      "command": 12,
+      "mode": "candidate",
+      "route": "matched_knn",
+      "seed": 2
+    },
+    {
+      "command": 32,
+      "mode": "v3",
+      "route": "v3",
+      "seed": 2
+    }
+  ],
+  "exact": true,
+  "runtime": "ca6841fed9662a50d7c2ea5d4bf2282f3a462e5609f57aac7cf489120fa4a8b4",
+  "sha256": "ae1af72a48440f2bdeaa3fa69bf2379bdbe75fa9cfcfb82ca1d7f38881438d0a",
+  "source": "ungraded demo"
+}
