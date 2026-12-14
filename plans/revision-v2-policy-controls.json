@@ -1,0 +1,39 @@
+{
+  "spec": "dd231b670262ce9c2dace978d174a3c88123c2f81ea96b22f1f7001b3f124486",
+  "parent": "revision-v2-acquisition.json",
+  "seed": 923714,
+  "type": "Old task behavior controls and acceptance supplement before qualification. No feedback to training or selection.",
+  "validation": {
+    "arm_draws": 4,
+    "candidates": 2,
+    "execution": "one disjoint 4-draw panel per candidate. Alternate IO and OI. No data reuse.",
+    "eligible": "at least 22/28 lifts, arrivals at least 75% of lifts, at least 20 completed withdrawals, at most 5 aborts, timeouts and sensor faults, at least 6 visual seats, nonconstant contact effects on at least three draws",
+    "selection": "eligible first, then visual seats, then completed withdrawals, then arrivals, then smaller index. No qualified candidate means stop."
+  },
+  "individual": {
+    "min_handoffs": 24,
+    "min_prepared_arrivals_per_layout": 4,
+    "min_withdrawal_rate_given_arrival": 0.8,
+    "min_opening_events": 11,
+    "min_release_precision_known": 0.75,
+    "max_early_opening_during_transport": 0,
+    "max_unsafe_accepted_commands": 0,
+    "min_closed_loop_command_response": 0.000001,
+    "max_inference_ns": 10000000000,
+    "abort_on_interruption": true
+  },
+  "controls": {
+    "draws": 2,
+    "cross": ["IO","OI"],
+    "goals": [[-12,13],[0,13],[12,13],[32,13]],
+    "arms": ["selected","teacher","time_replay","one00","bc04","blind_grasp","blind_carry","blind_place"],
+    "max_attempts": 128,
+    "structure": "Fully crossed, random order within layout. Separate development comparisons after numerical screen. Match Jitter and goal. Independent RGB observations at actual resets. Same public goal. No checkpoint changes.",
+    "time_replay": "Closest-to-median-length demo in training per commanded goal ignoring layout, same donor through all skill boundaries. Absolute target tracking with live hardware bounds and measured skill checks only.",
+    "masked": "At one actor only replace camera crops and derived pixel packet by a fixed first demo entry image and pixels, preserve fresh measured joints. For grasp mask RGB localization by the demo start frame too. Leave other actors intact.",
+    "analysis": "Per draw paired differences and raw totals with all failures. Two parent draws are descriptive. Report inverse or null controls. Do not claim RGB or chunking helped on ties.",
+    "competence": "Record each sensor ablation and the corresponding command response at common observations. Require at least one measured actor action response per skill and real eligible placements in each layout. Intervention benefit requires distinct evidence."
+  },
+  "qualification_decision": "Use the original one-time actor_qualify screen and the additional skill checks. Controls never rescue a failed screen. Visual unknowns cannot earn a win. Gate on sensor-derived observations only.",
+  "no_retry": true
+}

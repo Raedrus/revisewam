@@ -1,0 +1,72 @@
+{
+  "spec": "dd231b670262ce9c2dace978d174a3c88123c2f81ea96b22f1f7001b3f124486",
+  "stage": "Registered development experiment on K=0 with frozen qualified actors. No confirmatory inference.",
+  "seed": 2145903,
+  "question": "Can a sensor-only action model learn the IO and OI reversal from separate rack-free pickups and independent placements and choose the better of the original three pickup goals before contact?",
+  "identifiability": "Require at least two distinct old validation groups per layout where the frozen selected actor has the visual IO +12-only and OI -12-only contrast over the original menu. Eligible before probe reveal. No probe-dependent fit changes.",
+  "eligibility": "Need all qualification receipts, frozen support ledger and section 8 verdicts. A negative joint probe exit admits only the identifiable K=0 branch. New placement evidence and widened comparisons require a separate positive hand screen. Never add replacement attempts.",
+  "goals": [[-12,13],[12,13],[32,13],[0,13],[22,13],[12,17],[32,17]],
+  "A": {
+    "roles": {"A_fit":12,"A_valid":4},
+    "attempts":224,
+    "layout":"tray",
+    "design":"Seven intents with two repeats per draw. Cycle free, flat2 4 mm, free, flat2 16 mm within each role. No rack or PLACE. Single public destination.",
+    "context": "A_fit draws 0 to 7 fit the empty-context forecast. Draws 8 and 9 supply residual practice with the frozen prior. Draws 10 and 11 fit the correction from preceding practice. Reserve A_valid for error evaluation only.",
+    "kernel_key":0.15,
+    "kernel_action":0.45
+  },
+  "B": {
+    "roles": {"B_old_fit":12,"B_old_valid":4},
+    "attempts":128,
+    "layouts":["IO","OI"],
+    "design":"Independent free pickup preparation by the same frozen actors with the first four intents, both fixtures per draw. Only PLACE packets, measured hand, nest and feedback enter downstream learning. No upstream input or preparation label."
+  },
+  "intervention": {
+    "role":"dynamics_intervene",
+    "draws":6,
+    "attempts":54,
+    "design":"Free, layout IO on even draws and OI on odd. Set pickup goal (0,13). For each skill use three independent resets with matched starts and an identical frozen actor before and after one bounded variation.",
+    "stage_tick":[1,1,1],
+    "joint":1,
+    "perturb_rad":[-0.0075,0,0.0075],
+    "max_entry_tip_difference_mm":3.0,
+    "max_entry_gap_difference_mm":2.0,
+    "max_entry_joint_difference_rad":0.015,
+    "min_effective_groups":4,
+    "comparison":"Predict the measured one-step arm, wrist pose by FK, gap and embedding change on matched eligible pairs. Use the same perturbation in imagined skill prefixes for endpoint comparison where the intervention lies within the horizon. Report censoring, persistence, retrained action-blind comparison, per-skill signs and errors."
+  },
+  "selection": {
+    "role":"select",
+    "draws":8,
+    "attempts":48,
+    "layouts":["IO","OI"],
+    "design":"Free, original three goals per common start. Seal every method's choice on legal start evidence before execution. Evaluate actual chosen goal on each panel. Draw-paired descriptive gains and old wins lost, all failures retained.",
+    "controls":["constant minus12","constant plus12","constant plus32","direct grip","mean per action","episodic substitution","empty context","direct Q","no step summaries","full K0"],
+    "stop":"If no held draw reversal, no out-of-sample effect claim. Require at least six usable matched draw pairs. This is selection only."
+  },
+  "train": {
+    "device":"cuda",
+    "seeds":[17,29,53],
+    "model":"Deterministic K=0, fixed policy, 3 imagined steps per skill, all dynamics frozen before planning",
+    "optimizer":"AdamW",
+    "lr":0.001,
+    "weight_decay":0.0001,
+    "step_updates":2200,
+    "rollout_updates":450,
+    "base_updates":900,
+    "outcome_updates":900,
+    "forecast_updates":1000,
+    "context_updates":400,
+    "batch_windows":128,
+    "batch_episodes":32,
+    "step_weights":[1.0,0.5,0.25],
+    "terms":"Normalized joint and embedding MSE, tip and gap regression and event CE with unit weights. Equal endpoint and supervised factor weights. Mask invalid terms individually. Train on applied commands only. Clip gradient norm at 1.",
+    "match_tolerance":[0.0001,0.00002],
+    "single_class":"Constant posterior predictive probability (n_positive + 1)/(n_known + 2), no discrimination claim",
+    "min_completed_fit":40,
+    "min_valid":12,
+    "max_gpu_hours":2
+  },
+  "records":"All actions, latest exact model crops, native full RGB at five boundaries, lossless intermediate native streams on A and B. Block before launch if capacity is insufficient. Preserve all attempted episodes.",
+  "deadline":"2026-12-14T07:06:00+08:00"
+}

@@ -1,0 +1,71 @@
+{
+  "spec": "dd231b670262ce9c2dace978d174a3c88123c2f81ea96b22f1f7001b3f124486",
+  "scope": "Old-task acquisition and policy qualification only. No confirmation.",
+  "seed": 6141214,
+  "deadline": "2026-12-14T07:06:00+08:00",
+  "workers": 2,
+  "reserve_bytes": 13500000000,
+  "draws": {
+    "parity": 1,
+    "judge_fit": 8,
+    "judge_valid": 8,
+    "demo_fit": 20,
+    "actor_rollin_fit": 12,
+    "actor_valid": 8,
+    "actor_qualify": 6
+  },
+  "tick_caps": [
+    480,
+    260,
+    370
+  ],
+  "rgb_stride": 3,
+  "raw_boundaries": "lossless original",
+  "intermediate": "lossless 128 model crops and tick timestamps, original RGB at checkpoints only",
+  "jaw_range_m": [
+    0,
+    0.04
+  ],
+  "joint_step_limit_rad": 0.09,
+  "gripper_slew_m": 0.04,
+  "terminal_settle_ticks": 45,
+  "hover_tolerance_mm": 10,
+  "qualification": {
+    "schedule": "one sealed sweep, all seven intents, 6 unique draws",
+    "min_complete_draws": 6,
+    "min_lift_rate": 0.8,
+    "min_arrival_given_lift": 0.75,
+    "min_placements": 20,
+    "min_visual_seat_rate_per_start": 0.24,
+    "min_complete_visual_coverage": 0.85,
+    "min_control_effect_draws": 4,
+    "min_spearman_contact": 0.5,
+    "max_teacher_actions": 0,
+    "max_abort_rate": 0.2,
+    "confidence": "raw screen only with whole-draw bootstrap intervals"
+  },
+  "judge": {
+    "method": "blind settled comparison RGB with anonymous review and silhouette or classifier, unknown if unsupported",
+    "min_known": 16,
+    "min_positive": 3,
+    "min_negative": 3,
+    "min_coverage": 0.8,
+    "max_false_seats": 0,
+    "min_accuracy": 0.9,
+    "scope": "IO and OI free development conditions only. No unseen-layout qualification."
+  },
+  "correction": {
+    "rounds": 3,
+    "max_draws_per_round": 4,
+    "max_queries_per_tick": 1,
+    "supervision": "sensor-only fit-role teacher or bounded new demonstrations. No changes to gates."
+  },
+  "train": {
+    "max_runs": 32,
+    "max_updates_per_run": 30000,
+    "max_gpu_hours": 4,
+    "optimizer": "AdamW or ridge, select on validation, compare sensor effects and completion"
+  },
+  "physical_grade": "independent after closure only",
+  "software_fault": "preserve spent trials, no retry of started slots, stop acceptance on missing required evidence"
+}
