@@ -1,0 +1,19 @@
+{
+  "purpose": "Exploratory offline skill choice at sensor handoffs. No simulator dispatch or seat claims.",
+  "version": "2.0.2-shadow",
+  "parent_spec": "dd231b670262ce9c2dace978d174a3c88123c2f81ea96b22f1f7001b3f124486",
+  "role": "demo_fit",
+  "train_draws": [0,11],
+  "calibration_draws": [12,15],
+  "check_draws": [16,19],
+  "seed": 614207,
+  "inputs": "Uniform current workspace and wrist RGB plus five measured joint readings, fixed right station. No stage, time, command, previous action, IDs or outcomes at query.",
+  "decision": "One of grasp, carry, place, stop or abstain. Pooled three-neighbour sensor transition per skill. Empirical finite-horizon value of reaching an open withdrawn hand. Support gate from calibration. No actual seat target.",
+  "horizon": 3,
+  "neighbors": 3,
+  "discount": 0.95,
+  "scale": "Median calibration distance to the third neighbour, separately by option. Radius is largest calibration distance for each option.",
+  "comparators": ["nearest entry", "proprioception only", "RGB only", "shuffled successor control", "constant majority"],
+  "challenge": "All four boundary snapshots per check demo, randomized independently of sequence. Also score abstention one third of the way through each logged skill. No intermediate snapshot supplies an imitation target.",
+  "report": "All queries, stops, unsupported, error matrix, future endpoint error, direct imitation and successor-shuffle changes. Descriptive internal demonstration replay only. No adjustment after opening this screen."
+}
