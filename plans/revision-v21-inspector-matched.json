@@ -1,0 +1,20 @@
+{
+  "version":"21-A2",
+  "deadline":"2026-12-14T17:43:54+08:00",
+  "seed":21417851,
+  "workers":1, "reserve_vram_mib":4000, "reserve_bytes":16000000000, "lease_margin_s":180,
+  "layouts":["IO","OI"],
+  "roles":{
+    "inspector_fit":{"groups_per_layout":16,"heights_mm":[0,0.65,1.15,1.95,2.65,3.8],"n":192},
+    "inspector_challenge":{"groups_per_layout":16,"heights_mm":[0,1.05,2.2,3.45],"n":128},
+    "inspector_execution":{"groups_per_layout":16,"heights_mm":[0,0.95,2.05,3.25],"n":128}
+  },
+  "staging":"Paired heights at a shared reset, target jaw and arm pose, appearance, initial tab XY and yaw. Render a dark physical support under the tab in both reference and settled scene. Same collision and displayed dimensions. No changing of the seat envelope, score, timing, robot cameras or policies. Only assigned support height varies within a group. Check actual measured heights and arm similarity afterwards. No placement credit.",
+  "training":"Only dedicated v21 judge_fit plus inspector_fit. Export verdict and three measured corner statistics. Frame corruption makes labels unknown. No simulator-derived inference features. Freeze before any challenge acquisition. Never select, recalibrate or tune with assessment examples.",
+  "readout":"Supported local silhouette takes a binary fit and an auxiliary continuous height fit. Use native projected edges and distances to fit-only RGB support. Compare original VisualJudge21, frozen A1, matched binary without height and matched with clearance. No execution outcomes in the fit. A2 uses fixed cutoffs, no evaluation calibration.",
+  "execution":"Center intent (0,13) mm. Free pickup. Frozen P1, learned GRASP, CARRY and PLACE. Assigned order. No shared sensor packets across different support heights. One attempt, no retry, no new motor changes. Report this insert intervention separately from untouched trials.",
+  "eligibility":"Staged object only. Execution reports all starts, raw settled decisions, O and W eligible geometry and full task credit separately. Raw false seat and abstentions count. Unsupported trials remain. No change to the primary qualification.",
+  "matching":"Within a reset compare realized flush to stationary, keyed, laterally fitting slight perch above 1.5 through 4.5 mm. Require FK tip positions within 1 mm and measured jaw widths within 1 mm. Report paired separation, false seats and misses. No filtering in overall denominators.",
+  "standard":"Independent training and two locked instruments. Expose no held-out verdict until all arms on that panel are committed. Record all groups. Report joint known, false positives per negative and per seat call, missed seats and unknown per positive, clear-case coverage, conditional clearance errors, per layout, and whole-parent intervals. No pooling staged and executed evidence. No gate override or promotion.",
+  "confirmation":false
+}

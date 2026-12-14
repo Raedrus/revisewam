@@ -1,0 +1,18 @@
+{
+ "name":"Free, fixed-camera feedback qualification for ReviseWAM 2.1",
+ "design":"c1682e7a338df61b02552d02d82e78d77e1be07693e0a98e108a2a9638562244",
+ "seed":214903,
+ "coverage":{"judge_fit":24,"judge_cal":12,"judge_challenge":24},
+ "independent_layouts":["IO","OI"],
+ "per_twelve":["center","center","center","center_dim","lateral","crooked","end","edge","empty","tilt","occluded","side_dim"],
+ "structure":"Each staged pair has a separate randomized reset, independent settle and its own empty reference. Categories are collection intents only. They never label a frame. Dim and occlusion are explicit image corruptions. Capture originals in parallel. No changes to physical task simulation.",
+ "clock":"45 post-drop hold ticks, unchanged hardware and camera calibration. No policy actions or natural starts credited.",
+ "scope":"Instrument testing only on the nominal free IO/OI mount. Natural cleared seats and misses on disjoint live attempts still required. No support or new-fixture transfer claim.",
+ "reference":{"process":"Blind two-view visual read in shuffled order, plus a separate native boundary read trained on old anonymous images. Do not show code outputs, attempted setup or motion to the visual reader. Use consensus s/m. Disagreements and unsupported views are u. A readable empty station is m. Label only clearly centered, aligned and flush appearances in both views as s. A visibly raised, perched, lateral, displaced or rotated tab is m.",
+              "prequalification":"Historical 24 blind validation pairs. Require >=80% jointly known, >=90% agreement, >=3 of each known class, zero false seats. No tuning on disagreement."},
+ "fit":{"seeds":[22341,22342,22343],"steps":800,"lr":0.0008,"batch":16,"weight_decay":0.001,"classes":["s","m","u"],"ensemble":"mean three softmax vectors, single calibration by the pooled calibration split"},
+ "calibration":{"thresholds":[0.5,0.6,0.7,0.8,0.9,0.95,0.98,0.995],"rule":"Select lowest cutoff with no false seats on known misses, >=80% jointly known and >=90% accuracy, >=3 positives and negatives. Otherwise fail unqualified. No challenge refit."},
+ "challenge":{"minimum_parents":16,"minimum_known_per_class":3,"min_joint_coverage":0.8,"max_false_seats":0,"min_accuracy":0.9,"report":"Per layout sealed once, unknowns in denominators. Include all disagreement, reference-unknown, called-positive and missed-seat counts. Wilson intervals by independent capture. Separately score settled physical appearance after closing."},
+ "permissions":"Only anonymous images/consensus labels in fit. No references to scene intents, reset identity, motion or physical grade in reviewer. Do not read challenge labels in calibration. Never use a stage assignment as a reference. Model predictions frozen before revealing challenge annotations.",
+ "activation":"After the motor development screen closes. Distinct from live review qualification. Requires the inherited plan time, host, storage and VRAM checks. Stop on loss without replacement."
+}

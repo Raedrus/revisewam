@@ -1,0 +1,10 @@
+{
+ "name":"Conditional M2 joint motor screen. No enrollment until the A2 family decision has been independently checked.",
+ "seed":2191733,"draws":6,"layouts":["IO","OI"],"variants":["parent","candidate"],
+ "roles":"Only a pickup family passing all original A2 criteria can have an allocation. Six independent new parents per eligible family, alternating IO and OI. Each contributes seven intents x two independently executed arms. Forty-two attempts per arm per eligible family. A restricted result cannot certify the other family.",
+ "parent":"Original GRASP and CARRY with P1 PLACE and legacy entry. No simulator information enters the actors or the reviewer.",
+ "candidate":"Same GRASP and P1 PLACE. Frozen pre-opening CARRY and checked H2. Compare the whole system. Do not attribute any difference to one component. No retries, overrides, passed-latch substitutions or role input to either model.",
+ "protocol":"Randomize the fourteen siblings per parent. Within each same-intent pair use the same start pixels only if the existing reset match passes. Fresh encoder sequence and all later views. Failed matches still count. Abort on interruption. All interventions and calibration remain outside this screen. Test the first complete trajectory per rack per family for each visual intervention. Replay every decision using the exact isolated bundle. Charge every refusal, veto, unsupported observation and miss.",
+ "decision":"Compute all original gates in revision_v21.qualify.gates independently per candidate family and record the parent comparison. Blind-label-only face reviewer on paired empty and settled RGB. Require all matched baseline sensor wins preserved, no override, no unknown counting as a gain. Report unknown and unmatched protected wins separately. Only if passed, preregister fresh competence controls and full ordinary reviewer transfer with both reference classes. Physical grading follows closure and cannot promote, tune or supply a training target.",
+ "confirmation":false
+}

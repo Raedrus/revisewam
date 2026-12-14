@@ -1,0 +1,13 @@
+{
+ "version": "21-A1",
+ "authority": "REVISEWAM_2_1_FEEDBACK_AMENDMENT.md",
+ "purpose": "Initial dedicated reviewer fit and prospective shadow comparison only. No change to original studies or their qualification decisions.",
+ "training": {"role":"judge_fit","n":48,"source":"review-assignments.json","exclude":["all other roles","all evaluation ancestors and siblings"],"unreadable":"controlled occlusion unknown; withhold physical targets","empty":"object verdict only, mask clearance"},
+ "features":"Native two-view orange contour displacement from fitted seat references, image visibility and registration. Fit a regularized classifier and auxiliary clearance regression. Fixed thresholds. No evaluation tuning.",
+ "arms":["frozen VisualJudge21","visual-only contour control","simulator-supervised contour with clearance"],
+ "test":{"role":"contrast_probe","n":128,"unit":"four reset parents, retaining all layouts, setups, intents and repeats","eligibility":"all sealed withdrawals for optical read; O and W for clear geometry; all starts for task credit","freeze":"before opening anonymous packet or any grades","scoring":"after locking all arms and closing the original blind decision","modes":["free","flat2"],"layouts":["IO","OI"]},
+ "reports":["paired detections, rescues and losses","coverage, abstentions, false seat and miss counts","eligible object outcomes and full physical outcomes","clearance error and slight perches separately","independent parent support"],
+ "slight_perch":"stationary, keyed, laterally inside envelope, high bottom corner above 1.5 mm through 4.5 mm, gripper clear on executed cases",
+ "no_promotion":true,
+ "deadline":"2026-12-14T17:43:54+08:00"
+}

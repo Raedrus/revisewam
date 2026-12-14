@@ -1,0 +1,16 @@
+{
+ "name":"Disjoint handoff observability study, no placements",
+ "design":"c1682e7a338df61b02552d02d82e78d77e1be07693e0a98e108a2a9638562244",
+ "seed":214911,
+ "draws":{"handoff_fit":12,"handoff_cal":8,"handoff_challenge":16},
+ "goals_mm":[[-12,13],[0,13],[12,13],[32,13]],
+ "order":"Each four consecutive parents cross IO/OI by free/flat2 with 16 mm pickup clearance in the supported condition. All four intents randomized per parent. No haptic feedback, hidden object pose, contact or drop signal.",
+ "hardware":"Unchanged learned bc05 GRASP and CARRY in isolated worker. Stop after CARRY, no PLACE. Preserve original gate on the candidate, log alternative decisions offline only. Save synchronized arrival comparison view for an independent optical reference. Never enter it into motor policy or deployable estimator.",
+ "reference":"Blind possession call from two anonymized wrist and workspace views. Three-camera pose is independently fit from measured wrist and oblique silhouettes using public tab dimensions, unknown corner cuts, calibrated cameras and joint encoders. Held-out workspace reprojection, parallax and conditioning must pass. Reject clipped wrist observations for depth. No answer from the incumbent provides a training label.",
+ "features":"Frozen DINOv2 wrist and workspace tokens masked to hand, wrist detail, five measured finger ticks, calibrated pose. Wrist-only baseline. No other channels. Evaluation-only blackouts and truncations are descendants of each challenge case.",
+ "learner":{"seeds":[29621,29622,29623],"steps":900,"lr":0.001,"wd":0.0005,"ensemble":"mean of three predictions, within and between model uncertainty. Fit scale from training only. Auxiliary fit-only masked evidence corruptions label visibility only."},
+ "qualification":{"min_fit_references":12,"min_cal_references":6,"calibration":"90th percentile higher absolute normalized distance on supported calibration rows. Calibrate visibility threshold using the fifth percentile of positives, floored at 0.5. No challenge adjustment.","xy_limit_mm":10.0,"min_reference_per_family":8,"min_draws_per_family":4,"max_false_accept":0,"min_coverage_given_reference":0.75,"max_center_median_mm":3.0,"min_blackout_reject":0.9,"min_known_invalid":2,
+ "scope":"Report all starts, missing handoffs, eligible references, accepted-valid and false accept/reject, clipped and blocked examples per verification family. No acceptance of an unmeasured pose. Count independent resets. No superiority on unresolved negatives. Separate nominal measurement coverage from false-accept qualification. A disagreement or missing reference is unknown for training and qualification. Disjoint future acquisition would be required for deployment changes."},
+ "budget":"144 independent physical attempts across 36 parents, assigned before capture. No retries. Cap concurrency at two, honoring the motor plan deadline, storage and memory checks.",
+ "activation":"After the motor screen and staged reviewer study. Permitted as an independent sensor diagnosis on frozen GRASP and CARRY if PLACE or the reviewer fails. Does not qualify PLACE or release another study."
+}

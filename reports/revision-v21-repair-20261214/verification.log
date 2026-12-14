@@ -1,0 +1,16 @@
+Counter({'accepted': 112, 'housing_clip': 36}) Counter({True: 107, None: 36, False: 5})
+CARRY {'range_recovery': True, 'all_matched': True, 'gain_IO': True, 'pre_coverage_IO': True, 'gain_OI': True, 'pre_coverage_OI': True, 'retain_center': True, 'retain_free_both': True, 'pre_error': False}
+Optical {'no_false': True, 'no_blackout': True, 'clean_retention': True, 'cover20': True, 'cover35': True}
+{'partial': {'total': 12, 'projected': 12, 'consistent': 10, 'with_donors': 12, 'paired_consistency': 0.8333333333333334, 'donor_consistency': 0.2777777777777778}, 'full': {'total': 12, 'projected': 12, 'consistent': 8, 'with_donors': 12, 'paired_consistency': 0.6666666666666666, 'donor_consistency': 0.2222222222222222}}
+Source checks 141 unavailable local references 0
+Disjoint additional assignments {'opening_practice': 24, 'opening_comparison': 72, 'face_stage': 48, 'face_resolution': 64, 'face_live': 64, 'entry_timing': 24, 'handoff_live': 64}
+A2 disjoint draws 112 across 4 independent reset groups
+New starts 280 new parents 24
+Independent head reconstruction {'arrival': (66, 12), 'drift': (24, 12)}
+All-start replay 168 decisions 73343 anchor cases 56
+Motor screen False optical screen True no deployment or M5
+........................................................................ [ 30%]
+........................................................................ [ 60%]
+........................................................................ [ 90%]
+........................                                                 [100%]
+240 passed in 20.81s

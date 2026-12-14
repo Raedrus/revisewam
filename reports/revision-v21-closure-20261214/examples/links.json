@@ -1,0 +1,36 @@
+{
+  "occluded": {
+    "slot": "d6be66ced908b6e8ac0f",
+    "seal": "62b2004f5b06f389a293982032f83a7ccbdaa984c876d8a904b3f901e5725da7",
+    "frames": [
+      "arrival-workspace.png",
+      "arrival-wrist.png"
+    ]
+  },
+  "earliest": {
+    "slot": "25a7001c4f5228ddb50e",
+    "seal": "ac31b52c4e1729975a1245a8b8b622798afd9ac4ffda8306b2e85d09663ca397",
+    "frames": [
+      "arrival-workspace.png",
+      "arrival-wrist.png",
+      "near345-workspace.png",
+      "near345-wrist.png"
+    ]
+  },
+  "out_of_range": {
+    "slot": "a12c650a03ff1361391a",
+    "seal": "e980b341c6e8325c23029590aa195d7a7129a09a4082ff04fb14358227fec351",
+    "frames": [
+      "lift-workspace.png",
+      "lift-wrist.png"
+    ]
+  },
+  "outside": {
+    "slot": "ede6280e5f7833e43ed1",
+    "seal": "8a7aa97101598557f1843ef619b0ebf515ee59b58a3d3c2c333ef592ae4333de",
+    "frames": [
+      "arrival-workspace.png",
+      "arrival-wrist.png"
+    ]
+  }
+}

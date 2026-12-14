@@ -1,0 +1,11 @@
+{
+ "version":"21-A3","deadline":"2026-12-14T17:43:54+08:00","role":"boundary_probe",
+ "workers":1,"reserve_bytes":16000000000,"reserve_vram_mib":4000,"lease_margin_s":150,
+ "seed":2187403,"n":64,"layouts":["IO","OI"],"groups_per_layout":16,
+ "steps_um":[25,50,75,100,125,150,175,200,225,250,275,300,325,375,425,475],
+ "question":"Does the frozen RGB read remain reliable very close to the existing 1.5 mm physical boundary? Does its numerical head change calls versus the matched binary baseline? Test resolution only. The first executed insert panel left a gap around the threshold.",
+ "procedure":"Independent new parents. Two fresh observations per parent at randomized order of symmetric distances from 1.5 mm. Permute the distance-to-parent assignment per rack. Same P1, centered free pickup, original CARRY and handoff, no retry. The insert is a controlled intervention. No condition is a target. Score the actual measured result. All starts count.",
+ "branch":"One study after CARRY prediction lock, independent of all outcomes. Launch the 64 executions if at least 1500 s remain. If 600 to 1499 s remain, use only the staged matched-pose version with the same 64 assigned heights and grant no motor credit. Otherwise record as next. Declare which mode before the first start. No switch after launch.",
+ "grading":"All earlier reviewers remain frozen. Lock RGB decisions, including abstentions, and an independent blind optical reference before physical scoring. Report per-class error, abstention, false seat, numerical accuracy and separation within 1 mm matched jaw and tip. Report assigned distance bands up to 0.1, up to 0.25 and through 0.475 mm. Count paired gains and losses of numerical versus binary heads. No refitting, threshold changes, selection, advancement or use in any training.",
+ "confirmation":false
+}

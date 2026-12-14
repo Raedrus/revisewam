@@ -1,0 +1,8 @@
+{
+ "purpose": "Explain current skill selection with frozen historical controls on the closed P1 nominal panel. Offline and post hoc only.",
+ "version": "2.0.2 sensor-only progress probe against 2.1 P1",
+ "source": "7cc1ad19bf5485764a2e2a2d338bcf1a61b041c32ca6b7787bbf1b2c362f9c4c",
+ "order_seed": 214955,
+ "queries": "All 42 nominal assignments. Read current four crops and five joint samples at each observed boundary. Include snapshots one third through each invocation as a support diagnostic only, with no required choice label. No previous skill, command, stage, event, timing, grade or identity at query. No update on any 2.1 record.",
+ "comparison": "Reconstruct the historical reference bank, thresholds and control from the same original demonstration splits. Compare entry recognition without support, supported historical predictions and shuffled consequences at identical observations in random order. Reference is the actor actually invoked by the ordered experiment, never an optimality target. STOP at a completed withdrawal indicates no remaining action. Count all abstentions. Count multi-skill support before interpreting swaps. No score filtering, training or physical dispatch."
+}

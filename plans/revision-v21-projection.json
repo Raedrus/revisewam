@@ -1,0 +1,9 @@
+{
+  "name":"Independent oblique camera diagnostic from unused contrast arrivals",
+  "design":"c1682e7a338df61b02552d02d82e78d77e1be07693e0a98e108a2a9638562244",
+  "enrollment":"All 128 assigned contrast starts. Report unobserved arrivals, unsupported measurement and held-out camera failures. No physical launch, change to a controller, extra view at execution, qualification, deployment or learner access. No handoff panel or live reviewer reuse.",
+  "hypothesis":"The workspace view sees only a part of the held tab. As a consistency check it can prevent gross errors of a wrist fit without pulling the estimate toward the visible tip. Freeze all three choices before acquisition. No optimization against reference errors.",
+  "inputs":"Five joint samples ending on the arrival exposure and the current workspace and wrist RGB. Wrist shape fit, joint wrist and workspace fit, wrist fit with workspace veto. Identical crop validity, public kinematics, image calibration and nominal dimensions. Coarse housing and visibility rejection remain.",
+  "evaluation":"Seal all eligible forecasts before consulting the never-input synchronized oblique camera. Use the existing optical support checks. At least 32 percent of projected support directions within 3.5 pixels of the visible edge, 95th percentile of observed silhouette excess no larger than 4 pixels. Report both criteria and the total count consistent per start. Compare on identical supported cases as well. A good projection cannot establish a unique pose or skill validity. No simulated poses or terminal grades.",
+  "groups":"Report by condition after all predictions close. Four independent parents, exact repeats and correlated sibling commands. Descriptive only."
+}

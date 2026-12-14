@@ -1,0 +1,7 @@
+{
+  "scope": "Post-selection software diagnostic on the complete closed 24-run selected motor arm of the development screen. No model updates, policy selection, qualification or grading. All three observations streams stay factual.",
+  "question": "Can the batched policy-coupled imagination decoder reproduce actual commands from a zero initial state per invocation, without injecting any recorded hidden state? Is continuity distinguishable from resetting every tick?",
+  "controls": ["carry the GRU throughout each skill","reset the GRU every tick with identical current and previous measured data"],
+  "agreement": "All seven bounded targets within 0.0001 rad and both jaw targets within 0.00002 m. Event class reported separately. Report both including and excluding invocation ticks, and per-channel maxima. Reset ablation is off-policy after first divergence. No seating result.",
+  "data": "Only sensor packets, applied command history, frozen actor parameters, public goal and clock are model inputs. Logs are separate references. Ignore all settlement labels, object state, scoring and diagnostics."
+}

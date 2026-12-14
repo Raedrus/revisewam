@@ -1,0 +1,7 @@
+{
+  "kind": "Supplementary optical diagnostic registered during collection, before opening comparison results. No new trial, fit, command, selection, or promotion.",
+  "inputs": "Only 24 original unadjusted CARRY executions, using the two wrist RGB frames and five arrival joint readings. Apply both fixed practice estimates to the untreated inputs. Target is negative signed optical arrival error. No external grade, reader verdict or PLACE evidence. No effect estimates for hypothetical executions.",
+  "comparison": "Report absolute forecast error in mm for zero, fixed practice mean, actual lift image, opposite setup same reset and rack, and other resets same setup and rack. Average absolute errors over individual donors. Use only usable matched cells and retain all incomplete cells. Report per-reset effects. Donor labels are used to group the diagnostic after per-image forecasts, never as model inputs.",
+  "interpretation": "A strong opposite-setup effect alone supports recognition of two setup regimes. Within-setup specificity requires lower error with the correct image than with other resets. Describe any gain and variation over six independent resets without extrapolating to new support geometries.",
+  "confirmation":false
+}

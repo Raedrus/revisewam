@@ -1,0 +1,20 @@
+{
+  "design": "c1682e7a338df61b02552d02d82e78d77e1be07693e0a98e108a2a9638562244",
+  "name": "2.1 independent motor evidence probe. Frozen historical one-step law at new sensor prefixes.",
+  "role": "motion_probe",
+  "seed": 214938,
+  "draws": 12,
+  "attempts": 108,
+  "goal": [0,13],
+  "joint": 1,
+  "deltas": [-0.0075,0.0,0.0075],
+  "ticks": [[1,7,20,42,64,86,108,130,152,174,196,218],[1,7,13,19,25,31,37,43,49,55,61,67],[1,9,17,25,33,41,49,57,65,73,81,89]],
+  "eligibility": "Only after closed independent policy qualification, controls and live reviewer study. Nominal actor and controls must pass on free IO/OI. This independent instrument diagnostic ends before evaluating task outcomes. It consumes no handoff or reviewer target, needs no promotion of a new instrument, and cannot authorize A/B, fit, confirmation or revision. No endpoint, task success, 2.1 learned dynamics or controller advantage claim.",
+  "assignment": "Uniformly permute tick list independently per skill. Cross all three signs with each skill on each of twelve independent parents, alternating IO/OI. Use the selected actor's sensor-only actions at every earlier tick and matched reset RGB under existing tolerances. No nominal command replay. Parent law P0 sensor embedding from a shadow on the factual prefix for PLACE only. GRASP/CARRY use unchanged actors. The shadow cannot actuate.",
+  "forecast": "All three bounded targets and each seed's prediction are journaled before the one dispatch, without knowing the assigned sign. Stop after measuring its effect. Each model sees old actor b[64], q[9], previous accepted target[9], exposure age, applied target[9] and public goal. No phase clock, reset tags, grade, pose truth or contact. Equal arithmetic mean over seeds 17/29/53. FK and gap on predicted q. Compare historical action-aware, separately fitted command-blind, hold position, last measured motion and ideal instantaneous tracking. No refit.",
+  "support": "Keep historical per-skill support for applied joint delta. Require the historical prefix limits and like-signed, realized relative command. Report unsupported, mismatched, vetoed or interrupted counts. Pairing unit is whole reset, never a dose or frame.",
+  "minimum_groups": 8,
+  "primary": "Difference of measured next-minus-current motion in the perturbed vs nominal run. Compare with the difference of each branch's own precommitted predicted changes. Primary metric is joint 1 absolute response error in mrad. All-arm mean absolute error, FK tip norm, gap, directional agreement, dose response and original next-state difference are secondary. Report command-only effect at identical nominal state separately.",
+  "statistics": "Pair signed branches with their nominal sibling. Average within reset before resampling 10000 independent parents with seed 7421. Report descriptive paired gains over blind and persistence per skill and seed, no comparison ranking or selection. No independent success credit. Retain all charged starts.",
+  "budget": "Serial. Estimated 108 restricted motion starts, two simulator workers maximum across the project. Enforce existing cold-start and reserve constraints. No redo or substitution."
+}

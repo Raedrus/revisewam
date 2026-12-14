@@ -1,0 +1,10 @@
+{
+ "role":"entry_timing","seed":2189268,"n":24,"parents":8,
+ "scope":"Separate sensor challenge for M2 and early CARRY interruption. No PLACE, no trainer, no actor update, no sensor promotion and no task credit.",
+ "reason":"The earlier free cohort had zero optically measurable invalid natural exits. Check how the same estimator responds when GRASP and CARRY execute on unobstructed starts with larger changes in orientation. Contrast an actual earlier motor exposure with the terminal handoff, without externally displacing the hand.",
+ "preparation":"Eight new free starts. Pair each magnitude of yaw in degrees (10,18,26,34) with both directions on alternating IO and OI racks. Draw the same small XY reset jitter. Randomize the three legal goals [-12,13], [0,13], [12,13] within each parent. No intervention once the actor starts. Preserve failed grasps and all unknowns.",
+ "interruption":"Keep the most recent ordinary exposure at least 24 control ticks before the CARRY finish. This is an offline probe chosen by a future timestamp. It cannot be a deployable clock. Neither it nor the terminal decision alters a trajectory. Treat these as repeated measurements, not extra independent parents.",
+ "evaluation":"Lock the existing estimator, revised multiview, wrist-only and revised multiview with the workspace veto before opening the oblique reference or blind annotations. Reuse the original thresholds, corruption tests and three-camera reference. No physical scores. Use the same read-only procedure for the separately assigned face_live arrivals if that study becomes eligible, with no reuse as training.",
+ "interpretation":"Use the original handoff criteria for complete terminal attempts within each population. Never pool interrupts with natural arrivals. A different heading envelope does not fill a missing nominal class. A valid handoff also does not establish that the actor can seat the part.",
+ "confirmation":false
+}

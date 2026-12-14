@@ -1,0 +1,14 @@
+{
+ "version":"21-H2",
+ "decision":"One disjoint sensor study after observing unrelated orange regions in wrist crops. No PLACE dispatch, scorer, reviewer or simulator labels.",
+ "deadline":"2026-12-14T17:43:54+08:00",
+ "seed":21514219,"workers":1,"lease_margin_s":180,"reserve_vram_mib":4000,"reserve_bytes":16000000000,
+ "draws":{"foreground_cal":8,"foreground_challenge":16},
+ "goals_mm":[[-12,13],[0,13],[12,13],[32,13]],
+ "training":"Only the original 48 handoff_fit starts and blind sensor references. Use exactly the original models, losses, three seeds and steps with foreground.windows. Parent actors remain frozen.",
+ "compare":"Original entry instrument and original learned multiview, refit wrist and multiview, and new multiview vetoed by the preregistered wrist-fit workspace projection check. Primary is the vetoed arm. Compare on the same clean or corrupted packets. No selection or retuning.",
+ "calibration":"32 fresh ordinary handoffs only. Reuse the original calibration formula, evidence limits and testing thresholds.",
+ "challenge":"64 fresh arrivals. After recording each ordinary arrival, perform a scripted, bounded 50 mrad joint-one displacement over 15 steps and hold 9 more ticks. Both directions balanced. No further skill call. A diagnostic of entry validity, never learned execution credit. Preserve all attempted starts and evaluate ordinary and displaced packets separately. A displacement does not label a case.",
+ "reference":"Lock every estimator before revealing independent oblique reference or blind visual votes. Use the original three-camera optical reference and 10 mm rule. Count unknown accepted as errors. Preserve nominal gate. Report a separate combined sensor stress test by support regime and parent. Displaced negatives cannot substitute for missing natural negatives or authorize deployment.",
+ "perturb_rad":0.05,"ramp":15,"hold":9,"confirmation":false
+}

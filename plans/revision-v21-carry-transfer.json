@@ -1,0 +1,10 @@
+{
+  "role":"carry_transfer","seed":2187421,"deadline":"2026-12-14T17:43:54+08:00",
+  "workers":1,"lease_margin_s":170,"reserve_bytes":16000000000,"reserve_vram_mib":4000,"minimum_remaining_s":880,
+  "question":"Does the fixed practice-only CARRY calibration transfer to the existing 4 mm stop on a 2 mm support? This gap was absent from the 24 practice starts. It is an existing development condition, not a novel evaluation fixture.",
+  "source":"Unchanged and image-conditioned CARRY. Use the same checkpoints independent of prior motor or optical outcomes. No training, parameter choice or promotion. Original GRASP, handoff, P1, centered intent at 13 mm and physical setup. This is an out-of-practice stress test with fixed actors, not deployment.",
+  "procedure":"Register before reading any CARRY comparison results. Six new independent parents, both racks, both variants randomized within each common reset, 24 slots. No retries. Match as before. After the independent reviewer study has finished acquisition, launch only if the time reserve is met. If not, preserve this as the next experiment.",
+  "primary":"Within matched pairs with both stable wrist estimates, compare absolute arrival X error in mm on the two policies. Include coverage, per-parent differences, the held-out camera check and every stop. The sampled gap and variant are experimenter choices only. Neither enters any sensor packet.",
+  "secondary":"Lock all frozen reviewer predictions and the independent RGB reference before scoring. Use the visual-only broad reader as the optical outcome, with the same motor checks. Then compare audited successes on all starts, gains and losses within matched pairs and counts of parents with gains on both racks. No tuning, no selection, no new motor update, no M5.",
+  "confirmation":false
+}

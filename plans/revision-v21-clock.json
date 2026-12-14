@@ -1,0 +1,13 @@
+{
+  "role": "actor_rollin_fit",
+  "scope": "Exploratory response to retrospective coverage miss. No actor selection, validation, threshold selection or motor authority. Outcomes and prevalence of this fit set were previously inspected.",
+  "unit": "leave one reset group out, all four intents held out together",
+  "query": "At PLACE entry estimate occurrence and timing of opening. At first confirmed opening estimate occurrence and delay of first subsequent dip. Condition on surviving to the query. Mask H unknown, retain observed dips even on abort.",
+  "sensors": "previous 5 encoder observations ending at query, previous applied target, most recent available wrist detail and fixture reduced to 12x12 RGB, no identity, time feature or future",
+  "contrasts": ["all fit references","three nearest by joints","three nearest by joints and RGB"],
+  "distance": "RMS difference per block divided by median nonzero pairwise RMS in outer train, sum equal blocks",
+  "k": 3,
+  "width": 9,
+  "timing": "most populated 9 consecutive future observation ticks starting at delay >=1, earliest maximizer, empty if no positive reference",
+  "metrics": "Brier on observed occurrence, interval recall among events, fraction of decisions wasted on no event, censored counts, paired group differences"
+}

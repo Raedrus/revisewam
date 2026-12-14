@@ -1,0 +1,19 @@
+{
+  "title": "Independent action headroom and observation study. No fit, repair, routing or qualification.",
+  "design": "c1682e7a338df61b02552d02d82e78d77e1be07693e0a98e108a2a9638562244",
+  "role": "contrast_probe",
+  "seed": 214994,
+  "draws": 4,
+  "repeats": 2,
+  "attempts": 128,
+  "menu": [[-12,13],[0,13],[12,13],[32,13]],
+  "setups": [["free",null],["flat2",16]],
+  "layouts": ["IO","OI"],
+  "entry": "After one closed nominal test and descriptive controls with supported nominal behavior, one closed live reviewer assessment and one independent motion study. No M2 promotion, no A or B training records. The old arrival test, P1 motor bundle, physics and all status rules remain frozen. The level support is an unqualified diagnostic condition. A failed online reviewer never provides a label. No changes to the handoff filter or actor.",
+  "design_unit": "Four new independent parents crossed with both rack layouts, both pickup setups, two independent resets at the same parameters, and the complete four-offset menu. Each layout runs separately. Uniform random permutation of the sixteen starts within each parent and layout. One shared initial sensor frame only within a repeat and only within registered motor-screen matching limits. Fresh encoder states always, new images thereafter. Record fresh initial images. No repeated panel or replacement.",
+  "cost": "128 attempted executions including every abort and unmatched reset. No extra held-state preparation. Use one simulator, reserve 16 GB disk and the original 150 second deadline margin. Native exposure streams on draw zero repeat zero only. Retain comparison RGB at both lift and arrival for optical diagnosis, never passed to an actor.",
+  "reference": "Finish every action first. Anonymous paired near and workspace settlement review with the independent optical outline reference, same s m u protocol as the staged reviewer. Retain disagreement as unknown. Apply the unified event reducer including final clearance. Count geometric negatives only with confirmed opening and clear withdrawal. No automatic feedback or training. PhysX grades available only after sensor table and contrasts close, solely to report disagreement.",
+  "questions": "How many seats can any selection gain over the centered command? How many goals have different outcomes on exact repeats? Do opposite fixtures reverse any pair at fixed pickup configuration? Are there genuine visible misses after opening and clearing the tab? Can new support make a noncentral command necessary?",
+  "primary": "For each complete matched four-arm menu, count a centered rescue only if the center is a known failure and another intent a known success. Report the optimistic within-menu hindsight upper benchmark separately. A repeated rescue requires the SAME alternative to win and center to fail on both repeats. A useful exception to center requires a repeated rescue on at least two independent parents in the same layout and support. This is a diagnostic of headroom and cannot certify learning or identify a policy.",
+  "secondary": "Give per-layout and per-support sensor outcomes and physical audit, full history of paired rescues, unknowns, unmatched starts, parent-level repeat concordance and IO/OI reversals, and leave the fixed command best across the panel visible. A reversal requires the same pair to flip on both repeats, with each comparison matched. Also require at least two independent parents with both classes of eligible geometry to pursue conditional seating. No stopping on interim scores."
+}
