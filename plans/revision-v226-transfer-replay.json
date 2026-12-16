@@ -1,0 +1,9 @@
+{
+ "id":"v226-I06-R",
+ "parent":"c75f56eb1979884227e74cc3317495a0542643860cc1426ce314e4ec1c36699f",
+ "timing":"After the I-06 numerical audit and factual results. No new data, decisions for the robot, optimization change, metric selection or changes to the original files.",
+ "defect":"A floating-point sum of constant conditional payoffs can differ by a last bit across actions, giving spurious winners to disconnected controls. Recompute every registered combination as the value at the first supported cell plus a normalized expectation of the differences from that value. Use canonical physical tie order. Preserve the earlier record and report all decision changes, including affected controls. Do not mask a near tie using a tolerance.",
+ "representation":"Compare original post-handoff codes to nearest four-cell assignment with that same observed hand. Also compare the predicted mean of the four representatives, the registered expected payoff, the continuous point estimate and the original hand on fixed factual starts. All later evidence remains diagnostic only.",
+ "execution":"Reconstruct the primary bilinear, four-cell, combined model with the signed I-05 and I-06 training fingerprints. Require agreement with all fixed training commitments. Run all 42 native reset observations through a new single-observation process with no archive row, assigned action, future input or outcome. Seal scores before the selected GRASP actor invocation. Compare every score against batch reproduction within 1e-6 and require the exact same physical goal. Cross-check actor proposal and mock readback. Bind recorded actuator readback only after the prediction lock, and only for exact goal matches to the historical execution. Mismatches earn no factual response. This check earns no physical planning or routing claim.",
+ "permission":{"motion":false,"new_fits":false,"tuning":false,"promotion":false,"seating":false,"confirmation":false}
+}

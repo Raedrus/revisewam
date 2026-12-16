@@ -1,0 +1,7 @@
+{
+ "id":"v226-I07-replay",
+ "parent":"bd09bafcd335631bd2291ca78116d7dbcc0b53a36a2dc875ef52f5686314925b",
+ "scope":"Mechanical verification after inspection of the results. No data collection, optimization change, deployment, scoring access in the selector, or promotion. Restore the exact committed prior and scene tilt. Reuse the original primary bilinear scorer and the combined four-group predictor for all 42 native starts.",
+ "checks":"Require seven identical intent bytes and a choice matching the committed primary for every start. Check all scores within 1e-6 of batch and the joint mass reconstructed from the nested factors. Use a write-ahead decision journal and isolated BC05 actor with mock register. Only where the new choice exactly matches the original executed goal, reproduce every GRASP command and compare the actuator readback. Keep all failures and credit no new physical trial.",
+ "deadline":"One finite replay of all assigned starts and repeat for verification. A mismatch invalidates that claim."
+}

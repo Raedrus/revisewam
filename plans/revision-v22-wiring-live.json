@@ -1,0 +1,10 @@
+{
+  "purpose":"M1 single fresh model-selected grasp in Isaac Sim. End at first learned finish, veto, failure or 480 ticks. No retry and no counterfactual executions. Never assess seating here.",
+  "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "selector":"696939697acfa540e0f60251112e08f72076992db8c03d5b784b4fbc8f735314",
+  "actor":"b0ab669c63cb0fe0df4e22d81dddbae68aa27c912a83495fe4e2a396815dcf73",
+  "seed":22121507, "layout":"IO", "free":true, "n":1,
+  "nominal":"One uniform reset under the standard ±2,3 mm and ±4 degree jitter. Draw sealed before launching, no scene, stage, command or time field to selector. No alternate start. All seven x,z offers in fit-plan order. Two non-GRASP actors are unqualified and must be marked unavailable. A failed localization or occupied hand abstains. This is a grasp intent test only.",
+  "no_training":true, "confirmation":false, "workers":1, "min_host_mib":14000, "min_device_mib":12000, "min_free_bytes":13500000000,
+  "grading":"Lift evidence is the original encoder rule on learned finish, inclusive 18–30 mm gap and FK tip at least 110 mm. Record failure. Verify each decision before decoding, every actor command exactly in stripped replay and a separately loaded original GRASP, applied target matches setter and backend readback, exactly four substeps. No privileged grading or other trajectory. A proven actuator path and the lift outcome are separate verdicts."
+}

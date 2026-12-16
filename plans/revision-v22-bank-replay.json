@@ -1,0 +1,6 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "screen":"03a2b7601ee94ecc9df7d6c5084346d8a91188bc762c5703cd901c8c6bb7227c",
+ "training":false,"live":false,"confirmation":false,
+ "purpose":"First archived P1 actor validation sequence in schedule order. Feed only its causal actor packets to an isolated worker without file or network reads. At each tick copy the recurrent states, run a preview and compare the independent execution, original motor log, guard and each historical applied target. Preserve all P1 members. This test supplies no supervision, success credit, routing proof or competence qualification."
+}

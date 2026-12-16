@@ -1,0 +1,11 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "scope":"M2 demonstration feasibility under sections 5.2 and 9.3. All records are training-only demonstrations, excluded from all comparisons, routing and assessment. No release of another motor panel or automatic model update.",
+ "role":"demo_fit","parents":4,"trials":40,"seed":22121531,"workers":1,
+ "confirmation":false,"promotion":false,"external":false,"fit_weights":false,
+ "goals":[[12,13],[12,17],[22,13],[32,13],[32,17]],
+ "question":"Can the original sensor-based demonstrator supply release and successful clear-withdrawal targets after the frozen joint CARRY? Prior training had zero opening targets among 40 outer demonstrations, 12 BC05 roll-ins and 8 P1 roll-ins. Use four completely fresh parents, two familiar layouts and five assigned intents. At +12 both heights are controls. The three outer commands are assessed individually. No hidden success or simulator grade may be read.",
+ "authority":"The frozen GRASP and two-axis CARRY actors end at the arrival. The same new optical gate must admit the hold. Only in this teacher collection, use the original execute_place teacher initialized by the original reset RGB localization and lift wrist correction. It sees current encoder feedback. Charge all stops and record its entire trace including withholding and withdrawal. Lock the frozen clean four-frame RGB call after 45 held ticks. No override of the opening rule or second attempt. Never dispatch this demonstrator from a learned model or include these demonstrations as successes of a policy.",
+ "evidence":"Count separately for each goal, each rack and each parent. A positive example requires the measured release, unassisted clear withdrawal and clean RGB seat call. At least two independent parents on each rack for an outer intent must show this before treating it as a replicated demonstration target for that intent. Preserve all failed and unknown attempts. Missing support precludes a supervised coverage claim. No extrapolation from the two controls, no transfer between intents, no claim of physical impossibility.",
+ "resources":"One simulator. Require 14000 MiB host RAM, 12000 MiB GPU, 20 GB disk at launch. Stop before a lease under 5000 MiB host RAM or 15 GB disk. No retries of consumed starts."
+}

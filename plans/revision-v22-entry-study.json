@@ -1,0 +1,28 @@
+{
+ "name": "M2 sensor and motor screen. Development evidence on frozen arms only",
+ "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "seed": 22121525,
+ "parents": 4,
+ "workers": 1,
+ "confirmation": false,
+ "place": false,
+ "terminal": false,
+ "training": false,
+ "arms": [
+  "anchor",
+  "previous",
+  "constant",
+  "x",
+  "both"
+ ],
+ "normal": "Four independent fresh parents crossed with IO/OI, two pickup conditions, all seven x,z commands and five versions, randomized within parent and rack. 560 new starts. Original reset and sensor cadence, fresh independent executions. Every failure counts. Calibration parents, response-fit parents and historical draws excluded. This is a motor intervention with assigned intents. There is no planner credit.",
+ "stress": "32 separate fresh starts under the arrival-only learned actor. Eight additional independent parents crossed with two pickup conditions and two racks. Public X destination perturbations of -15,-12,+12,+15 mm rotated across groups, centered 13 mm grasp. Never show these requests to the handoff check. Measure actual invalidity against the original station optically. These are induced challenges, never natural negatives. No change in X correction guard.",
+ "motor": "Anchor is the 2.1 arrival-only CARRY. Previous is the earlier pre-opening calibrated correction. Constant, learned X alone and joint X+pitch use the locked new fit and exactly the same visibility, distance and total-change constraints. All motor requests are decoded in an isolated worker. Reference posture and pitch limits remain fixed. Every command has a backend readback. End before PLACE. No retries, no training on these starts and no assessment-based corrections.",
+ "readout": "Run frozen H2 and the partial two-view sensor on the same arrivals. Aggregate by arm, condition and rack with identical assigned denominators. Use separately blinded comparison RGB plus wrist and the independent workspace veto for the optical reference only after all candidate predictions are locked. Require visual possession through the independently supported silhouette spanning the gripping site, gap 18-30 mm, height within 10 mm of 90 mm and XY error <=10 mm. Ambiguous reference means unknown. No true pose or privileged scoring. Apply blackout, missing-strip and occluded descendants of each actual arrival. No updates on any of them.",
+ "scope": "Report all seven intents and both families separately. Blind inference never gets role, parent, intervention ID, comparison RGB, outcome or fixture code. Arm assignment is an external choice of frozen controller, with no assignment passed as an observation. Two handoff instruments see the exact same trajectory, no feedback into assigned motor motion.",
+ "measure": "Primary comparisons on natural starts are BOTH vs X at fixed handoff for optical pitch and X, BOTH vs ANCHOR for handoff coverage and lost valid entries, and partial vs H2 on BOTH and ANCHOR. Previous and constant arms are explicit controls. Include all per-parent wins, losses, unknowns and unexecuted attempts. Joint endpoint errors are descriptive on shared measurements only. Keep completed motion separate from verified valid entry.",
+ "exits": "Evaluate the original handoff requirements per family, separately for each arm. At least four parent groups, eight reference poses, two naturally invalid arrivals, zero accepted invalid or unresolved arrivals, >=75% known valid coverage, median center discrepancy <=3 mm and >=90% rejection of blackouts. For both candidates require zero unsafe actuator substitutions. At least 75% admissions per lift is an additional motor floor. Keep 48/56 descriptive. Induced challenges must reject every measured invalid, with >=8 known invalid per family for an informative stress screen. No transfer of counts to natural negatives.",
+ "motor_eligibility": "BOTH must reduce supported absolute pitch against X-only and anchor on common measurements on each rack (at least two independent parents each), not increase supported mean absolute X error vs anchor on common measurements, and lose no verified free or centered admissions compared with the baseline handoff on anchor. No promotion if unqualified or inadequate common support. This screen alone cannot qualify PLACE, M3, M4 or M5.",
+ "budget": "Serial only. 592 assigned starts total including stress. 14,000 MiB available host RAM, 12,000 MiB GPU and 20 GB free disk at initial launch. At least 5,000 MiB host and 13.5 GB disk between starts. Any incomplete lease remains consumed.",
+ "matching": "Retain every start. Restrict directional pose comparisons to common measurements with sensor localization within 2 mm, angle within 2 degrees, and maximum joint difference within 0.0001. Apply both rack-specific direction checks to each family. Show incompatible counts. Unsafe admissions include unresolved measurements on stress as on ordinary starts."
+}

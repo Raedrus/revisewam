@@ -1,0 +1,10 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "phase":"M2 measurement-response intervention. This arm is deliberately assisted and cannot qualify skills.",
+ "role":"intervention_test","seed":22534,"parents":3,"trials":24,
+ "training":false,"selection":false,"promotion":false,"confirmation":false,"external":false,"review":false,
+ "reason":"Three closed-hand finishes in a single motor-practice group and 22 of 44 archived prefixes reaching finish when both finger channels were held closed. Test replication on three untouched groups. Do not use simulated or synthetic counterfactual labels.",
+ "design_control":"Each group covers IO, OI, +12 mm by 13 and 17 mm and both conditions in randomized order per rack. The two heights at this offset each had 8/8 instructor openings in the signed training data. This is a selective sensitivity test only. Preserve all 24 assignments and all stops, with no replayed commands and no retries. Matched starts have separate actual executions.",
+ "conditions":"Reference uses the frozen extra_demo actors on all channels. Refusal is a separate assisted simulation experiment, holding only the PLACE finger target at 2 mm per finger through the existing bounds. Log each proposed action before replacing the finger component. No override of arm, termination or veto, no simulated jam, joint-state injection, or claim that applied opening failed. Supply the actual previous target to the isolated actor. This is a refused request, not a fault in an actuator executing a valid opening command.",
+ "decision":"Require both arms to request at least 45 mm total, the normal arm to finish after a measured opening, and refusal to finish despite a continuously held 16 to below 45 mm measured gap and a finish pose at least 20 mm above the minimum measured tip height. Require at least six such pairs covering all three groups and both arrangements to motivate learning a withdrawal correction on disjoint practice. Also report unpaired counts and actual actuator readback. No grade, fitting, model selection, confirmation, or additional eligibility."
+}

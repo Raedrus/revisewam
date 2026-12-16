@@ -1,0 +1,11 @@
+{
+  "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "scope":"M2 motor development on the supported pickup family. Test whether a learned optical goal reaches real handoffs with the new joint support. Keep model fitting separate from movement authority.",
+  "role":"actor_valid","parents":6,"seed":23365,"trials":144,
+  "arms":["anchor","constant","x","both","prior_same_support","previous"],
+  "assignments":"Six new disjoint reset parents, each crossed with both racks, +32 at 13 and 17 mm, and all six controls. Shuffle the 12 siblings per rack within each parent. No retry, no replacement. The host assigns GRASP intent and CARRY variant. The isolated sensor process derives all variants without receiving the assignment, writes or a trial identifier. Persist the chosen request or refusal before the first CARRY call, verify the complete command chain. No PLACE.",
+  "endpoint":"Frozen sensor-only admission per assigned start after source closure. Include all range, support, visibility, lift, controller and boundary failures. Report individual paired wins and losses, per-rack and parent totals, optical distances and matched forecast residuals.",
+  "criteria":"Assess both and prior_same_support separately. At 13 mm require more admissions than previous, horizontal-only, constant and reference, matched gains versus previous on both racks across at least three reset parents and no admission deficit versus previous at 17 mm. A new-fit-specific result also needs more low admissions for both than prior_same_support and no high deficit against it. Report all even if negative. No qualification or deployment. An isolated shift in forecasts or first commands cannot pass.",
+  "film":"First parent, low and high intent on both racks, previous versus prior_same_support versus both. All failures included.",
+  "training":false,"external":false,"promotion":false,"confirmation":false,"routing":false,"place":false
+}

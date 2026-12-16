@@ -1,0 +1,11 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "name":"M2 sensor-only PLACE learner-state collection under section 5.2",
+ "role":"actor_rollin_fit","parents":3,"trials":42,"seed":22121548,"workers":1,
+ "promotion":false,"confirmation":false,"external":false,"review":false,"fit_online":false,
+ "admission":"Only the predeclared three-member optical_frame clone passing the teacher-forced prerequisite after an eligible double-checked demonstration family. All 32 ordinary decoder entry equivalence checks and the original M2 family gate must hold. No substitution.",
+ "assignment":"Three disjoint parents, IO and OI, all seven commands per rack in shuffled order. Supported pickup family only. These are charged practice starts with assigned goals and order. No task or success comparison. No replay of failed trials, no recovery by any instructor. Only learned commands drive the robot. Record exact readbacks and verify every upstream and PLACE prediction from the recorded sequence. Keep all aborts, refusals and unsuccessful prefixes.",
+ "input":"GRASP and both-axis CARRY original sealed actors, same optical handoff, raw six optical parameters sent once to isolated P1 at entry only if admitted. No additional input during PLACE, no mode latch or runtime corrections. No task verdict, comparison image, geometry truth, reviewer, stage clock or fixture identity on any model interface.",
+ "corrections":"No live teacher. After replay, allow independent one-step sensor-only demonstration queries for recorded learner states. Use actual measured histories, including failures, and only before-action information. Mask unavailable labels and never copy the learner as its teacher. No outcome selection. A subsequent parameter fit requires separate registered authority.",
+ "resources":"One simulator. Check 14000 MiB free host, 12000 MiB free GPU and 20 GB disk before launch, 5000 MiB host and 15 GB disk before each lease. No confirmation, selection or evaluation reuse."
+}

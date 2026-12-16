@@ -1,0 +1,63 @@
+{
+  "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "role": "opportunity_dev",
+  "seed": 24420,
+  "parents": 4,
+  "trials": 112,
+  "repeats": 2,
+  "actor": "a6094cfe53831813c56811c357f2fbf5767633db774a594cdabe2f4b47f73557",
+  "intents": [
+    [
+      -12,
+      13
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      22,
+      13
+    ],
+    [
+      32,
+      13
+    ],
+    [
+      32,
+      17
+    ]
+  ],
+  "layouts": [
+    "IO",
+    "OI"
+  ],
+  "mode": "free",
+  "gap": null,
+  "order": "One worker, IO then OI. Independent reset per start. Shuffle 14 siblings per parent and layout with seed+1. Keep every start. No replacement.",
+  "matching": "Check each sensed start against the first chronological reset in the same parent and layout using the original pose, axis and encoder tolerances. Incompatible rows cannot witness a reciprocal effect. All original assigned intents are offered at reset. Unsupported handoffs are charged downstream failures.",
+  "primary": "Use 2.2 opportunity.screen on locked full-chain sensor Y. At least one pair with two wins versus two known failures per parent in at least two parents in one layout and the reverse in at least two parents in the other layout. Require adverse headroom >=0.25 over the best fixed action after giving unknowns to each fixed action.",
+  "diagnostics": "Report all fixed actions and heights, all-failed and uncertain menus, strict all-pairs reset sensitivity, between-layout vs within-layout RMS of frozen nest crops, leave-one-parent-out fixed-by-layout performance, and clear S misses after measured O and W. No labels are fed to a controller.",
+  "evidence": "Require at least three confirmed seats and three clear RGB misses and >=85% known RGB on eligible open, clear, settled withdrawals per layout. Require between-layout median nest RMS above within-layout median on each parent. Optical unknowns get no task credit. Report separate independent post-lock physical scores, adverse headroom, and every disagreement. Any false seat rules out a clean result. Never promote from scoring.",
+  "min_adverse_headroom": 0.25,
+  "min_coverage": 0.85,
+  "min_per_class": 3,
+  "film": "First parent, first repeat of each of the seven intents in listed order, both layouts side by side including every failure.",
+  "training": false,
+  "promotion": false,
+  "routing": false,
+  "confirmation": false,
+  "external": "post-lock scoring and ruling out explanations only",
+  "policy": "P1",
+  "baseline": "691752e4691d87c358f2857482caaf1c4369defda4effde8b945ee91eb30633f",
+  "fixture": "Candidate B, single shared central obstruction at z 25–35 mm",
+  "stop": "Final exploratory screen. No further motor or geometry loop. No training on this panel."
+}

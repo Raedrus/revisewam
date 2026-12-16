@@ -1,0 +1,11 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "phase":"M2 assisted training only, independent jaw supervision on learned arm roll-ins",
+ "seed":22519,"parents":4,"trials":56,"role":"actor_rollin_fit","external":false,
+ "review":false,"promotion":false,"confirmation":false,"fit_online":false,
+ "why":"First teacher opening occurs only after a request in at least a third of the previous eligible prefixes. A withdrawal target is not independent evidence that opening was appropriate. A weight-only projection failed. Isolate the label source before another training change.",
+ "scope":"Four fresh reset parents, both arrangements and all seven supported-family intents. Preserve the entire denominator. No placement grades, simulator labels, or reviewer. No qualification. Keep upstream, optical instrument, P1 arm motion, termination, and all generic vetoes. Record both learner and instructor on every PLACE invocation. Only during this signed practice, execute the independent instructor jaw instead of the learner jaw. Leave it out of all policy workers, unassisted runs and deployment.",
+ "teacher":"Use the existing demo_fit yaw reference from admission RGB, public destination and measured forward kinematics. Wait for six successive low-motion in-tolerance samples after the alignment interval, with a held gap. Keep the teaching jaw open through withdrawal once requested. No forced opening on timeout. Mark lost holds ineligible from first loss. The learner receives only its usual causal sensors and actual previous actuator command.",
+ "audit":"Regenerate all isolated policy calls, correction targets, sequence of ordinary guards and actuator readbacks. Require teacher consistency with existing causal query up to first command. Record no request, early and late disagreements and states where staying closed exposed missing observations. No counterfactual seating or action benefit claims.",
+ "eligibility":"Allow a new offline timing study only after complete reconstruction, at least 24 independent teacher openings (including at least four on each reset parent), at least eight on each rack, and at least six teacher releases following an earlier actor request across at least two parents. Count only acted requests before a lost hold. Charge early stops. One allocation and no replacement."
+}

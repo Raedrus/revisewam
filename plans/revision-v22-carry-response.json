@@ -1,0 +1,13 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"carry_response_fit", "seed":22121512, "parents":12, "count":120, "workers":1,
+ "confirmation":false, "place":false, "terminal":false,
+ "purpose":"Phase B development. Identify the local response of the learned CARRY policy to X and pitch requests. No routing/selection claims. Policy and actuator limits fixed. No PLACE, reviewer, external grade or replacement starts.",
+ "schedule":"Each independent parent receives a centered and one balanced noncentral intent across five requests. Three parents per family x rack. All siblings belong to training. Reacquire all sensors after each reset. No feature or label from the assignment except the public commanded action.",
+ "noncentral":[[-12,13],[12,13],[12,17],[22,13],[32,13],[32,17]],
+ "interventions":[[0,0],[-2,0],[2,0],[0,-4],[0,4]],
+ "motor":"Use unchanged BC05 GRASP. Use frozen learned arrival-calibrated CARRY weights. Extend the decoder goal with signed X and world Y rotation-vector pitch. Train by separately randomized goal perturbation only. Command every tick through the actor, no imposed waypoint or velocity. Zero change must reproduce original output. Arm increments, joint limits, 12 mm total adjustment, 8 degree pitch cap and prior termination tests unchanged. No post-hoc angle correction.",
+ "instruments":"Predict commands in isolation. Compare the two-view partial estimator on ordinary wrist and workspace RGB plus measured joints. Convert to world coordinates by FK. Preserve unknowns. No auxiliary view in any fit or controller. Measure directed slope per complete matched pair. Report command, tip, object motion, slip, timing and stops. External camera is reserved for validation. Exclude true transforms, unknown labels and prior test rows.",
+ "fit_gate":"Each axis requires at least 8 paired optical responses over 6 parents, from both free and supported families. At fixed X require pitch command differences above 1e-6 radians in actor output on matched inputs, median world hand pitch response above 0.25 deg/deg with at least 75% same direction, median tab pitch response above 0.25 deg/deg. For X require the same support, hand and tab medians above 0.25 mm/mm and 75% hand sign agreement. All observed outputs must retain the actuator contract. If response fails, no two-axis promotion. Preserve examples for separate actor refit on training-only data.",
+ "resources":"One worker serial, reserve >=14000 MiB available host before launch and >=5000 between starts, >=12000 MiB GPU and >=13.5 GB disk at launch. Consume on start. No retries. Any interruption closes the affected start."
+}

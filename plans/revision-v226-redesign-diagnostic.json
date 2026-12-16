@@ -1,0 +1,7 @@
+{
+ "scope":"I-09 secondary diagnosis on the same observations. Prespecified before restoring projected inputs, fitting, decoding or scoring I-09 data. No change to the signed optimizer comparison or feedback path. These outputs are unavailable to the models.",
+ "question":"Do the four paired image coordinates retain effects that repeat across different rack exposures? A repeatable condition cue is weaker evidence than prediction of the actual observed grip change.",
+ "units":"One registered test parent and command, both racks, both preparations. Use only exact, usable, matched simultaneous pairs from the two layouts. Count missing comparisons. Do not merge unaligned reader coordinate systems.",
+ "metric":"For each parent and grasp, let a and b be supported minus free for IO and OI respectively. Report positive dot products and median 2(a dot b)/(a squared plus b squared), with zero at a constant representation. Use the raw frozen DINOv2 key, the old and new projected and training-standardized four image features separately for each diet, the RGB-derived tab height, observed hand codes and all predicted grip changes. No class or condition label enters prediction.",
+ "transfer":"Compute the error when predicting the supported-minus-free code change on one rack and scoring against the change on the opposite rack, average both directions, and retain each parent equally. Detections of differences in RGB or image features are never scored as task rescues."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "v226-camera-I04",
+  "timing": "Exploratory after I-03 and inspection of previous station summaries. Freeze before the first crossed replay of the stored measured hands. No independent validation credit.",
+  "predictions": "e92fd661cc481de333e439fb5b5c4f15d46573e68c3c73e0515924ee5e771ded",
+  "data": "All 56 B_old_fit sealed hand and station sensor packets from four historical Candidate B parents. All 72 I-03 station-only fresh views, six parents on original racks. Do not attach an outcome to a fresh static view. No held-out role, seating, physical score or simulator access.",
+  "worker": "Use the frozen three both, three hand-only and three fixture-only heads as archived. No fitting, threshold changes or selection. All hand versus all station queries. Archived frozen four-representative release scores must agree on the original observation. Sign tensors before linking historical sensor outcomes or grouping by layout and parent. No repeated measurement of a motion.",
+  "tests": [
+    "Replay the original conditional release forecast using measured hands and then replace only one input at a time using every other parent on the same nominal rack layout. Measure changes in prediction, rank of dependence and factual opening Brier disruption. No new label on any swapped pair. Evaluate predicted opening times conditional withdrawal against the original joint event only where observed.",
+    "Compute balanced hand, station and interaction fractions of conditional joint forecast variance over the crossed grid separately per layout. Compare with the measured hand and station interventions and archived unimodal fits. No interpretation of a swapped combination as an actual execution.",
+    "Keep the original measured hands, replace only station data by all 72 unmodified rack captures and quantify saturation compared to four representative codes. This cross-domain check cannot distinguish one contributor to a fixture shift from another.",
+    "With the original I-03 grip laws, station payoffs and survival, compute sensitivity bounds on the actual support for every observation and every arm. Explore odds-ratio caps 1, 2, 4, 16, 256 and a free simplex. Report possible switches and attainable upper score envelopes, with the neural parameters held fixed. Use a shared per-hold payoff across actions for response-only bounds. No repairs selected or committed."
+  ],
+  "roles": ["B_old_fit", "intervention_test"],
+  "odds": [1,2,4,16,256],
+  "permissions": {"fit":false,"selection":false,"motion":false,"deployment":false,"seating":false,"confirmation":false}
+}

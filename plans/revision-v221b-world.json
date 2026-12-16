@@ -1,0 +1,12 @@
+{
+  "scope":"Offline engineering of the two upstream short-horizon dynamics models on the legacy BC05 training archive only. No eligibility, transfer, task policy or deployment claim. The concurrent B opportunity study, the 2.1 and 2.2 evaluation cohorts and every B placement are inaccessible to fitting.",
+  "archive":"fb2722ac5330173ebf6061216a09039ea2ba535a4c7ddd124b9d264d9ba26ad7",
+  "actor":"691752e4691d87c358f2857482caaf1c4369defda4effde8b945ee91eb30633f",
+  "role":"A_fit", "train_draws":[0,1,2,3,4,5], "diagnostic_draws":[6,7],
+  "assigned":112, "skills":["GRASP","CARRY"], "horizons":[1,2,3,6,9],
+  "seed":22110, "updates":480, "per_parent":16, "lr":0.002,
+  "inputs":"Only the recorded causal actor belief, measured joint history and prior target, camera exposure state, frozen actor visual features, sensor-derived public goal and proposed bounded motor command. Recompute wrist/scene features with the frozen DINOv2 model. No intent assigned by a trial label, no simulator state and no post-handoff outcome as input.",
+  "supervision":"Same frozen GRU and FK for both arms. Fit joint increments, exposure feature increments, exit and next-command consistency. Equal parent sampling and uniform trajectory then prefix within a parent. Cycle short windows 1,2,3. Alternate recorded commands and freely decoded commands. Censor observations at the first disagreement under the original 0.1 mrad and 0.02 mm rule. No across-skill windows. All charges remain accounted for.",
+  "comparison":"ActionDynamics21 versus command masked at matched initialization and identical batches. Test all complete nine-tick windows of the two held training parents at 1,2,3,6,9. Report prefix agreement on guard, command, event and exposure, and next-joint error on recorded actions. Descriptive diagnostics only. Archive previously used for commissioning, no independent confirmation. No tuning or deployment.",
+  "confirmation":false, "external":false, "live":false
+}

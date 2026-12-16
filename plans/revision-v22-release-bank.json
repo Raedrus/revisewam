@@ -1,0 +1,6 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"actor_valid","live":false,"training":false,"promotion":false,"confirmation":false,"external":false,
+ "scope":"M2 software compatibility only, using the full, already recorded 42-start development subset of the selected extra_demo policy. No new selection. Use only signed inputs. Run an isolated single bank with the fixed learned GRASP, two-axis CARRY and three-member optical P1. Shuffle episodes with seed 220813. Play forward by tick within each. No future fields, step labels beyond the recorded invocation, simulator service, grades, writes or demonstration functions.",
+ "check":"For every decoder call compare the private preview against a fresh bank call, the historical raw output, guarded target and actual actuator write. Require exact equality and unchanged decisions. Independently decode from the imagined actor state through analytical PandaFK and the policy rollout proposal function. Require the same discrete events and tolerate at most 100 microradians per arm joint and 20 micrometres per finger on the bounded first-row command. Report numerical failures, no threshold tuning. No credit for learned routing, dynamics improvement or motor eligibility."
+}

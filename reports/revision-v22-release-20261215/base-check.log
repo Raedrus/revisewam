@@ -1,0 +1,41 @@
+{
+  "mode": "portable",
+  "source_files_verified": 206,
+  "unavailable": [],
+  "wiring": {
+    "intent_mm": [
+      -12,
+      13
+    ],
+    "commands": 249,
+    "lift": true,
+    "seating_tested": false
+  },
+  "panels": {
+    "carry-response": {
+      "assigned": 120,
+      "parents": 12
+    },
+    "handoff-cal": {
+      "assigned": 56,
+      "parents": 8
+    },
+    "entry": {
+      "assigned": 592,
+      "parents": 12
+    }
+  },
+  "official_gate": "M2 open",
+  "confirmation": false,
+  "verified_entry_commands": {
+    "grasp": 144379,
+    "carry": 63375,
+    "written": 207754
+  },
+  "entry_screen": false,
+  "diagnostics": {
+    "training_only": 40,
+    "diagnosis_only": 64,
+    "matched_pairs": 31
+  }
+}

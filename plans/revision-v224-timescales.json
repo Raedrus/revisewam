@@ -1,0 +1,105 @@
+{
+  "cycle": "v224-timescales",
+  "purpose": "Upstream action contrast, event forecasts and two-timescale endpoint tests under the 2.2 master. Independent rack-free engineering only. No deployment or task fit.",
+  "source_role": "A_fit",
+  "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "actor": "691752e4691d87c358f2857482caaf1c4369defda4effde8b945ee91eb30633f",
+  "seeds": [
+    22201,
+    22202,
+    22203
+  ],
+  "fit": "All 84 historical BC05 pickups and their 80 available carries within these six groups, 3 free and 3 supported. Use only the corresponding permitted fit packets. Do not import older assessments or scores. Freeze the exact 2.2.2 corrected joint and 2.2.3 plain visual transitions for all imagination calls. No visual model selected by test performance. Use grouped balanced ridge with a constant, raw normalized coordinates and 64 fixed Gaussian random tanh features per seed. No early stopping or hyperparameter search.",
+  "objective": "Predict the visible hand consequence of a changed grasp before execution. Estimate individual skill duration and event timing, terminal joint history, wrist evidence, readiness and completion branch. Train short and long consequences on separate timescales, with no motor updates. Freeze all fits before fresh motion.",
+  "role": "intervention_test",
+  "lane": "route",
+  "parents": 6,
+  "attempts": 42,
+  "seed": 22471,
+  "layout": "tray",
+  "family": "free",
+  "actions": [
+    [
+      -12,
+      13
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      22,
+      13
+    ],
+    [
+      32,
+      13
+    ],
+    [
+      32,
+      17
+    ]
+  ],
+  "sampling": "Separate rotation generalization screen. Original limits no longer accommodate four independent additional groups with the inherited spacing. Keep x and y within +/-2 and +/-3 mm and sample three negative and three positive rotations of magnitude 4.10 to 5.90 degrees on the 0.0001 grid. Reject all registered predecessors. Require 0.9 mm radial OR 1.05 degree axial separation from the first series, 1.4 max-coordinate from every later predecessor and between new parents. Exclude exact duplicates, apply previous optical adjudication. No distribution-equivalence claim. Use the first 6 passing independent setups from a bounded sequence. Use assigned order within parent. No outcomes for fixture or setup choice.",
+  "controls": [
+    "blind",
+    "command",
+    "direct",
+    "fast",
+    "slow",
+    "combined",
+    "shuffled",
+    "hidden"
+  ],
+  "motion": "The isolated original BC05 actor receives the assigned public intent from its own reset. Log independent forecasts from observed entry packets before first motion of GRASP and CARRY. All seven GRASP alternatives use a common exposure for comparison. The only live commands are original bounded learned proposals. No forced contacts, retries, recovery, hand assignment to repair arms, PLACE, external audit sink or scoring. Retain all failures. Never load actual arrival or duration into imagination.",
+  "events": "GRASP first measured gap below 35 mm, then rise to 50 mm after observed descent below 40 mm. CARRY peak horizontal tip speed and first later drop below half that peak. Absent events get mass at zero. Use predicted event distributions only. Forecast six 56-D actor-input knots per gap, propagate the original frozen GRU, and predict five joint samples, prior target and exposure features before up to two 9-tick windows. Merge overlaps. Compare direct hidden replacement. The finite fast-only comparator uses 18 consecutive ticks from entry and has the same endpoint supervision.",
+  "observation": "Wrist tab vertical bounding-box midpoint in pixels from the existing wrist_points mask. Require visible mask, support and no clipped vertical edge. This is a camera measurement, not the hidden grip. Terminal gaps in mm, tip heights in mm and duration in ticks are separate. Score only executed observed endpoints. Predict completion branch on all available invocations. Missing and unusable endpoints remain in denominators and are always disclosed.",
+  "analysis": "For each reset group, use the first chronological GRASP exposure to forecast the full seven-intent lift and arrival menu. At each executed lift separately predict the CARRY endpoint from measured entry. The counterfactual contrast never uses a sibling observation as input. Independently record per-start forecasts and audit command binding. Require every compared reset to pass prior RGB/joint tolerances vs that first reset. No comparison eligibility from outcomes. Keep strict all-pairs sensitivity.",
+  "primary": "Pre-pickup prediction of changed visible midpoint at GRASP lift on four fixed changes per group. Predict b minus a. Offsets -12 to +12 and +12 to +32 at 13 mm. Heights 13 to 17 at +12 and +32. Report absolute error of change and direction concordance, with an indifference band of 3 camera pixels for both. Direction on changes greater than 3 pixels must be reported separately. Also report paired effects carried to station and prediction at CARRY entry as secondary. A motion test does not establish action selection or seating.",
+  "pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "deadband_px": 3.0,
+  "gate": "At least 5 of 6 parents with matched usable offset contrasts, at least 10 of 12 offset pairs and at least one per parent for a positive pooled primary claim. For positive incremental two-timescale evidence require lower average paired absolute error than each of action-blind, command lookup, direct endpoint, fast-only, slow-only and shuffled, with positive mean gain for each seed and at least 4/6 parent gains against each. Require at least 75 percent direction agreement on material offsets across all assigned offsets counting absent, flat or unmatched as no success, and no worse mean duration error than direct. Height contrast separately requires at least 8 material contrasts and 75 percent agreement among those. Report missing support as inconclusive. No height conclusion via offsets. No model promotion.",
+  "statistics": "Mean over supported pairs in the parent then unweighted parents then three prespecified seeds. Retain per-seed estimates, gains, losses and descriptive 6^6 paired parent bootstrap. Also show complete assigned denominators, optical and strict reset sensitivity, event timing and gap forecasts. No significance claim. No refitting after exposure.",
+  "stop": "One signed cohort. All attempts counted. No M2 repair, old or new placement fit, task policy change, reviewer access, blind shift, promotion or confirmation.",
+  "training_on_panel": false,
+  "privileged": false,
+  "task_fit": false,
+  "promotion": false,
+  "confirmation": false,
+  "implementation": "Use ridge penalty 0.01 with equal total parent weight. Use fit-only standardization with a 0.05 floor and 64 random tanh projections per seed. Estimate the two categorical time distributions by a weighted Gaussian kernel in standardized entry coordinates (mean squared distance temperature 0.15). Use the conditional median for present events. Leave one parent out when constructing macro and jump features for each endpoint fit. The inherited fast components have previously seen these same fit groups. Full fits then use all eligible parents. No best-seed selection.",
+  "inputs": "Shared entry observation for all seven alternatives. Before lift, changing the public argument is the only action variation. Every stage uses its own current observation. No new CARRY action contrast is claimed. CARRY command control is the overall training-mean response. Command lookup for an unobserved column falls back to the unconditional fit mean.",
+  "predictions": "Visible midpoint, final finger gap, FK tip height, ticks, accepted/unknown terminal branches, arrival midpoint and acceptance from entry, normalized projection of four measured midpoint-bin masses divided at 432, 528 and 624 pixels, and a macro endpoint actor/joint state. Visible proxy only, no learned hand-code credit. Compare blind, fixed command mean, direct, first 18 fast ticks, slow, mixed, cyclically exchanged mixed futures and direct hidden regression on identical rows. All rows have opportunity for a full matched sensor input.",
+  "comparison": "Lock each invocation prediction from the packet before a live command is proposed. Freeze scoring code before live test. Fit-only feasibility checks permitted before the source lock. Use inclusive centerline matching vs first temporal sibling and all-pairs sensitivity. No conclusions from CARRY about choosing a different CARRY action."
+}

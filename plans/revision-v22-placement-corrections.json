@@ -1,0 +1,10 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "name":"M2 offline learned PLACE correction and matched demonstration control",
+ "role":"actor_rollin_fit","live":false,"confirmation":false,"promotion":false,"external":false,
+ "seeds":[21341,21342,21343],"arms":["extra_demo","corrected"],
+ "steps":900,"batch":10,"lr":0.00032,"floor":0.00002,"weight_decay":0.0001,"noise":0.15,
+ "evidence":"Require the frozen optical clone, every one of 42 starts sealed, complete motor replays and real post-opening prefixes. Sealed training demonstrations remain disjoint from learner-state practice. Report every no-label and aborted case. Require at least two independent parents, 12 queried PLACE prefixes and 8 with measured post-opening targets. No use of any seat judgement or evaluation archive. Insufficient support stops this fit.",
+ "labels":"Use a single action target per measured learner state. Before release, compute bounded, optically aligned training teacher targets on the actual prefix. Require stable position, orientation, possession and six consecutive readings for an open target. Stop the descent queries if possession is lost. After an actual request, query open hold and withdrawal using the previously measured request pose and finger responses, including reclosures. Mask absent responses and all unobserved future chunks. An abort without a safe motor target has only an event label. Do not insert these targets into an execution. Use no trigger or latch in any learned actor.",
+ "match":"Start both arms from each exact optical_frame clone. Each receives ten examples from the original selected teacher and either ten more teacher examples or ten learner queries at each update. Use the same masked, trajectory-normalized objective, optimizer, decay and seeds. Train for the fixed budget with no search. Save all members. Each arm must satisfy the original clone fit-only numerical guard before entering an independent development comparison. Preserve the original P1 and the initialized actor. No live authority from this registration."
+}

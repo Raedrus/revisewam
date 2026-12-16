@@ -1,0 +1,14 @@
+{
+  "version":"2.2 M1 development only",
+  "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "scope":"Fit a sensor-only grasp selector for a single later wiring run. No live, calibration on assessment, routing qualification, task success or confirmation authority.",
+  "archive":"fb2722ac5330173ebf6061216a09039ea2ba535a4c7ddd124b9d264d9ba26ad7",
+  "actor":"691752e4691d87c358f2857482caaf1c4369defda4effde8b945ee91eb30633f",
+  "role":"A_fit", "parents":[0,1,2,3,4,5,6,7], "n":112,
+  "panel":[[-12,13],[0,13],[12,13],[12,17],[22,13],[32,13],[32,17]],
+  "eligibility":"Every command and repeat in each of the original eight empty-context training parents, using identical bc05 GRASP. Exclude all later data and all assessment and memory parents. No relabeling with review, placement or privileged signals.",
+  "features":"Two 128 RGB crops from reset (pickup and wide wrist), pooled frozen DINOv2 S/14, centered and scaled by training RMS vector length. Signed RGB frame and initial encoders determine goal. Candidate one-hot, normalized x,z and visual interactions.",
+  "target":"Observed lift event from measured nine-joint packet on reaching the actor finish, or zero on known failure/timeout. Ignore every post-lift status and label. Prior inspection found 108 lifts and 4 failures in the registered training population.",
+  "estimator":"L2 logistic likelihood with unpenalized intercept and penalty 1.0. All actions scored in canonical order. No seed selection. Leave one training parent out for descriptive checking only. Require finite, action-dependent and observation-responsive scores, all seven commands, exact motor compatibility and replay, independent no-write and substitution tests before any live registration.",
+  "limit":"M1 is a lift forecast, not a placement planner. CARRY and PLACE do not yet have qualified entry or consequence models. Unavailable options cannot be silently substituted. Count refusals. This fit cannot qualify M2/M3 or supply an outcome to further training."
+}

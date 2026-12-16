@@ -1,0 +1,14 @@
+{
+  "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "scope": "M2 section 6.3. Randomized sensor-only motor practice. Test whether joint perturbations can recover a measurable admissible arrival in the supported family within unchanged total authority.",
+  "role": "actor_rollin_fit", "parents": 6, "seed": 23350, "trials": 96,
+  "goals": [[12,13],[22,13],[32,13],[32,17]],
+  "arms": ["anchor","pitch","x","both"],
+  "intervention": "Relative to the frozen RGB arrival actor alone. Pitch +7.5 degrees, X -4.5 mm attenuated toward zero if the frozen cumulative adjustment would go past -11.95 mm. No previous adapter. Stop before CARRY for invalid or out-of-range base. All existing limits apply.",
+  "allocation": "Alternate IO and OI over six new flat2 16 mm reset parents. Shuffle all 16 assignments within parent. Fresh RGB every start. Complete each charged attempt once, no replacement.",
+  "endpoint": "End on arrival exposure or earlier failure. Score the unchanged optical admission on all assigned attempts after source lock. Missing, unknown and aborts count against admission. No PLACE or task credit.",
+  "mechanism": "Independently replay every raw call and actuator write. At first CARRY state, change pitch or available X alone with other axis at zero. Require arm command change above 1e-6 rad in every paired anchor with >=1 unit available. Pair pitch versus anchor and X versus anchor, jointly measurable arrivals and absolute perturbation >=1. Per axis require >=8 pairs, >=5 parents and both racks, >75 percent positive hand slopes and median hand and tab slopes >0.25 per unit.",
+  "reach": "At +32 by 13 mm require both arm admitted on >=3/6 assigned, both racks represented, >=2 net additional over anchor, >=2 paired gains with measurable anchor refusals. Require no guard violations and successful mechanism checks before considering a wider response fit. No promotion.",
+  "film": "First parent per rack in enrollment order, all four arms at all four intents including failures.",
+  "external": false, "place": false, "confirmation": false, "promotion": false, "routing": false, "selection": false
+}

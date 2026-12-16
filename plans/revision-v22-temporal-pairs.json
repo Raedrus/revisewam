@@ -1,0 +1,6 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"actor_valid","training":false,"promotion":false,"external":false,"live":false,"confirmation":false,
+ "scope":"Preserve the full motor comparison and all 42 assigned pairs. After its blind lock and command audit, diagnose paired changes in confirmed wins using the inherited reset tolerances, separate entry, opening, withdrawal, visual and unknown reasons, and compare physical action prefixes using only readbacks, camera parameters and encoder histories.",
+ "comparison":"Report mutually entered pairs, byte-identical upstream targets, all five earlier sensor limits on entry (0.5 mm, 1 degree hold, 0.5 mm, 0.5 degree tip and 0.2 mm jaw), and the conjunction separately. Keep the natural control actions. A similar pose without matching upstream commands cannot isolate a jaw effect. Distinguish unconfirmed from known losses. Do not recode or discard pairs, train, relax criteria or award qualification credit."
+}

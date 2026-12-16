@@ -1,0 +1,6 @@
+{
+  "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "freeze":"ba95f513549f6addce38e4dece769c3aadd4c50ac48c7f4aa862340a48574d42",
+  "training":false,"live":false,"external":false,"promotion":false,"confirmation":false,
+  "scope":"Reconstruct frozen 2.1 weights and optical reference byte for byte from 48 blind RGB fit examples, then run the isolated face call on all 172 previously callable raw packets from 176 historical assignments. Evaluate exact reproduction only. No external score access, new fitting, assessment reuse for adaptation, threshold changes or qualification of new conditions. The worker must reject nonzero auxiliary weights and any alternate checkpoint. Preserve every unknown and absence."
+}

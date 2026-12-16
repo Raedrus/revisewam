@@ -1,0 +1,12 @@
+{
+  "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "role": "actor_valid",
+  "live": false,
+  "training": false,
+  "selection": false,
+  "promotion": false,
+  "confirmation": false,
+  "external": false,
+  "scope": "On all 42 temporal assignments, after the sensor assessment, replay entry into PLACE through the shared preview and dispatch interfaces from the two raw RGB views, five sensor samples and previous target. Require eligibility to match and every admitted raw command and bounded target to match exactly. Denials and absent arrivals remain separate. No replacement or fit.",
+  "limit": "Motor compatibility only. One candidate, cold state, no routing classifier or actuator, untrained endpoint-only dynamics. No temporal benefit, decision or M2 credit."
+}

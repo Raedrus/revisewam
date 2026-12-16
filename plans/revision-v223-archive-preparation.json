@@ -1,0 +1,8 @@
+{
+  "purpose":"Prepare isolated input packets for later formal archive qualification. No task fit or rereading with any old or new reader.",
+  "source_role":"A_fit","draws":[0,2,4],"family":"free","expected":42,
+  "policy":"Versioned BC05 GRASP and CARRY as used upstream by Candidate B. Historical fit-only trajectories in the 2.2.2 fit list. No new exposures, B labels, intervention, placement, scoring, prior validation or assessment sources.",
+  "timing":"Reset file sees two pickup views, encoder history, localized public grasp intent and fixed destination only. Separate lift and arrival files each contain a hand crop, five encoder samples represented as a 4 x 5 finger block, and 16 hand-only DINO patches. Missing observations have no fabricated tensor. The lineage index is unavailable to model consumers.",
+  "status":"No deployment or training admission. Hand evidence, qualification and coverage require separate review. Do not pool supported pickups to increase the number of free parents.",
+  "permission":{"fit":false,"promote":false,"live":false,"external":false}
+}

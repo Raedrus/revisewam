@@ -1,0 +1,48 @@
+{
+  "verified_files": 460,
+  "assigned": 112,
+  "counts": {
+    "calls": 39574,
+    "carry": 12267,
+    "grasp": 27307,
+    "settlement": 4095,
+    "teacher": 18730,
+    "written": 62399
+  },
+  "refit_teacher": "yaw",
+  "context": true,
+  "actor_qualified": false,
+  "confirmation": false,
+  "signed_examples": 56,
+  "clone": [
+    "optical_frame",
+    "original_frame"
+  ],
+  "correction": [
+    "corrected",
+    "extra_demo"
+  ],
+  "practice": {
+    "calls": 22780,
+    "carry": 4672,
+    "grasp": 10201,
+    "hold": 1620,
+    "invoked": 36,
+    "place": 7907,
+    "written": 24400
+  },
+  "development": {
+    "candidate": "extra_demo",
+    "assigned": 84,
+    "wins": {
+      "extra_demo": 29,
+      "corrected": 29
+    }
+  },
+  "sensor_screen": false,
+  "external_reporting_only": true,
+  "matched_prefixes": 24,
+  "close_entries": 12,
+  "offline_preview": 22805,
+  "numerical_pass": true
+}

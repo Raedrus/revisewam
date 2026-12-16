@@ -1,0 +1,24 @@
+/home/rae/miniconda3/envs/lab/bin/python: No module named training.revision_v226_transfer.worker
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v226_refinement/study.py", line 190, in <module>
+    run()
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v226_refinement/study.py", line 149, in run
+    results = [perform(i, m, parts, menu, again) for i, m in enumerate(models)]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v226_refinement/study.py", line 149, in <listcomp>
+    results = [perform(i, m, parts, menu, again) for i, m in enumerate(models)]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v226_refinement/study.py", line 79, in perform
+    check(pipe.recv_bytes(5) == b"READY", "Unavailable A learner")
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/home/rae/miniconda3/envs/lab/lib/python3.11/multiprocessing/connection.py", line 399, in _recv
+    raise EOFError
+EOFError

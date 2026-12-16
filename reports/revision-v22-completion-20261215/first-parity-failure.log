@@ -1,0 +1,36 @@
+Cache 14
+Cache 28
+Cache 42
+Cache 56
+Cache 70
+Cache 84
+Cache 98
+Cache 112
+/home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/home/rae/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v22/completion_port.py", line 129, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v22/completion_port.py", line 124, in main
+    elif op=='replay':publish(RESULT,run())
+                                     ^^^^^
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v22/completion_port.py", line 108, in run
+    compare(raw,expected,logged['raw'],arm=='finish')
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v22/completion_port.py", line 67, in compare
+    check(raw.shape==expected.shape==(WIDTH,) and np.isfinite(raw).all() and np.array_equal(raw,expected)
+  File "/media/rae/Fuwei/TheOneWAM/training/revision_v2/contracts.py", line 26, in check
+    raise ValueError(reason)
+ValueError: Export changed a command, observation or decision

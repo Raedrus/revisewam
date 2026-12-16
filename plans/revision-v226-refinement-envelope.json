@@ -1,0 +1,8 @@
+{
+  "id":"v226-I07-envelope",
+  "parent":"bd09bafcd335631bd2291ca78116d7dbcc0b53a36a2dc875ef52f5686314925b",
+  "timing":"Exploratory after the first Brier and odds-range calculation on the sealed menus. No reselection, training, threshold setting or new motion.",
+  "purpose":"Determine how much of the observed action and proper-loss gap can in principle be addressed by this conditional reweighting. Treat every actual eligible descendant as a possible extremum. The optimistic lower bound is derived using outcomes for post-lock scoring only. It has no status as a predictor.",
+  "scope":"Compute all arms and observation-level bounds, separate fixed response, support-change and weight effects, and check every exact logged command agreement. Compare observed and nearest child-representative readouts at arrival. Preserve the old command-only and identical-image controls. Only old fit roles and sensor events, no external grade access, no simulation.",
+  "limitations":"The envelope is a relaxation that can pick independent extremal weights for each arm, member, hold, exposure and label. Report any advantage in this relaxation as headroom only. Command agreement is evaluated per start. Logged wins and losses under the alternative goal of a sibling capture are a nominal menu proxy only."
+}

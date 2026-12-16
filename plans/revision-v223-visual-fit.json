@@ -1,0 +1,11 @@
+{
+  "fit":[0,1,2,3,4,5],
+  "variants":["plain","blind","supply","sliced","both"],
+  "seeds":[22201,22202,22203],
+  "fits":30, "updates":480, "sequences":24, "lr":0.002, "weight_decay":0.01, "motor_weight":0.08,
+  "rule":"All causal in-skill refresh transitions with a subsequent issued command. Draw four consecutive refresh prefixes, four sequences per parent, uniform eligible trajectories and starts. Inputs include the past four measured increments, cached vision, actor memory, goal, preceding command, current command and predicted change. Only the blind visual input loses the two current-action terms. Same frozen predicted joints for every vision arm. Initial head gives exactly zero change. Scale correction by max(0.035,1-v^2) and clip predicted features to [-1,1].",
+  "objective":"Smooth-L1 at beta 0.025 on next features plus 0.08 times mean log(1+standardized squared error) of the decoded next command, in 0.1 mrad and 0.02 mm units. Use the actual frozen GRU and analytic FK on predicted successor motion. Add the prespecified penalties as appropriate. AdamW with unit gradient norm cap. Same model initialization and batches within seed and skill. Fixed last checkpoint, equal seed averages. No training outside the visual branch.",
+  "regularization":"SADL-style log shortfall on the uncentered 96 to 64 visual interface, gamma 9, relative ridge .001, epsilon .000001, detached variance-deficit demand and weight .01. Separately, a centered sliced Gaussian characteristic-function penalty over four prefixes with eight fixed orthonormal blocks of eight directions, 17 quadrature nodes on [0,3], weight .05. Penalties on the learned motion-vision bottleneck only. These are adaptations, not a whole-belief or fixture test.",
+  "readout":"Full matched prefix at 1,2,3,6,9. Refresh feature MAE and effective rank of the 64-D visual prediction code. Group means then seed means. Pair on identical windows. Central 95 percent descriptive interval over 256 resamples of four parents. Check held-feature and prior comparators separately and report every arm. No promotion from the screen.",
+  "promotion":false
+}

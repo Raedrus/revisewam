@@ -1,0 +1,21 @@
+# ReviseWAM 2.2.1 · Opportunity before further motor studies
+
+This amendment governs one development experiment under the [2.2 architecture](REVISEWAM_2_2_ARCHITECTURE_DESIGN.md). The decision is whether a frozen library leaves enough reliable choice for a world model to improve first-attempt seating. The procedure is an explicit exception to phase order for the §9.4 opportunity screen alone. It leaves the [failed M2 retention decision](reports/revision-v22-m2-exit-20261215/README.md), protected panels, previous designs and model hashes unchanged.
+
+## Authority
+
+Freeze the unpromoted supported-family bundle from the original [motor qualification](reports/revision-v22-release-20261215/QUALIFICATION.md). Keep learned GRASP, the original learned two-axis CARRY in its narrow support, optical handoff, the three-member extra_demo PLACE, motion guards, settlement rule, and the clean RGB reviewer. Exclude the later CARRY changes and all experimental PLACE repairs. No teacher, fit, retry, mask by offset, threshold change or actor update is permitted. No further M2 component loop follows this study.
+
+Use four disjoint reset parents under the existing reset bounds and the supported flat2 preparation. Randomize seven intents twice per layout per parent. Every start has fresh RGB and measured history. The harness assigns the order and candidate for intervention, and the learned actors supply all motion proposals. This estimates the effect of choosing differently. It gives no credit for autonomous routing or planning. A registered constant, learned policy or retrospective model cannot see the assignment ledger, fixture labels, setup geometry, physical judgments or any future frame. The motor controller receives its assigned public grasp command in this assay.
+
+## Fixture and evidence
+
+Candidate A retains the keyed seat, end stops, guides, payload, dynamics, cameras and pickup preparation. Identical cool-blue bars at the center and on one asymmetric side extend over the negative Y finger lane. The side switches between the two visible layouts. The tab has an open vertical path. The dimensions in [the setup module](sim/revisewam_v221/candidate_a.py) are engineering choices fixed before motion. The training instructor used a 55 mm release height. The policy remains free to release elsewhere. A result concerns the complete visible layout including its guides. It cannot isolate the effect of the bar by itself.
+
+Compute the original event chain and replay every policy call and actual write. Obtain a locked anonymous RGB call for each complete withdrawal. All other starts remain charged. Only after a trial's RGB and command seals may a one-way scoring sink preserve its final simulator snapshot. Only after the complete signed roster, prediction ledger and sensor verdict close may an independent scorer read snapshots. The physical report may invalidate a success interpretation. It cannot train, set a threshold, rank candidates, choose a repair, or promote a checkpoint.
+
+## Decision and stop
+
+Use the registered [panel and criteria](plans/revision-v221-candidate-a.json). Require repeatable reciprocal effects and substantial room above every fixed action, counting uncertain fixed outcomes adversely. Distinguish open, withdrawn geometric misses from earlier motor failures. Report sensory visibility and reviewer coverage, false credited seats, all failed menus, contact refusals and uncertainty. Four parents cannot independently qualify a reviewer. A positive development result justifies designing an independent comparison. A negative result ends this screen. No fixture retuning or alternate screen is authorized by this protocol.
+
+Any later RQ2 grasp comparison must include best fixed, equally informed direct and action-blind controls under equal action authority. Preserve the separate routing question and gate live routing on actual supported alternatives. Stage model-only repair competition before motor or router repair. Retain existing uncertainty accounting and separate SELECT and VERIFY panels. Keep unseen downstream geometry, old and new A/B fits, blind shift streams and Phase E closed. Neither layout here can serve as a hidden transfer condition. A subsequent research stage requires its own prospective authorization.

@@ -1,0 +1,11 @@
+{
+  "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "scope": "Conditional M2 response refit and offline goal proposal only. No training if the joint practice gate fails.",
+  "sources": {"carry_response_fit":120,"actor_rollin_fit":96},
+  "fit": "Only entry and arrival measurements available on both sides. Keep all other charges in the inventory. Preserve the optical prior, four lift coordinates, intercept, equal total weight per training parent and original ridge coefficients. Estimate tab X and pitch and descriptive relative slip in mm. Reconstruct by independent least squares. No outcome, task label, simulated state, assigned target or layout as feature.",
+  "checks": "Leave one entire parent out over all eligible practice. Report action-conditioned X, pitch and slip errors, old-map errors on the new parents and independent cross-fitted command sensitivity. Require all six new parents and twelve prior parents, every fold and full fit positive diagonal >0.25 and condition number <10, held-parent X and pitch MAE below ignoring actions, and both below the uncorrected optical prior. No post hoc model choice.",
+  "goal": "Damped inverse in mm and degrees with 0.025 diagonal. Use component tanh bounds 10 mm and 8 degrees relative to the frozen RGB arrival predictor. Exact projection onto the joint observed support at the measured lift, intersected with the remaining total authority. No addition of any previous adapter. Retain frozen original feature radius. Require local multi-parent response support. Refuse outside support.",
+  "controls": ["anchor","constant","x","both","prior_same_support"],
+  "interpretation": "The prior receives identical admissible actions for the authority-matched control. A fit pass permits a separate review of an offline candidate only. Require independent registration, fixed-input and joint feasibility checks before any live use.",
+  "external":false,"confirmation":false,"promotion":false,"live":false
+}

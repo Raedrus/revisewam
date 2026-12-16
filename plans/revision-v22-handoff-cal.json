@@ -1,0 +1,11 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "name":"M2 disjoint sensor calibration, no PLACE or model-selection authority",
+ "role":"hand_cal", "seed":22121518, "parents":8, "count":56, "workers":1, "arms":["anchor"],
+ "confirmation":false,"place":false,"terminal":false,
+ "assignment":"Seven historical assigned goals per fresh parent. Cross free and supported, IO and OI with two parents per cell. End at normal CARRY completion. No replacements. Freeze motor bundle at the arrival-only baseline. Compare the frozen two-view instrument against the independent held-out oblique reference. No hidden variables or grading data.",
+ "controls":"No handoff decision changes a motion on this panel. Comparison view never enters the candidate, motor model or inverse calibration. Optical reference is measured after raw candidate lock, with the independent oblique image and wrist outline, and a workspace consistency veto. No simulator measurements.",
+ "uncertainty":"By visibility (clear or housing), form per-parent maxima of 3D center disagreement over all jointly measurable examples. Require at least four parents per class. Radius is the higher 90th empirical percentile of parent maxima plus 0.5 mm. Not a coverage guarantee. If undercovered or if radius exceeds 3 mm the class cannot admit. Record all cases, including unknowns. No threshold update after assessment.",
+ "rule":"At inference, require measured possession and station height as in 2.1, calibrated geometry with identifiable orientation, no ambiguity, and horizontal distance plus radius <=10 mm. Insufficient visibility remains unknown. Keep all 2.1 stress and natural-invalid gates on fresh challenge parents.",
+ "resources":"As on the M2 response pilot, serial workers, >=14000 MiB host and >=12000 MiB GPU available before launch, 5000 MiB between starts, 13.5 GB free on disk. No retries."
+}

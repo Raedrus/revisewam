@@ -1,0 +1,7 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"actor_valid","live":false,"training":false,"selection":false,"promotion":false,"confirmation":false,"external":false,
+ "scope":"Post-development offline compatibility check. All 42 assigned extra_demo starts, including every measured refusal, missed handoff and failure. Prior development outcomes are already known. No performance or eligibility credit. No call to a simulator or command setter.",
+ "probe":"Extract each actual arrival from its signed sensor packet as an isolated cold PLACE entry. Recompute the gesture admission from wrist and workspace RGB and the five measured joint samples. Provide no stored pose, assessment label, stage, teacher, score or slot on the model wire. Exercise the same offer and preview interface as the WAM with only PLACE proposed, and the same predicted-frame binding on the active actor. Endpoint models are untrained test instances. Their values are irrelevant to this test. No ranking or trained skill-selection claim.",
+ "criterion":"Require zero admission mismatches. For each admitted entry require exact numerical identity of all six measured optical parameters and bitwise equality of all first actor outputs, events, member memories and bounded commands against the recorded actuator target. Require no motion on unresolved entries and deny missing, stale or substituted inputs. No new trial labels, no qualification, no threshold tuning."
+}

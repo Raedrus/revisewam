@@ -1,0 +1,7 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "purpose":"M2 read-only label-coverage audit of the optical P1 training path. Establish whether training had demonstrations of withholding, release without measured response or withdrawal without opening. Do not presume that a finished learner trajectory is an expert target.",
+ "roles":["demo_fit","actor_rollin_fit"],"live":false,"training":false,"promotion":false,"external":false,"confirmation":false,
+ "population":"All 56 signed clearance demonstrations used for the optical PLACE update and extra_demo continuation. Separately count all 56 settling and 112 learner-coverage assignments that used only a teaching jaw with the learned arm and events. No qualification, screening, intervention or downstream task trajectory. Preserve interrupted and missing cases. No new instructor query.",
+ "measure":"Regenerate the actual first-row event target from the demonstration tensor construction. Use observed closure, first requested full gap and measured opening through the last issued action. Separately tally non-openings with arm rise of at least 20 mm, their status and prior targets. Report measured-command nonresponse separately from withheld commands. Manual thresholds are descriptive counts only. Do not infer skill qualification, alter any actor, or synthesize missing corrective actions."
+}

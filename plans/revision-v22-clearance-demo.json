@@ -1,0 +1,12 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"demo_fit","parents":4,"trials":112,"seed":22121544,"workers":1,
+ "confirmation":false,"promotion":false,"external":false,"fit_weights":false,
+ "goals":[[-12,13],[0,13],[12,13],[12,17],[22,13],[32,13],[32,17]],
+ "arms":["yaw","level"],
+ "question":"Can sensor-only demonstrations on the unmodified training racks supply successful release and withdrawal targets across the full seven-intent distribution, including outer grips? This is training data only under sections 5.2 and 9.3. No live policy or WAM qualification.",
+ "allocation":"Four fresh supported parents crossed with IO and OI, all seven assigned commands, and two training teachers in shuffled order. Parent is the independent unit across arms, racks and goals. No exclusion or replacement. No learner correction, evaluation, selection or calibration reuse of these parents.",
+ "authority":"Only the existing learned GRASP, both-axis CARRY and optical admission before the demonstration. The teacher receives only the optical hand transform, public task frame and current joint readings. Yaw corrects heading, level corrects all three measured rotations. Each centers the estimated tab and descends to 55 mm tip height. Request opening only after six stable readings within the registered tolerances with measured possession. Withdraw closed otherwise. Keep 45 held settlement ticks. Full actuator readback, replay from saved sensors and frozen blind RGB review. No task evaluator access. No use in deployment, including as fallback.",
+ "readout":"Report every cell and failure. An example requires complete measured chain plus blind RGB seat. Replication requires at least two independent parents per layout for the same command and teacher. Do not pool teachers or layouts. Evidence for a broad refit requires at least one replicated outer command, at least 80 percent clear withdrawals per admission and at least 75 percent sensor wins per clear withdrawal on each layout in one arm. If both pass prefer the larger minimum layout win count then yaw. No change to any formal qualification gate. If neither passes localize the bottleneck from fit data before training.",
+ "resources":"One simulator. Require 14000 MiB host RAM, 12000 MiB free GPU and 20 GB disk at launch. Stop before a lease under 5000 MiB host RAM or 15 GB disk. No retries of consumed starts."
+}

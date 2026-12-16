@@ -1,0 +1,10 @@
+{
+  "design": "2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+  "role":"actor_rollin_fit",
+  "scope":"Retrospective engineering check on the complete 96-start practice roster. No claim on fresh evaluation. Keep the actually executed goals and results distinct from every calculated alternative.",
+  "fit":"For each of the six practice parents, exclude that entire parent from response, reference mean and support. Keep the earlier independently trained map fixed. Include only its original 120 practice charges and the five other practice parents. No evaluation fits.",
+  "arms":["anchor","constant","x","both","prior_same_support","previous"],
+  "inputs":"Unmodified lift workspace, wrist and encoder history. No target, assignment or layout to any proposal. Use the verified first CARRY belief for the command comparison only. Refuse when the frozen cumulative correction exceeds 12 mm. Preserve all refusals.",
+  "screen":"Estimate X and pitch of every proposed goal using the same old frozen forward map evaluated on lift observations, without an observed arrival. Flag possible X reach only at absolute predicted X <=10 mm minus the smallest eligible radius. This optimistic necessary screen does not predict admission. Count gains versus the previous limited map among the 24 low +32 starts. Report other-intent losses and equal-support prediction changes. Flag useful reach if more low +32 starts clear the X screen over the previous map with gains on both rack labels and no lost possible X reach on other intents. Keep all else frozen. Live use requires separate registration and verification.",
+  "live":false,"external":false,"confirmation":false,"promotion":false
+}

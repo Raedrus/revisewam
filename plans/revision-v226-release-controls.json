@@ -1,0 +1,12 @@
+{
+  "id": "v226-I05-audit",
+  "type": "Exploratory analysis after the registered development comparison. All fits and factorial outputs are fixed.",
+  "question": "Could the release ranking still be explained by recognizing a command, or a different fixture photo for every trial?",
+  "data": "Signed I-05 predictions, the same 56 training-role event pairs, host-only command and nominal layout for grouping after all locks. Never use a grouping variable for a model, training decision, revision or sampling. No new fit, enrollment or decision.",
+  "controls": [
+    "Give all seven measured holds within a held parent and layout one common image of the station. Repeat over every one of the seven possible images. Report average original-event ranking and original-event Brier disruption. Reverse the control using a common hand and varying the station image.",
+    "Count discordant factual joint events within each of the 14 exact command-layout groups. Report a hindsight bound on errors for a deterministic command-by-rack rule. This is a shortcut diagnostic only.",
+    "Check within-layout, within-parent factual rank against the maximum possible rank of a single command order shared across layouts and parents by exhaustive enumeration. Do the same for two layout-specific hindsight orders. Do not export any orders or rules, only bounds.",
+    "Count bit-exact ties and report every arm. Repeated substitutions create no new independent parents or outcomes."
+  ]
+}

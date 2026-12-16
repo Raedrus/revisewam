@@ -1,0 +1,11 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "phase":"M2 P1 offline recalibration on the existing motor fitting parents only",
+ "live":false,"external":false,"promotion":false,"confirmation":false,
+ "trigger":"Independent and coordinated correction refits both increased partial opening requests. Test preserving the common opening transition while shrinking member-specific logit deviations. Retain both earlier negative results.",
+ "members":[21341,21342,21343],"mean":4.0,"slope":2.0,"ridge":0.04,"focus":0.7,
+ "weights":"Equal demos and learner practice, equal parents within pool and trajectories within parent. At each valid tick mix the frozen teacher or signed corrective boundary mass with the existing trajectory phase mass. Omit masked ticks and differences that cross missing labels or sequence boundaries.",
+ "estimator":"One deterministic float64 quadratic projection of the three already trained first jaw rows and biases. Minimize weighted population variance of the three new pre-sigmoid logits plus penalties on the squared change to their mean and first difference of the mean, plus ridge times squared parameter change. No optimizer restarts, command labels from the actor, extra training seeds, grid or checkpoint selection. Identity is the frozen control. Publish the unique solution only if the normal equations pass. Preserve every other checkpoint element, command decode and memory update.",
+ "validation":"Reuse only fit data. Four leave-one-practice-parent-out folds train on all four teacher parents and the other three practice parents. This is an exploratory mechanism screen on previously inspected practice, never a fresh performance estimate. Fit the fixed final projection once using all eight training parents.",
+ "screen":"Require a strict reduction in pooled held-out split-vote and partial episodes, all practice openings, zero post-open reclosures, at least 80 percent of the baseline median first-request logit rise for each member, and at most one percent binary label errors on practice and demo separately. Preserve every demo opening and zero demo reclosures. Failure keeps the released development parent and closes this projection family. A pass permits a separate fresh signed actor_valid experiment only."
+}

@@ -1,0 +1,7 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"actor_valid","live":false,"training":false,"confirmation":false,"external":false,"promotion":false,
+ "question":"Can the WAM's private per-option preview and its single-attempt invocation bank reproduce the new actor worker's actual commands and learned finish rule on the same observation history?",
+ "cohort":"Register before RGB lock. After the independent validation audit replay all 42 finish and all 42 feedback starts across every skill including every stop and veto. No new start, reordering within an episode, intervention, training, or score. Original is the unchanged optical bank already tested in its own study.",
+ "checks":"Use fresh isolated instances with the exact registered optical frame, two-axis carry and three-member P1, independent caller memory and the identical finish state. No second instrument reading after entry. Require private preview digest, wire identity and forward command to agree. Require the entire active raw packet, event, veto, bound and write to match the original applied stream exactly, including rejected calls. For numerical latent rollout parity use the inherited absolute tolerance of 0.0001 radians arm and 0.00002 m fingers and exact event and veto decisions. Reject any disagreement and preserve it. Exercise a counterfactual step in synthetic tests. No claim for accuracy of future state prediction or of a learned router. All results are eligibility evidence only."
+}

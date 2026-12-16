@@ -1,0 +1,7 @@
+{
+ "design":"2ed2c37379a0febf24fe794ef1ea18ca8b3477825118e0f1472c0d02cae8248b",
+ "role":"actor_valid","post_hoc":true,"training":false,"promotion":false,"new_trials":0,"external":false,"confirmation":false,
+ "known":"Development failed with five gains, five losses and three withdrawals without opening from the temporal policy. All original verdicts stay locked. No reward, weight, threshold, eligibility or controller change.",
+ "test":"Recompute the two frozen first-row decoders at each observed PLACE state from joint history, measured optical reference, previous command and shared P1 summaries in every admitted trajectory on both policies. No seating, future measurement, outcome, subgoal identity, setup, time or instructor signal in the readout. Require the executed arm to reproduce its own jaw proposals within 2e-6 m per finger and the same full-request events. Record the earliest difference above 2e-5 m per finger, the first full request and peak command. Skip no unadmitted start in the accounting.",
+ "limit":"A shadow command at an observed prefix can distinguish a readout effect from the absence of any opening signal at that prefix. After the first command difference the future observation belongs only to the executed arm. No counterfactual termination, opening, seating, gain, or claim of a better policy."
+}
